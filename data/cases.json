@@ -1,6 +1,27 @@
 {
- "oppdatert": "2026-11-28T11:47:56+01:00",
+ "oppdatert": "2026-11-29T11:54:56+01:00",
  "saker": [
+  {
+   "id": "norse-atlantic-konkurs-2026-11",
+   "selskap": "Norse Atlantic Airways AS",
+   "sok": "NORSE ATLANTIC AIRWAYS AS",
+   "antall": 304,
+   "enhet": "ansatte",
+   "omfang": "Driftsselskapet i Arendal/Oslo; konkurs åpnet i Agder tingrett, flygninger stanset",
+   "status": "vedtatt",
+   "dato": "2026-11-27",
+   "sektor": "Luftfart",
+   "oppsummering": "Styret i det norske driftsselskapet begjærte oppbud 27. november etter mislykket kapitalinnhenting, og alle flygninger er kansellert. Tingretten oppgir 304 ansatte, som ikke fikk novemberlønn og kan søke lønnsgaranti via Nav. Eierselskapet på børs og det britiske datterselskapet er ikke omfattet av konkursen.",
+   "kilder": [
+    "https://www.nrk.no/artikkel/norse-varsler-konkurs-1534158",
+    "https://e24.no/energi-og-klima/i/8P6lxr/bostyrer-om-norse-masse-arbeid-foran-oss",
+    "https://e24.no/boers-og-finans/i/mMRJB4/flyselskapet-norse-slaar-driftsselskap-konkurs"
+   ],
+   "kommentar": "Antall 304 ansatte (E24/Agder tingrett 27.11.26), samsvarer med Brreg. Konkurs ikke registrert i Brreg ennå. Tidligere kutt: se norse-2026-05.",
+   "orgnr": "926493647",
+   "brreg_navn": "NORSE ATLANTIC AIRWAYS AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Norse%20Atlantic%20Airways%20AS"
+  },
   {
    "id": "aider-2026-11",
    "selskap": "Aider (regnskapskonsern)",
