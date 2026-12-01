@@ -1,7 +1,40 @@
 {
- "oppdatert": "2026-11-30T08:52",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-03",
+ "oppdatert": "2026-12-01T08:53",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-04",
  "enheter": [
+  {
+   "orgnr": "935819091",
+   "navn": "FAGERSTRAND VERTSHUS AS",
+   "type": "konkurs",
+   "dato": "2026-11-30",
+   "antallAnsatte": 14,
+   "bransje": "Drift av barer",
+   "naeringskode": "56.300",
+   "kommune": "NESODDEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935819091"
+  },
+  {
+   "orgnr": "929440390",
+   "navn": "ÅLGÅRD LANDBRUKSSENTER AS",
+   "type": "konkurs",
+   "dato": "2026-11-30",
+   "antallAnsatte": 32,
+   "bransje": "Engroshandel med maskiner og utstyr til jordbruk og skogbruk",
+   "naeringskode": "46.610",
+   "kommune": "GJESDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929440390"
+  },
+  {
+   "orgnr": "926493647",
+   "navn": "NORSE ATLANTIC AIRWAYS AS",
+   "type": "konkurs",
+   "dato": "2026-11-27",
+   "antallAnsatte": 304,
+   "bransje": "Lufttransport med passasjerer",
+   "naeringskode": "51.100",
+   "kommune": "ARENDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/926493647"
+  },
   {
    "orgnr": "935793874",
    "navn": "KOIWA RAMEN AS",
