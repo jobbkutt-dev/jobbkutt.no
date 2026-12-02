@@ -1,6 +1,25 @@
 {
- "oppdatert": "2026-12-01T11:55:40+01:00",
+ "oppdatert": "2026-12-02T11:46:20+01:00",
  "saker": [
+  {
+   "id": "overaasen-2026-12",
+   "selskap": "Øveraasen AS (Gjøvik)",
+   "sok": "ØVERAASEN AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Permitteringsvarsel; hvem og hvor mange er ikke avklart",
+   "status": "permittering",
+   "dato": "2026-12-01",
+   "sektor": "Industri",
+   "oppsummering": "Øveraasen i Gjøvik har sendt permitteringsvarsel på grunn av driftsutfordringer. Ledelsen sier til Oppland Arbeiderblad at det er leit, men at de ser seg nødt. Det er ikke oppgitt hvem eller hvor mange som rammes.",
+   "kilder": [
+    "https://www.oa.no/bekrefter-permitteringsvarsel-vet-ikke-hvem-eller-hvor-mange/s/80-35-72469"
+   ],
+   "orgnr": "985645566",
+   "brreg_navn": "ØVERAASEN AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=%C3%98veraasen%20AS",
+   "kommentar": "Antall ikke oppgitt (OA 01.12.26). Brreg oppgir 85 ansatte i selskapet totalt, ikke antall berørte."
+  },
   {
    "id": "norse-atlantic-konkurs-2026-11",
    "selskap": "Norse Atlantic Airways AS",
@@ -2039,25 +2058,6 @@
    "brreg_navn": "AKER SOLUTIONS ASA",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aker%20Solutions%20ASA",
    "kommentar": "Norge og internasjonalt; ca. 300 ved verftet i Verdal."
-  },
-  {
-   "id": "overaasen-2026-12",
-   "selskap": "Øveraasen AS (Gjøvik)",
-   "sok": "ØVERAASEN AS",
-   "antall": null,
-   "enhet": "ansatte",
-   "omfang": "Permitteringsvarsel; hvem og hvor mange er ikke avklart",
-   "status": "permittering",
-   "dato": "2026-12-01",
-   "sektor": "Industri",
-   "oppsummering": "Øveraasen i Gjøvik har sendt permitteringsvarsel på grunn av driftsutfordringer. Ledelsen sier til Oppland Arbeiderblad at det er leit, men at de ser seg nødt. Det er ikke oppgitt hvem eller hvor mange som rammes.",
-   "kilder": [
-    "https://www.oa.no/bekrefter-permitteringsvarsel-vet-ikke-hvem-eller-hvor-mange/s/80-35-72469"
-   ],
-   "orgnr": "985645566",
-   "brreg_navn": "ØVERAASEN AS",
-   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=%C3%98veraasen%20AS",
-   "kommentar": "Antall ikke oppgitt (OA 01.12.26). Brreg oppgir 85 ansatte i selskapet totalt, ikke antall berørte."
   }
  ]
 }
