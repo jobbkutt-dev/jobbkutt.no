@@ -1,7 +1,62 @@
 {
- "oppdatert": "2026-12-01T11:55",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-04",
+ "oppdatert": "2026-12-02T08:55",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-05",
  "enheter": [
+  {
+   "orgnr": "934118057",
+   "navn": "FMCO BYGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-01",
+   "antallAnsatte": 22,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934118057"
+  },
+  {
+   "orgnr": "934782968",
+   "navn": "LEKNES TAXI AS",
+   "type": "konkurs",
+   "dato": "2026-12-01",
+   "antallAnsatte": 12,
+   "bransje": "Passasjertransport utenom rutetabell",
+   "naeringskode": "49.320",
+   "kommune": "VESTVÅGØY",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934782968"
+  },
+  {
+   "orgnr": "931844776",
+   "navn": "SIMPLY SHOP AS",
+   "type": "konkurs",
+   "dato": "2026-12-01",
+   "antallAnsatte": 16,
+   "bransje": "Detaljhandel med klær",
+   "naeringskode": "47.710",
+   "kommune": "STAVANGER",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931844776"
+  },
+  {
+   "orgnr": "933886328",
+   "navn": "TOTALENTREPRENØR AS",
+   "type": "konkurs",
+   "dato": "2026-12-01",
+   "antallAnsatte": 10,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "BERGEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/933886328"
+  },
+  {
+   "orgnr": "829302802",
+   "navn": "CAFÉ SØRØST AS",
+   "type": "konkurs",
+   "dato": "2026-11-30",
+   "antallAnsatte": 11,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "DRAMMEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/829302802"
+  },
   {
    "orgnr": "935819091",
    "navn": "FAGERSTRAND VERTSHUS AS",
