@@ -1,7 +1,29 @@
 {
- "oppdatert": "2026-12-02T14:54",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-05",
+ "oppdatert": "2026-12-03T08:49",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-06",
  "enheter": [
+  {
+   "orgnr": "912305198",
+   "navn": "HYDROGENPRO ASA",
+   "type": "konkurs",
+   "dato": "2026-12-02",
+   "antallAnsatte": 24,
+   "bransje": "Produksjon av andre spesialmaskiner ikke nevnt annet sted",
+   "naeringskode": "28.990",
+   "kommune": "PORSGRUNN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/912305198"
+  },
+  {
+   "orgnr": "960865219",
+   "navn": "LUNDAMO AUTO AS",
+   "type": "konkurs",
+   "dato": "2026-12-02",
+   "antallAnsatte": 10,
+   "bransje": "Detaljhandel med fritidsbåter og tilhørende utstyr",
+   "naeringskode": "47.632",
+   "kommune": "TRONDHEIM",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/960865219"
+  },
   {
    "orgnr": "934118057",
    "navn": "FMCO BYGG AS",
