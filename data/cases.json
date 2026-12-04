@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-04T08:53",
+ "oppdatert": "2026-12-04T14:54",
  "saker": [
   {
    "id": "andersen-mek-verksted-2026-12",
@@ -18,7 +18,7 @@
    "orgnr": "945688823",
    "brreg_navn": "ANDERSEN MEK VERKSTED AS",
    "kommentar": "Antall 13 oppsagte (personer) fra NRK Sørlandet 03.12.26. Brreg oppgir 180 ansatte totalt, ikke antall berørte.",
-   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Andersen%20Mek%20Verksted%20AS"
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Andersen%20Mek.%20Verksted%20AS"
   },
   {
    "id": "wood-group-norway-2026-12",
@@ -38,6 +38,26 @@
    "brreg_navn": "WOOD GROUP NORWAY AS",
    "kommentar": "Antall «minst 17» fra Sandefjords Blad 02.12.26. Brreg oppgir 809 ansatte i selskapet totalt, ikke antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Wood%20Group%20Norway%20AS"
+  },
+  {
+   "id": "nte-2026-12",
+   "selskap": "NTE AS (Steinkjer)",
+   "sok": "NTE AS",
+   "antall": 24,
+   "enhet": "ansatte",
+   "omfang": "24 ansatte er erklært overtallige, de fleste i IT-avdelingen",
+   "status": "vedtatt",
+   "dato": "2026-12-02",
+   "sektor": "Energi / telekom",
+   "oppsummering": "24 ansatte i kraftkonsernet NTE har fått beskjed om at de er overtallige, de aller fleste i IT-avdelingen, som følge av ny konsernstrategi og at standard IT-drift settes ut til eksterne leverandører. Tillitsvalgte kritiserer prosessen og kriteriene, og ledelsen vil evaluere omstillingen sammen med de tillitsvalgte.",
+   "kilder": [
+    "https://www.frifagbevegelse.no/nettverk/mister-jobben-i-kraftselskap-sinne-og-mistillit/2740555",
+    "https://www.europower.no/okonomi/nte-kutter-rundt-20-stillinger/2-1-2043550"
+   ],
+   "kommentar": "Opprinnelig varslet 15. september 2026 med rundt 20 stillinger (Europower); Fri Fagbevegelse oppgir 24 overtallige 2. desember 2026.",
+   "orgnr": "897051982",
+   "brreg_navn": "NTE AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NTE%20AS"
   },
   {
    "id": "overaasen-2026-12",
