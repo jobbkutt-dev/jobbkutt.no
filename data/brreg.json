@@ -1,7 +1,40 @@
 {
- "oppdatert": "2026-12-03T14:50",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-06",
+ "oppdatert": "2026-12-04T08:52",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-07",
  "enheter": [
+  {
+   "orgnr": "929423496",
+   "navn": "ANV GRUPPEN AS",
+   "type": "konkurs",
+   "dato": "2026-12-03",
+   "antallAnsatte": 27,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "LILLESTRØM",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929423496"
+  },
+  {
+   "orgnr": "974273888",
+   "navn": "HAUGALAND CARAVAN AS",
+   "type": "konkurs",
+   "dato": "2026-12-03",
+   "antallAnsatte": 17,
+   "bransje": "Detaljhandel med motorvogner",
+   "naeringskode": "47.810",
+   "kommune": "TYSVÆR",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/974273888"
+  },
+  {
+   "orgnr": "971227877",
+   "navn": "HÅNDVERKSTEKNIKK AS",
+   "type": "konkurs",
+   "dato": "2026-12-03",
+   "antallAnsatte": 21,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/971227877"
+  },
   {
    "orgnr": "912305198",
    "navn": "HYDROGENPRO ASA",

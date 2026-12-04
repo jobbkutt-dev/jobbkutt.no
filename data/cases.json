@@ -1,6 +1,25 @@
 {
- "oppdatert": "2026-12-03T14:50",
+ "oppdatert": "2026-12-04T08:53",
  "saker": [
+  {
+   "id": "andersen-mek-verksted-2026-12",
+   "selskap": "Andersen Mek. Verksted AS (Flekkefjord)",
+   "sok": "ANDERSEN MEK VERKSTED AS",
+   "antall": 13,
+   "enhet": "ansatte",
+   "omfang": "13 oppsagte av 30 som ble permittert i mai; et par tas inn igjen",
+   "status": "vedtatt",
+   "dato": "2026-12-03",
+   "sektor": "Industri",
+   "oppsummering": "Hjørnesteinsbedriften i Flekkefjord sier opp 13 ansatte som ble permittert i mai. Administrasjonssjefen peker på stopp i vei- og tunnelprosjekter og et tøffere marked, og tror ikke det blir flere oppsigelser nå. Etter oppsigelser og naturlig avgang gjenstår 167 ansatte.",
+   "kilder": [
+    "https://www.nrk.no/sorlandet/andersen-mek.-verksted-reduserer-bemanningen-1.18092679"
+   ],
+   "orgnr": "945688823",
+   "brreg_navn": "ANDERSEN MEK VERKSTED AS",
+   "kommentar": "Antall 13 oppsagte (personer) fra NRK Sørlandet 03.12.26. Brreg oppgir 180 ansatte totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Andersen%20Mek%20Verksted%20AS"
+  },
   {
    "id": "wood-group-norway-2026-12",
    "selskap": "Wood Group Norway AS (Sandefjord)",
