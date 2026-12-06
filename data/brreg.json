@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-05T11:46",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-08",
+ "oppdatert": "2026-12-06T11:52",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-09",
  "enheter": [
+  {
+   "orgnr": "933219550",
+   "navn": "BERG STILLAS AS",
+   "type": "konkurs",
+   "dato": "2026-12-04",
+   "antallAnsatte": 14,
+   "bransje": "Annen spesialisert bygge- og anleggsvirksomhet ikke nevnt annet sted",
+   "naeringskode": "43.990",
+   "kommune": "SANDNES",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/933219550"
+  },
   {
    "orgnr": "929423496",
    "navn": "ANV GRUPPEN AS",
@@ -12,6 +23,17 @@
    "naeringskode": "41.000",
    "kommune": "LILLESTRØM",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929423496"
+  },
+  {
+   "orgnr": "922038619",
+   "navn": "BURGERMAN SENTRUM AS",
+   "type": "konkurs",
+   "dato": "2026-12-03",
+   "antallAnsatte": 20,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "TROMSØ",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922038619"
   },
   {
    "orgnr": "974273888",
