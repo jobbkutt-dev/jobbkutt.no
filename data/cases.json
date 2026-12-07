@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-06T11:52",
+ "oppdatert": "2026-12-07T08:48",
  "saker": [
   {
    "id": "andersen-mek-verksted-2026-12",
@@ -19,6 +19,46 @@
    "brreg_navn": "ANDERSEN MEK VERKSTED AS",
    "kommentar": "Antall 13 oppsagte (personer) fra NRK Sørlandet 03.12.26. Brreg oppgir 180 ansatte totalt, ikke antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Andersen%20Mek.%20Verksted%20AS"
+  },
+  {
+   "id": "hydrogenpro-2026-12",
+   "selskap": "Hydrogenpro ASA (Porsgrunn)",
+   "sok": "HYDROGENPRO ASA",
+   "antall": 24,
+   "enhet": "ansatte",
+   "omfang": "Konkurs i det norske morselskapet; datterselskap i utlandet drives videre",
+   "status": "vedtatt",
+   "dato": "2026-12-02",
+   "sektor": "Industri / teknologi",
+   "oppsummering": "Hydrogenselskapet Hydrogenpro ASA i Porsgrunn er slått konkurs etter at styret begjærte oppbud. Selskapet fikk ikke på plass ny finansiering etter en strategisk gjennomgang og sa at pengene ikke ville rekke lenger enn til slutten av februar. Konkursen gjelder bare det norske selskapet, og bostyrer venter et raskt salg av virksomheten.",
+   "kilder": [
+    "https://e24.no/boers-og-finans/i/LonPxJ/hydrogenpro-konkursen-gjeld-paa-43-millioner-kroner",
+    "https://live.euronext.com/en/products/equities/company-news/2026-11-30-hydrogenpro-asa-board-resolves-file-bankruptcy"
+   ],
+   "orgnr": "912305198",
+   "brreg_navn": "HYDROGENPRO ASA",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Hydrogenpro%20ASA",
+   "kommentar": "Antall fra Brreg (24 ansatte). E24 oppgir 23 ansatte ifølge konkursåpningskjennelsen (E24 03.12.26); Proff.no via Telemarksavisa oppgir 35."
+  },
+  {
+   "id": "lundamo-auto-2026-12",
+   "selskap": "Lundamo Auto AS (Trondheim)",
+   "sok": "LUNDAMO AUTO AS",
+   "antall": 10,
+   "enhet": "ansatte",
+   "omfang": "Konkurs etter oppbud; alle ansatte oppsagt",
+   "status": "vedtatt",
+   "dato": "2026-12-02",
+   "sektor": "Varehandel / bil",
+   "oppsummering": "Båt- og MC-forhandleren og Suzuki-senteret Lundamo Auto på Tiller i Trondheim er slått konkurs etter at styret meldte oppbud. Selskapet har ikke tjent penger siden 2017 og etterlater seg gjeld på nær 7,4 millioner kroner. Alle ansatte er oppsagt.",
+   "kilder": [
+    "https://e24.no/naeringsliv/i/EbpB3A/baat-og-mc-forhandler-konkurs-etter-40-aar",
+    "https://www.nidaros.no/stort-motorsenter-konkurs-sju-ansatte-berort/s/80-113-57719"
+   ],
+   "orgnr": "960865219",
+   "brreg_navn": "LUNDAMO AUTO AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Lundamo%20Auto%20AS",
+   "kommentar": "Antall fra Brreg (10 ansatte). Bostyrer oppgir 7–8 berørte ansatte, alle oppsagt (E24 03.12.26); Nidaros: 7 ansatte."
   },
   {
    "id": "wood-group-norway-2026-12",
