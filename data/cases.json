@@ -1,6 +1,27 @@
 {
- "oppdatert": "2026-12-08T09:08+01:00",
+ "oppdatert": "2026-12-08T15:12+01:00",
  "saker": [
+  {
+   "id": "pink-by-utseende-kristiansand-2026-12",
+   "selskap": "Pink By Utseende.no Kristiansand AS (Sørlandssenteret)",
+   "sok": "PINK BY UTSEENDE.NO KRISTIANSAND AS",
+   "antall": 9,
+   "enhet": "ansatte",
+   "omfang": "Kosmetikkbutikken Pink By Utseende på Thon Sørlandssenteret i Kristiansand; konkurs og nedleggelse, ni ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-08",
+   "sektor": "Varehandel / kosmetikk",
+   "oppsummering": "Kosmetikkbutikken Pink By Utseende på Thon Sørlandssenteret i Kristiansand legges ned etter konkurs. Avisen KRS omtalte 8. desember at butikken må legge ned driften like før jul, og at alle ansatte er informert. Samme dag ble det kjent fra en kjennelse i Agder tingrett at selskapet er konkurs, med gjeld på omtrent 400 000 kroner. Ni ansatte mister jobben.",
+   "kilder": [
+    "https://www.agderposten.no/nyheter/s/g3Wn00/butikk-konkurs-ni-ansatte-mister-jobben",
+    "https://www.lp.no/nyheter/n/R19era/kosmetikkbutikk-i-kristiansand-konkurs",
+    "https://www.krs.no/legger-ned-pa-sorlandssenteret-det-er-toffe-tider/s/80-157-77296"
+   ],
+   "orgnr": "933883515",
+   "kommentar": "Antall 9 ansatte som mister jobben fra overskriften i Agderposten 08.12.26 (betalingsmur). Brreg oppgir 8 ansatte i PINK BY UTSEENDE.NO KRISTIANSAND AS, ikke antall berørte. Konkursåpning kunngjort i Brreg 08.12.26; konkursboet er registrert 08.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.",
+   "brreg_navn": "PINK BY UTSEENDE.NO KRISTIANSAND AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Pink%20By%20Utseende.no%20Kristiansand%20AS"
+  },
   {
    "id": "viknes-2026-12",
    "selskap": "Viknes Båt og Service AS (Askøy)",
