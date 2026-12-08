@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-07T14:55",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-10",
+ "oppdatert": "2026-12-08T08:53",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-11",
  "enheter": [
+  {
+   "orgnr": "913148584",
+   "navn": "AM PROSJEKT AS",
+   "type": "konkurs",
+   "dato": "2026-12-07",
+   "antallAnsatte": 12,
+   "bransje": "Utvikling og salg av byggeprosjekter",
+   "naeringskode": "68.120",
+   "kommune": "KRISTIANSUND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/913148584"
+  },
   {
    "orgnr": "933219550",
    "navn": "BERG STILLAS AS",

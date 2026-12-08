@@ -1,6 +1,70 @@
 {
- "oppdatert": "2026-12-07T14:56",
+ "oppdatert": "2026-12-08T09:08+01:00",
  "saker": [
+  {
+   "id": "viknes-2026-12",
+   "selskap": "Viknes Båt og Service AS (Askøy)",
+   "sok": "VIKNES BÅT OG SERVICE AS",
+   "antall": 11,
+   "enhet": "ansatte",
+   "omfang": "Permittering av 11 ansatte i produksjonen i Bakarvågen på Askøy",
+   "status": "permittering",
+   "dato": "2026-12-08",
+   "sektor": "Industri (fritidsbåter)",
+   "oppsummering": "Fritidsbåtprodusenten Viknes Båt og Service på Askøy utenfor Bergen har permittert 11 ansatte i produksjonen. Daglig leder sier at ordrereserven krymper og at permitteringer er eneste løsning, og beskriver tiltaket som føre var på grunn av usikkerheten i norsk og internasjonal økonomi.",
+   "kilder": [
+    "https://www.batmagasinet.no/toppsak-viknes/viknes-permitterer-vi-er-fore-var/1005346"
+   ],
+   "orgnr": "948126648",
+   "brreg_navn": "VIKNES BÅT OG SERVICE AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Viknes%20B%C3%A5t%20og%20Service%20AS",
+   "kommentar": "Antall 11 permitterte i produksjonen fra Båtmagasinet 08.12.26. Brreg oppgir 69 ansatte i selskapet totalt, ikke antall berørte."
+  },
+  {
+   "id": "ferda-grimstad-2026-12",
+   "selskap": "Ferda Caravan Service Grimstad AS (Grimstad)",
+   "sok": "FERDA CARAVAN SERVICE GRIMSTAD AS",
+   "antall": 13,
+   "enhet": "ansatte",
+   "omfang": "Nedleggelse av Ferda-virksomheten (bobilsalg) i Grimstad etter 34 år; alle 13 ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-07",
+   "sektor": "Varehandel / bobil og caravan",
+   "oppsummering": "Ferda-virksomheten med bobilsalg i Grimstad legges ned etter 34 år. I oktober varslet caravankjeden Ferda at den ville trekke seg ut av Grimstad, og det var håp om at nye eiere skulle sikre videre drift. Det lyktes ikke, og alle 13 ansatte mister jobben.",
+   "kilder": [
+    "https://www.gat.no/naeringsliv/n/Ebp913/naa-legger-de-virksomheten-ned-etter-34-aar",
+    "https://www.agderposten.no/nyheter/n/j3BJkq/stenger-doerene-foer-jul-13-mister-jobben",
+    "https://www.fvn.no/nyheter/lokalt/n/1vBbbM/naa-legger-de-virksomheten-ned-etter-34-aar"
+   ],
+   "orgnr": "936240593",
+   "brreg_navn": "FERDA CARAVAN SERVICE GRIMSTAD AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ferda%20Caravan%20Service%20Grimstad%20AS",
+   "kommentar": "Antall 13 ansatte fra Agderposten og FVN 07.–08.12.26; samsvarer med Brreg (13 ansatte i FERDA CARAVAN SERVICE GRIMSTAD AS). Ikke registrert konkurs eller avvikling i Brreg. Del av Ferdas omstrukturering fra oktober 2026, der avdelingen i Grimstad var blant dem som ikke skulle videreføres i kjeden."
+  },
+  {
+   "id": "eramet-kvinesdal-2026-11",
+   "selskap": "Eramet Norway (Kvinesdal)",
+   "sok": "ERAMET NORWAY AS",
+   "antall": 20,
+   "enhet": "ansatte",
+   "omfang": "Smelteverket i Kvinesdal (om lag 210 ansatte): midlertidige permitteringer av rundt 20 ansatte",
+   "status": "permittering",
+   "dato": "2026-12-07",
+   "sektor": "Industri / smelteverk",
+   "oppsummering": "I november anbefalte ledelsen ved Eramet i Kvinesdal å stanse én av tre smelteovner fra nyttår på grunn av lavere salg, dårligere priser og høye energikostnader, og de om lag 210 ansatte ble varslet om at mulige permitteringer skulle drøftes. Mandag 7. desember fikk de ansatte beskjed om at bedriften innfører midlertidige permitteringer, som rammer rundt 20 ansatte.",
+   "kilder": [
+    "https://www.nrk.no/sorlandet/kan-bli-permittert-1.18071493",
+    "https://www.avisenagder.no/tillitsvalg-om-permitteringsfaren-vi-klamrer-oss-til-hapet-og-er-positive-til-the-bitter-end/s/80-99-21531",
+    "https://www.avisenagder.no/eramet-i-kvinesdal-permitterer-rundt-20-ansatte/s/80-99-31793",
+    "https://www.lister24.no/nyheter/n/KLyR7e/permitterer-ansatte-de-tar-det-tungt",
+    "https://www.fvn.no/nyheter/lokalt/n/M53kwr/permitterer-ansatte-de-tar-det-tungt",
+    "https://www.avisenagder.no/fagforeningen-skuffet-over-eramet-permitteringer-vi-ble-ikke-hort-og-det-er-sarende/s/80-99-31823"
+   ],
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Eramet%20Norway",
+   "kommentar": "Antall «rundt 20» permitterte fra Avisen Agder 07.12.26; Lister24 skriver 20. Tidligere (02.11.26) var permitteringer bare varslet som mulige. Beslutningen ble gitt på allmøte mandag 7. desember. Brreg oppgir 248 ansatte ved underenheten Eramet Norway AS avd. Kvinesdal, ikke antall berørte.",
+   "orgnr": "980518647",
+   "brreg_navn": "ERAMET NORWAY AS"
+  },
   {
    "id": "andersen-mek-verksted-2026-12",
    "selskap": "Andersen Mek. Verksted AS (Flekkefjord)",
@@ -766,26 +830,6 @@
    "orgnr": "934990323",
    "brreg_navn": "KOMPELLA MOTTAKSDRIFT AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kompella%20Mottaksdrift%20AS"
-  },
-  {
-   "id": "eramet-kvinesdal-2026-11",
-   "selskap": "Eramet Norway (Kvinesdal)",
-   "sok": "ERAMET NORWAY AS",
-   "antall": null,
-   "enhet": "ansatte",
-   "omfang": "Smelteverket i Kvinesdal (om lag 210 ansatte)",
-   "status": "permittering",
-   "dato": "2026-11-02",
-   "sektor": "Industri / smelteverk",
-   "oppsummering": "Ledelsen ved Eramet i Kvinesdal anbefaler å stanse én av tre smelteovner fra nyttår på grunn av lavere salg, dårligere priser og høye energikostnader. De om lag 210 ansatte er varslet om at mulige permitteringer skal drøftes, og permitteringer fra januar 2027 er sannsynlig.",
-   "kilder": [
-    "https://www.nrk.no/sorlandet/kan-bli-permittert-1.18071493",
-    "https://www.avisenagder.no/tillitsvalg-om-permitteringsfaren-vi-klamrer-oss-til-hapet-og-er-positive-til-the-bitter-end/s/80-99-21531"
-   ],
-   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Eramet%20Norway",
-   "kommentar": "Antall berørte er ikke oppgitt; ca. 210 ansatte er varslet om drøfting av permitteringer.",
-   "orgnr": "980518647",
-   "brreg_navn": "ERAMET NORWAY AS"
   },
   {
    "id": "moller-bil-ganddal-2026-11",
