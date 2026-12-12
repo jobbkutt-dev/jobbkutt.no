@@ -1,6 +1,45 @@
 {
- "oppdatert": "2026-12-12T11:53+01:00",
+ "oppdatert": "2026-12-12T13:28:01+01:00",
  "saker": [
+  {
+   "id": "wood-group-norway-2026-12",
+   "selskap": "Wood Group Norway AS (Sandefjord)",
+   "sok": "WOOD GROUP NORWAY AS",
+   "antall": 200,
+   "enhet": "stillinger",
+   "omfang": "Rundt 200 stillinger forsvinner for godt; selskapet har så langt permittert flere titalls ansatte",
+   "status": "vedtatt",
+   "dato": "2026-12-11",
+   "sektor": "Olje og gass",
+   "oppsummering": "Wood Group Norway, med hovedkontor i Sandefjord, skal kutte rundt 200 stillinger for godt, ifølge Sandefjords Blad 11. desember. Avisen skriver at om lag hver fjerde ansatt mister jobben. Selskapet har så langt permittert flere titalls ansatte, men opplyser ikke hvor mange ved hovedkontoret i Sandefjord som blir berørt av nedbemanningen. Den 2. desember meldte samme avis at minst 17 ansatte var permittert, og at selskapet gjennomgikk virksomheten i Norge for å tilpasse seg markedet.",
+   "kilder": [
+    "https://www.sb.no/kutt-i-storbedrift-med-hovedkontor-i-sandefjord-kan-fore-til-reduksjon-i-antall-ansatte/s/80-73-51338",
+    "https://www.sb.no/hver-fjerde-ansatt-mister-jobben-reduserer-arbeidsstyrken-med-cirka-200-roller/s/80-73-55034"
+   ],
+   "orgnr": "976802357",
+   "brreg_navn": "WOOD GROUP NORWAY AS",
+   "kommentar": "Antall «rundt 200» stillinger fra Sandefjords Blad 11.12.26 (betalingsmur); bildeteksten sier «rundt 200 ansatte», og overskriften «cirka 200 roller». Oppdatert fra permittering (minst 17 permitterte, Sandefjords Blad 02.12.26). Brreg oppgir 809 ansatte i selskapet totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Wood%20Group%20Norway%20AS"
+  },
+  {
+   "id": "aludyne-norway-2026-12",
+   "selskap": "Aludyne Norway AS (Farsund)",
+   "sok": "ALUDYNE NORWAY AS",
+   "antall": 45,
+   "enhet": "ansatte",
+   "omfang": "Bildelfabrikken i Farsund; permitteringer som berører inntil 45 ansatte etter svikt i omsetningen",
+   "status": "permittering",
+   "dato": "2026-12-11",
+   "sektor": "Industri (bildeler)",
+   "oppsummering": "Bildelfabrikken Aludyne i Farsund må permittere ansatte etter at omsetningen har sviktet, ifølge Lister24. Inntil 45 ansatte blir berørt av permitteringene.",
+   "kilder": [
+    "https://www.lister24.no/nyheter/n/r8gk4m/maa-permittere-etter-omsetningssvikt"
+   ],
+   "orgnr": "919789891",
+   "brreg_navn": "ALUDYNE NORWAY AS",
+   "kommentar": "Antall «inntil 45» ansatte fra overskriften i Lister24 11.12.26 (betalingsmur); ingressen sier «rundt 45 personer». Brreg oppgir 243 ansatte i selskapet totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aludyne%20Norway%20AS"
+  },
   {
    "id": "oslo-universitetssykehus-2026-12",
    "selskap": "Oslo universitetssykehus HF",
@@ -42,6 +81,25 @@
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kongsberg%20Maritime%20AS"
   },
   {
+   "id": "usbl-tranby-2026-12",
+   "selskap": "Boligbyggelaget Usbl (Tranby)",
+   "sok": "BOLIGBYGGELAGET USBL",
+   "antall": 8,
+   "enhet": "ansatte",
+   "omfang": "Usbl-avdelingen på Tranby i Lier legges ned; åtte ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-10",
+   "sektor": "Boligbyggelag / eiendom",
+   "oppsummering": "Boligbyggelaget Usbl legger ned en avdeling på Tranby i Lier, og åtte ansatte mister jobben, ifølge Lierposten. Avisen skriver at dette skjer til tross for millionoverskudd året før, og at nedbemanningen ved kontoret ikke får betydning for selskapets pågående prosjekter.",
+   "kilder": [
+    "https://www.lierposten.no/atte-ansatte-mister-jobben-pa-tranby-det-er-klart-dette-preger-oss/s/80-65-9859"
+   ],
+   "orgnr": "950285680",
+   "brreg_navn": "BOLIGBYGGELAGET USBL",
+   "kommentar": "Antall 8 ansatte som mister jobben fra overskriften i Lierposten 10.12.26 (betalingsmur). Ingressen sier at boligbyggelaget Usbl legger ned en avdeling på Tranby, og bildeteksten omtaler nedbemanningen av Usbl-kontoret på Tranby. Brreg oppgir 363 ansatte i Boligbyggelaget Usbl totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Boligbyggelaget%20Usbl"
+  },
+  {
    "id": "apotek-1-servicekontor-2026-12",
    "selskap": "Apotek 1 (servicekontoret i Lørenskog)",
    "sok": "APOTEK 1 GRUPPEN AS",
@@ -59,6 +117,47 @@
    "brreg_navn": "APOTEK 1 GRUPPEN AS",
    "kommentar": "Antall 60 (netto årsverk) fra selskapets pressemelding 09.12.26; brutto 70 årsverk forsvinner. Brreg oppgir 7 071 ansatte i Apotek 1 Gruppen AS, ikke antall berørte. Kilden er selskapets egen pressemelding.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Apotek%201"
+  },
+  {
+   "id": "helse-bergen-2026-12",
+   "selskap": "Helse Bergen HF",
+   "sok": "HELSE BERGEN HF",
+   "antall": 250,
+   "enhet": "årsverk",
+   "omfang": "Planlagt reduksjon av lønnskostnadene tilsvarende 250 årsverk i 2027, i hovedsak gjennom naturlig avgang og ubesatte stillinger",
+   "status": "varslet",
+   "dato": "2026-12-09",
+   "sektor": "Offentlig forvaltning / helse",
+   "oppsummering": "Helse Bergen vil redusere lønnskostnadene tilsvarende 250 årsverk i 2027 for å få budsjettet for neste år til å gå opp, ifølge Bergensavisen. Det går fram av det foreløpige budsjettforslaget, og alle enheter i foretaket skal redusere antall årsverk. Det meste skal tas gjennom naturlig avgang og ved å la stillinger stå ubesatt. Tillitsvalgte fra 14 fagforeninger og vernetjenesten mener budsjettet samlet sett ikke er realistisk. Styret i Helse Bergen skal behandle budsjettet 17. desember.",
+   "kilder": [
+    "https://www.ba.no/helse-bergen-planlegger-a-kutte-250-arsverk-ikke-realistisk/s/80-8-147418",
+    "https://www.vg.no/nyheter/i/pMA8JX/helse-bergen-foreslaar-aa-kutte-250-stillinger-neste-aar"
+   ],
+   "orgnr": "983974724",
+   "brreg_navn": "HELSE BERGEN HF",
+   "kommentar": "Antall 250 årsverk fra Bergensavisen 09.12.26. VG (NTB) skriver «250 stillinger». Brreg oppgir 14 709 ansatte totalt, ikke antall berørte. Plan i foreløpig budsjettforslag; styret skal behandle budsjettet 17.12.26.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Bergen%20HF"
+  },
+  {
+   "id": "mathias-bjorge-2026-12",
+   "selskap": "Mathias Bjørge AS (Ålesund)",
+   "sok": "MATHIAS BJØRGE AS",
+   "antall": 118,
+   "enhet": "ansatte",
+   "omfang": "Fiskeforedlingsbedriften på Ellingsøya; konkurs etter oppbud, 118 ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-09",
+   "sektor": "Sjømat / fiskeforedling",
+   "oppsummering": "Fiskeforedlingsbedriften Mathias Bjørge AS på Ellingsøya i Ålesund er konkurs etter at styret 8. desember besluttet å begjære oppbud, og 118 ansatte mister jobben. Familiebedriften har produsert saltfisk og klippfisk siden 1962 og satset senere stort på lakseforedling. Selskapet peker på at laksesatsingen ikke ga de forventede resultatene, med krevende markedsforhold og problemer under innkjøringen av den nye fabrikken. Gjelden er på nær 180 millioner kroner, og det er foreløpig uklart om virksomheten kan selges samlet.",
+   "kilder": [
+    "https://e24.no/naeringsliv/i/xJ3B6j/konkurs-etter-laksesatsing-118-ansatte-mister-jobben",
+    "https://www.nrk.no/mr/fiskeribedrifta-mathias-bjorge-pa-ellingsoya-er-konkurs-1.18095362",
+    "https://www.nettavisen.no/nyheter/mathias-bjorge-as-melder-oppbud-og-118-ansatte-mister-jobben/s/80-95-323705"
+   ],
+   "orgnr": "995471175",
+   "brreg_navn": "MATHIAS BJØRGE AS",
+   "kommentar": "Antall 118 ansatte som mister jobben fra E24, NRK og Nettavisen 09.12.26; Brreg oppgir også 118 ansatte. Styret besluttet oppbud 08.12.26 (Nettavisen); konkurs registrert i Brreg 09.12.26. NRK skriver at mange av de ansatte har vært permittert den siste tiden. Konkursen står også i konkurslisten fra Brreg.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Mathias%20Bj%C3%B8rge%20AS"
   },
   {
    "id": "pink-by-utseende-kristiansand-2026-12",
@@ -203,25 +302,6 @@
    "brreg_navn": "LUNDAMO AUTO AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Lundamo%20Auto%20AS",
    "kommentar": "Antall fra Brreg (10 ansatte). Bostyrer oppgir 7–8 berørte ansatte, alle oppsagt (E24 03.12.26); Nidaros: 7 ansatte."
-  },
-  {
-   "id": "wood-group-norway-2026-12",
-   "selskap": "Wood Group Norway AS (Sandefjord)",
-   "sok": "WOOD GROUP NORWAY AS",
-   "antall": 17,
-   "enhet": "ansatte",
-   "omfang": "Minst 17 permitterte; uavklart hvor mange som jobber ved hovedkontoret",
-   "status": "permittering",
-   "dato": "2026-12-02",
-   "sektor": "Olje og gass",
-   "oppsummering": "Wood Group Norway, med hovedkontor i Sandefjord, har permittert minst 17 ansatte. Selskapet opplyser at det gjennomgår virksomheten i Norge for å tilpasse seg markedsforholdene, og det kan føre til færre ansatte.",
-   "kilder": [
-    "https://www.sb.no/kutt-i-storbedrift-med-hovedkontor-i-sandefjord-kan-fore-til-reduksjon-i-antall-ansatte/s/80-73-51338"
-   ],
-   "orgnr": "976802357",
-   "brreg_navn": "WOOD GROUP NORWAY AS",
-   "kommentar": "Antall «minst 17» fra Sandefjords Blad 02.12.26. Brreg oppgir 809 ansatte i selskapet totalt, ikke antall berørte.",
-   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Wood%20Group%20Norway%20AS"
   },
   {
    "id": "nte-2026-12",
