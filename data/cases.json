@@ -1,6 +1,65 @@
 {
- "oppdatert": "2026-12-08T15:12+01:00",
+ "oppdatert": "2026-12-12T11:53+01:00",
  "saker": [
+  {
+   "id": "oslo-universitetssykehus-2026-12",
+   "selskap": "Oslo universitetssykehus HF",
+   "sok": "OSLO UNIVERSITETSSYKEHUS HF",
+   "antall": 600,
+   "enhet": "årsverk",
+   "omfang": "Planlagt nedbemanning med rundt 600 årsverk i 2027, i hovedsak gjennom naturlig avgang og redusert innleie",
+   "status": "varslet",
+   "dato": "2026-12-10",
+   "sektor": "Offentlig forvaltning / helse",
+   "oppsummering": "Ledelsen ved Oslo universitetssykehus planlegger å nedbemanne med rundt 600 årsverk neste år, ifølge Dagbladet. Stabsdirektøren bekrefter planen. Ifølge budsjettforslaget skal 105 årsverk tas i klinikkene, 132 gjennom mer aktiv bemanningsstyring og 350–400 gjennom «strukturelle tiltak». Kuttene skal i hovedsak skje ved naturlig avgang, redusert innleie og begrenset erstatning ved fravær. Budsjettet behandles av styret neste uke, og de tillitsvalgte uttrykker bekymring.",
+   "kilder": [
+    "https://www.dagbladet.no/nyheter/oslo-universitetssykehus-ma-spare-vil-kutte-600-arsverk/85530066"
+   ],
+   "orgnr": "993467049",
+   "brreg_navn": "OSLO UNIVERSITETSSYKEHUS HF",
+   "kommentar": "Antall 600 årsverk fra Dagbladet 10.12.26. Brreg oppgir 26 474 ansatte totalt, ikke antall berørte. Plan i ledelsens budsjettforslag; styret skal behandle budsjettet neste uke.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Oslo%20universitetssykehus%20HF"
+  },
+  {
+   "id": "kongsberg-maritime-2026-12",
+   "selskap": "Kongsberg Maritime AS",
+   "sok": "KONGSBERG MARITIME AS",
+   "antall": 70,
+   "enhet": "ansatte",
+   "omfang": "Reduserer bemanningen i Norge med 70, hovedsakelig i service og ettermarked på Sunnmøre",
+   "status": "vedtatt",
+   "dato": "2026-12-10",
+   "sektor": "Industri / maritim",
+   "oppsummering": "Kongsberg Maritime reduserer bemanningen med 70 av totalt 3 700 ansatte i Norge, ifølge kommunikasjonsdirektøren til Laagendalsposten. Kuttene rammer i hovedsak service- og ettermarkedet, der mesteparten av aktiviteten ligger på Sunnmøre. Selskapet viser til lavere behov for service i internasjonal skipsfart. Nedbemanningen er del av et forbedringsprogram på 600 millioner kroner som ble varslet i juni, og de berørte har fått tilbud om blant annet pensjonsløsninger og sluttpakker.",
+   "kilder": [
+    "https://www.laagendalsposten.no/kongsberg-maritime-i-norge-reduserer-med-70-ansatte/s/80-64-20718",
+    "https://www.nettavisen.no/nyheter/kongsberg-maritime-kutter-70-ansatte-i-norge/s/80-95-328070",
+    "https://www.metalsupply.no/article/view/1261554/kongsberg_maritime_kutter_70_ansatte_sunnmore_rammes_hardest"
+   ],
+   "orgnr": "979750730",
+   "brreg_navn": "KONGSBERG MARITIME AS",
+   "kommentar": "Antall 70 fra Laagendalsposten 10.12.26. Brreg oppgir 3 671 ansatte totalt, ikke antall berørte. Programmet ble varslet i juni 2026; nyheten om 70 i Norge kom 10.12.26.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kongsberg%20Maritime%20AS"
+  },
+  {
+   "id": "apotek-1-servicekontor-2026-12",
+   "selskap": "Apotek 1 (servicekontoret i Lørenskog)",
+   "sok": "APOTEK 1 GRUPPEN AS",
+   "antall": 60,
+   "enhet": "årsverk",
+   "omfang": "Servicekontoret i Lørenskog; 70 årsverk forsvinner og 10 opprettes, netto reduksjon på 60 årsverk",
+   "status": "varslet",
+   "dato": "2026-12-09",
+   "sektor": "Varehandel / apotek",
+   "oppsummering": "Apotek 1 forenkler servicekontoret i Lørenskog, som i dag har 395 årsverk. 70 årsverk forsvinner og 10 nye opprettes, en netto reduksjon på 60 årsverk, ifølge selskapets pressemelding. Administrerende direktør sier selskapet skal ta godt vare på de berørte. Medarbeidere i apotek og lager er ikke berørt.",
+   "kilder": [
+    "https://kommunikasjon.ntb.no/pressemelding/19171160/apotek-1-forenkler-servicekontoret-og-reduserer-bemanningen-med-60-arsverk?lang=no&publisherId=17848936"
+   ],
+   "orgnr": "983044778",
+   "brreg_navn": "APOTEK 1 GRUPPEN AS",
+   "kommentar": "Antall 60 (netto årsverk) fra selskapets pressemelding 09.12.26; brutto 70 årsverk forsvinner. Brreg oppgir 7 071 ansatte i Apotek 1 Gruppen AS, ikke antall berørte. Kilden er selskapets egen pressemelding.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Apotek%201"
+  },
   {
    "id": "pink-by-utseende-kristiansand-2026-12",
    "selskap": "Pink By Utseende.no Kristiansand AS (Sørlandssenteret)",

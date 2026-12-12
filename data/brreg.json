@@ -1,7 +1,40 @@
 {
- "oppdatert": "2026-12-08T08:53",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-11",
+ "oppdatert": "2026-12-12T11:52",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-15",
  "enheter": [
+  {
+   "orgnr": "914724759",
+   "navn": "JANS BYGGESERVICE & SØNN AS",
+   "type": "konkurs",
+   "dato": "2026-12-10",
+   "antallAnsatte": 12,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "MOSS",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/914724759"
+  },
+  {
+   "orgnr": "995471175",
+   "navn": "MATHIAS BJØRGE AS",
+   "type": "konkurs",
+   "dato": "2026-12-09",
+   "antallAnsatte": 118,
+   "bransje": "Produksjon av saltfisk, tørrfisk og klippfisk",
+   "naeringskode": "10.201",
+   "kommune": "ÅLESUND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/995471175"
+  },
+  {
+   "orgnr": "988118230",
+   "navn": "PARKEN GRILL & CAFEBAR AS",
+   "type": "konkurs",
+   "dato": "2026-12-08",
+   "antallAnsatte": 12,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "SEL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/988118230"
+  },
   {
    "orgnr": "913148584",
    "navn": "AM PROSJEKT AS",
