@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-15T08:51",
+ "oppdatert": "2026-12-15T11:55:19+01:00",
  "saker": [
   {
    "id": "wood-group-norway-2026-12",
@@ -1428,12 +1428,13 @@
     "https://handelswatch.no/nyheter/dagligvarer/article19736230.ece",
     "https://www.kode24.no/artikkel/rema-1000-kutter-130-folk-utelukker-ikke-at-utviklere-rammes/275376",
     "https://www.nettavisen.no/nyheter/rema-kutter-130-stillinger/s/30-95-24053",
-    "https://www.dn.no/handel/rema-1000-nedbemanner/2-1-2058490"
+    "https://www.dn.no/handel/rema-1000-nedbemanner/2-1-2058490",
+    "https://handelswatch.no/nyheter/dagligvarer/article19879814.ece"
    ],
    "orgnr": "982254604",
    "brreg_navn": "REMA 1000 NORGE AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Rema%201000%20Norge%20AS",
-   "kommentar": null
+   "kommentar": "Oppdatering 14.12.26 (HandelsWatch): Rema 1000 opplyser at nedbemanningen på 130 ansatte i administrasjonen er så godt som ferdigstilt; ny organisasjon i drift ved årsskiftet."
   },
   {
    "id": "isbilen-2026-10",
