@@ -1,7 +1,117 @@
 {
- "oppdatert": "2026-12-14T14:53",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-17",
+ "oppdatert": "2026-12-15T08:51",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-18",
  "enheter": [
+  {
+   "orgnr": "834965542",
+   "navn": "BERGEN STREET FOOD AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 39,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "BERGEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/834965542"
+  },
+  {
+   "orgnr": "935997879",
+   "navn": "ERA DRIFT AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 14,
+   "bransje": "Godstransport på vei",
+   "naeringskode": "49.410",
+   "kommune": "ÅLESUND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935997879"
+  },
+  {
+   "orgnr": "934873009",
+   "navn": "IMMERBYGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 10,
+   "bransje": "Snekkerarbeid",
+   "naeringskode": "43.320",
+   "kommune": "ASKER",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934873009"
+  },
+  {
+   "orgnr": "931638920",
+   "navn": "LØDØEN BYGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 16,
+   "bransje": "Utvikling og salg av byggeprosjekter",
+   "naeringskode": "68.120",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931638920"
+  },
+  {
+   "orgnr": "916156278",
+   "navn": "PRAKT AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 11,
+   "bransje": "Skjønnhetspleie",
+   "naeringskode": "96.220",
+   "kommune": "BERGEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/916156278"
+  },
+  {
+   "orgnr": "833331752",
+   "navn": "TBM & ANLEGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 14,
+   "bransje": "Grunnarbeid",
+   "naeringskode": "43.120",
+   "kommune": "ULLENSVANG",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/833331752"
+  },
+  {
+   "orgnr": "928314855",
+   "navn": "KOMPETANSEPARTNERHELSE AS",
+   "type": "avvikling",
+   "dato": "2026-12-14",
+   "antallAnsatte": 15,
+   "bransje": "Rengjøring av bygninger",
+   "naeringskode": "81.210",
+   "kommune": "NORDRE FOLLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/928314855"
+  },
+  {
+   "orgnr": "931508830",
+   "navn": "FLIPP EIENDOMSTJENESTER AS",
+   "type": "tvangsavvikling",
+   "dato": "2026-12-14",
+   "antallAnsatte": 16,
+   "bransje": "Rørleggerarbeid",
+   "naeringskode": "43.221",
+   "kommune": "STAVANGER",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931508830"
+  },
+  {
+   "orgnr": "928651908",
+   "navn": "INNLANDET GOKARTSENTER AS",
+   "type": "konkurs",
+   "dato": "2026-12-11",
+   "antallAnsatte": 12,
+   "bransje": "Aktiviteter utført av utflukts- og eventarrangører",
+   "naeringskode": "79.121",
+   "kommune": "ELVERUM",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/928651908"
+  },
+  {
+   "orgnr": "911674823",
+   "navn": "OEM AKVA AS",
+   "type": "konkurs",
+   "dato": "2026-12-11",
+   "antallAnsatte": 10,
+   "bransje": "Fiske og fangst i sjø",
+   "naeringskode": "03.110",
+   "kommune": "ØRLAND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/911674823"
+  },
   {
    "orgnr": "914724759",
    "navn": "JANS BYGGESERVICE & SØNN AS",
@@ -128,22 +238,22 @@
    "navn": "FMCO BYGG AS",
    "type": "konkurs",
    "dato": "2026-12-01",
-   "antallAnsatte": 22,
+   "antallAnsatte": 15,
    "bransje": "Oppføring av bygninger",
    "naeringskode": "41.000",
    "kommune": "OSLO",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934118057"
   },
   {
-   "orgnr": "934782968",
-   "navn": "LEKNES TAXI AS",
+   "orgnr": "920288650",
+   "navn": "JAZZY BEE AS",
    "type": "konkurs",
    "dato": "2026-12-01",
-   "antallAnsatte": 12,
-   "bransje": "Passasjertransport utenom rutetabell",
-   "naeringskode": "49.320",
-   "kommune": "VESTVÅGØY",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934782968"
+   "antallAnsatte": 11,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "LØRENSKOG",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/920288650"
   },
   {
    "orgnr": "931844776",
@@ -155,6 +265,17 @@
    "naeringskode": "47.710",
    "kommune": "STAVANGER",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931844776"
+  },
+  {
+   "orgnr": "934782968",
+   "navn": "LEKNES TAXI AS",
+   "type": "konkurs",
+   "dato": "2026-12-01",
+   "antallAnsatte": 12,
+   "bransje": "Passasjertransport utenom rutetabell",
+   "naeringskode": "49.320",
+   "kommune": "VESTVÅGØY",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934782968"
   },
   {
    "orgnr": "933886328",
@@ -201,11 +322,22 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929440390"
   },
   {
+   "orgnr": "928488527",
+   "navn": "FALLGARD KYSTRENOVASJON AS",
+   "type": "avvikling",
+   "dato": "2026-11-28",
+   "antallAnsatte": 10,
+   "bransje": "Innsamling av ikke-farlig avfall",
+   "naeringskode": "38.110",
+   "kommune": "HERØY",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/928488527"
+  },
+  {
    "orgnr": "926493647",
    "navn": "NORSE ATLANTIC AIRWAYS AS",
    "type": "konkurs",
    "dato": "2026-11-27",
-   "antallAnsatte": 304,
+   "antallAnsatte": 299,
    "bransje": "Lufttransport med passasjerer",
    "naeringskode": "51.100",
    "kommune": "ARENDAL",
@@ -356,17 +488,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/924989467"
   },
   {
-   "orgnr": "981647459",
-   "navn": "ISFJORD NORWAY AS",
-   "type": "konkurs",
-   "dato": "2026-11-16",
-   "antallAnsatte": 247,
-   "bransje": "Frysing og videre bearbeiding av fisk, skalldyr og bløtdyr",
-   "naeringskode": "10.203",
-   "kommune": "ORKLAND",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/981647459"
-  },
-  {
    "orgnr": "914788269",
    "navn": "LILLEHAMMER PIZZERIA OG RISTAURANTE AS",
    "type": "konkurs",
@@ -376,6 +497,17 @@
    "naeringskode": "56.110",
    "kommune": "LILLEHAMMER",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/914788269"
+  },
+  {
+   "orgnr": "981647459",
+   "navn": "ISFJORD NORWAY AS",
+   "type": "konkurs",
+   "dato": "2026-11-16",
+   "antallAnsatte": 247,
+   "bransje": "Frysing og videre bearbeiding av fisk, skalldyr og bløtdyr",
+   "naeringskode": "10.203",
+   "kommune": "ORKLAND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/981647459"
   },
   {
    "orgnr": "917899118",
@@ -404,7 +536,7 @@
    "navn": "TAPPERIET BISTRO AS",
    "type": "avvikling",
    "dato": "2026-11-13",
-   "antallAnsatte": 28,
+   "antallAnsatte": 29,
    "bransje": "Drift av restauranter",
    "naeringskode": "56.110",
    "kommune": "MOSKENES",
@@ -431,17 +563,6 @@
    "naeringskode": "56.110",
    "kommune": "SKIEN",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/933371778"
-  },
-  {
-   "orgnr": "987020075",
-   "navn": "RØYNSTRAND ENTREPRENØR AS",
-   "type": "konkurs",
-   "dato": "2026-11-12",
-   "antallAnsatte": 64,
-   "bransje": "Oppføring av bygninger",
-   "naeringskode": "41.000",
-   "kommune": "ULLENSVANG",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/987020075"
   },
   {
    "orgnr": "935762359",
@@ -475,6 +596,17 @@
    "naeringskode": "43.320",
    "kommune": "FREDRIKSTAD",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/930695874"
+  },
+  {
+   "orgnr": "987020075",
+   "navn": "RØYNSTRAND ENTREPRENØR AS",
+   "type": "konkurs",
+   "dato": "2026-11-12",
+   "antallAnsatte": 64,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "ULLENSVANG",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/987020075"
   },
   {
    "orgnr": "918714227",
@@ -576,17 +708,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/831877782"
   },
   {
-   "orgnr": "934804538",
-   "navn": "DRAMMEN BYGG OG REHABILITERING AS",
-   "type": "konkurs",
-   "dato": "2026-11-06",
-   "antallAnsatte": 11,
-   "bransje": "Oppføring av bygninger",
-   "naeringskode": "41.000",
-   "kommune": "DRAMMEN",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934804538"
-  },
-  {
    "orgnr": "922853827",
    "navn": "POLLETT BISLETT AS",
    "type": "konkurs",
@@ -596,6 +717,17 @@
    "naeringskode": "56.300",
    "kommune": "OSLO",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922853827"
+  },
+  {
+   "orgnr": "934804538",
+   "navn": "DRAMMEN BYGG OG REHABILITERING AS",
+   "type": "konkurs",
+   "dato": "2026-11-06",
+   "antallAnsatte": 11,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "DRAMMEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/934804538"
   },
   {
    "orgnr": "968787551",
@@ -701,7 +833,7 @@
    "navn": "BALDER BULK AS",
    "type": "konkurs",
    "dato": "2026-11-02",
-   "antallAnsatte": 151,
+   "antallAnsatte": 10,
    "bransje": "Godstransport på vei",
    "naeringskode": "49.410",
    "kommune": "ULLENSAKER",
@@ -1138,17 +1270,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/911585499"
   },
   {
-   "orgnr": "871051852",
-   "navn": "BODØ MANAGEMENT AS",
-   "type": "konkurs",
-   "dato": "2026-10-12",
-   "antallAnsatte": 27,
-   "bransje": "Utleie av egen eller leid fast eiendom",
-   "naeringskode": "68.200",
-   "kommune": "BODØ",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/871051852"
-  },
-  {
    "orgnr": "932120534",
    "navn": "MARINE HYBRID SOLUTIONS AS",
    "type": "konkurs",
@@ -1169,6 +1290,17 @@
    "naeringskode": "56.110",
    "kommune": "BODØ",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/994744305"
+  },
+  {
+   "orgnr": "871051852",
+   "navn": "BODØ MANAGEMENT AS",
+   "type": "konkurs",
+   "dato": "2026-10-12",
+   "antallAnsatte": 27,
+   "bransje": "Utleie av egen eller leid fast eiendom",
+   "naeringskode": "68.200",
+   "kommune": "BODØ",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/871051852"
   },
   {
    "orgnr": "933216225",
@@ -1248,17 +1380,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/912018571"
   },
   {
-   "orgnr": "926717669",
-   "navn": "AK INVEST VIKEN AS",
-   "type": "konkurs",
-   "dato": "2026-10-06",
-   "antallAnsatte": 16,
-   "bransje": "Grunnarbeid",
-   "naeringskode": "43.120",
-   "kommune": "NORDRE FOLLO",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/926717669"
-  },
-  {
    "orgnr": "922259372",
    "navn": "EVENES GRILL AS",
    "type": "konkurs",
@@ -1268,17 +1389,6 @@
    "naeringskode": "56.110",
    "kommune": "EVENES",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922259372"
-  },
-  {
-   "orgnr": "926868071",
-   "navn": "ROSFJORD LANDHANDEL AS",
-   "type": "konkurs",
-   "dato": "2026-10-06",
-   "antallAnsatte": 10,
-   "bransje": "Detaljhandel med bredt vareutvalg med hovedvekt på nærings- og nytelsesmidler",
-   "naeringskode": "47.110",
-   "kommune": "LYNGDAL",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/926868071"
   },
   {
    "orgnr": "933725685",
@@ -1312,6 +1422,28 @@
    "naeringskode": "49.410",
    "kommune": "TROMSØ",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/965782621"
+  },
+  {
+   "orgnr": "926717669",
+   "navn": "AK INVEST VIKEN AS",
+   "type": "konkurs",
+   "dato": "2026-10-06",
+   "antallAnsatte": 16,
+   "bransje": "Grunnarbeid",
+   "naeringskode": "43.120",
+   "kommune": "NORDRE FOLLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/926717669"
+  },
+  {
+   "orgnr": "926868071",
+   "navn": "ROSFJORD LANDHANDEL AS",
+   "type": "konkurs",
+   "dato": "2026-10-06",
+   "antallAnsatte": 10,
+   "bransje": "Detaljhandel med bredt vareutvalg med hovedvekt på nærings- og nytelsesmidler",
+   "naeringskode": "47.110",
+   "kommune": "LYNGDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/926868071"
   },
   {
    "orgnr": "934884027",
@@ -1490,17 +1622,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/933303497"
   },
   {
-   "orgnr": "837079462",
-   "navn": "EDHOLMEN AS",
-   "type": "konkurs",
-   "dato": "2026-09-24",
-   "antallAnsatte": 36,
-   "bransje": "Drift av restauranter",
-   "naeringskode": "56.110",
-   "kommune": "OSLO",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/837079462"
-  },
-  {
    "orgnr": "994495461",
    "navn": "TRESTANDARD BYGG AS",
    "type": "konkurs",
@@ -1510,6 +1631,17 @@
    "naeringskode": "41.000",
    "kommune": "OSLO",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/994495461"
+  },
+  {
+   "orgnr": "837079462",
+   "navn": "EDHOLMEN AS",
+   "type": "konkurs",
+   "dato": "2026-09-24",
+   "antallAnsatte": 36,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/837079462"
   },
   {
    "orgnr": "987668059",
@@ -1534,17 +1666,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/814092372"
   },
   {
-   "orgnr": "937138938",
-   "navn": "AURSKOG RESTAURANTDRIFT AS",
-   "type": "konkurs",
-   "dato": "2026-09-17",
-   "antallAnsatte": 28,
-   "bransje": "Drift av restauranter",
-   "naeringskode": "56.110",
-   "kommune": "AURSKOG-HØLAND",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/937138938"
-  },
-  {
    "orgnr": "935919096",
    "navn": "GARDEN SHOP AS",
    "type": "konkurs",
@@ -1556,15 +1677,15 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935919096"
   },
   {
-   "orgnr": "824596182",
-   "navn": "NIDAROS TRANSPORT AS",
+   "orgnr": "937138938",
+   "navn": "AURSKOG RESTAURANTDRIFT AS",
    "type": "konkurs",
-   "dato": "2026-09-16",
-   "antallAnsatte": 33,
-   "bransje": "Andre post- og budtjenester",
-   "naeringskode": "53.200",
-   "kommune": "STJØRDAL",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/824596182"
+   "dato": "2026-09-17",
+   "antallAnsatte": 28,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "AURSKOG-HØLAND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/937138938"
   },
   {
    "orgnr": "927146282",
@@ -1598,6 +1719,17 @@
    "naeringskode": "43.120",
    "kommune": "ASKØY",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/932384027"
+  },
+  {
+   "orgnr": "824596182",
+   "navn": "NIDAROS TRANSPORT AS",
+   "type": "konkurs",
+   "dato": "2026-09-16",
+   "antallAnsatte": 33,
+   "bransje": "Andre post- og budtjenester",
+   "naeringskode": "53.200",
+   "kommune": "STJØRDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/824596182"
   },
   {
    "orgnr": "922843570",
@@ -1688,17 +1820,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935942403"
   },
   {
-   "orgnr": "921309279",
-   "navn": "MALER OG BYGGTJENESTER AS",
-   "type": "konkurs",
-   "dato": "2026-09-10",
-   "antallAnsatte": 15,
-   "bransje": "Kombinerte tjenester tilknyttet eiendomsdrift",
-   "naeringskode": "81.100",
-   "kommune": "LILLEHAMMER",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/921309279"
-  },
-  {
    "orgnr": "936120121",
    "navn": "COLOR BAR NORGE AS",
    "type": "tvangsavvikling",
@@ -1708,6 +1829,17 @@
    "naeringskode": "96.210",
    "kommune": "BERGEN",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/936120121"
+  },
+  {
+   "orgnr": "921309279",
+   "navn": "MALER OG BYGGTJENESTER AS",
+   "type": "konkurs",
+   "dato": "2026-09-10",
+   "antallAnsatte": 15,
+   "bransje": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "naeringskode": "81.100",
+   "kommune": "LILLEHAMMER",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/921309279"
   },
   {
    "orgnr": "990574243",
@@ -1721,17 +1853,6 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/990574243"
   },
   {
-   "orgnr": "931519174",
-   "navn": "BAR AND BEEF AS",
-   "type": "konkurs",
-   "dato": "2026-09-08",
-   "antallAnsatte": 19,
-   "bransje": "Drift av restauranter",
-   "naeringskode": "56.110",
-   "kommune": "OSLO",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931519174"
-  },
-  {
    "orgnr": "923107975",
    "navn": "CMS BYGG OG ANLEGG AS",
    "type": "konkurs",
@@ -1741,6 +1862,17 @@
    "naeringskode": "41.000",
    "kommune": "OSLO",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/923107975"
+  },
+  {
+   "orgnr": "931519174",
+   "navn": "BAR AND BEEF AS",
+   "type": "konkurs",
+   "dato": "2026-09-08",
+   "antallAnsatte": 19,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931519174"
   },
   {
    "orgnr": "933247651",
@@ -1831,6 +1963,17 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929219384"
   },
   {
+   "orgnr": "875992252",
+   "navn": "SOGSTIEIKA BARNEHAGE SA",
+   "type": "avvikling",
+   "dato": "2026-08-31",
+   "antallAnsatte": 22,
+   "bransje": "Førskoleundervisning og drift av barnehager",
+   "naeringskode": "85.100",
+   "kommune": "FROGN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/875992252"
+  },
+  {
    "orgnr": "936537049",
    "navn": "KONTORRAMA AS",
    "type": "konkurs",
@@ -1862,17 +2005,6 @@
    "naeringskode": "43.340",
    "kommune": "SURNADAL",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/929581350"
-  },
-  {
-   "orgnr": "875992252",
-   "navn": "SOGSTIEIKA BARNEHAGE SA",
-   "type": "avvikling",
-   "dato": "2026-08-31",
-   "antallAnsatte": 21,
-   "bransje": "Førskoleundervisning og drift av barnehager",
-   "naeringskode": "85.100",
-   "kommune": "FROGN",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/875992252"
   },
   {
    "orgnr": "889800542",
