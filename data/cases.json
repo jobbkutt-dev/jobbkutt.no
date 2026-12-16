@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-16T08:58:19+01:00",
+ "oppdatert": "2026-12-16T11:59:39+01:00",
  "saker": [
   {
    "id": "narvesen-alti-arendal-2026-12",
@@ -19,6 +19,64 @@
    "kommentar": "Antall 8 ansatte fra Brreg (underenheten NARVESEN BUTIKKEN 498, Vesterveien 4, Arendal, registrert 8 ansatte). Agderposten 16.12.26 (betalingsmur; overskrift og ingress) skriver at seks ansatte mister jobben: https://www.agderposten.no/nyheter/n/GPQ3pl/narvesen-legges-ned-seks-ansatte-mister-jobben. Orgnr er driftsselskapet/franchisetakeren BUTIKKDRIFT ERIK KLIPPENBERG AS (52 ansatte i Brreg totalt, ikke antall berørte); underenheten har orgnr 974823195.",
    "brreg_navn": "BUTIKKDRIFT ERIK KLIPPENBERG AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Narvesen%20Alti%20Arendal"
+  },
+  {
+   "id": "stor-oslo-eiendom-2026-12",
+   "selskap": "Stor-Oslo Eiendom AS (Oslo)",
+   "sok": "STOR-OSLO EIENDOM AS",
+   "antall": 8,
+   "enhet": "årsverk",
+   "omfang": "Eiendoms- og boligutvikleren i Oslo nedbemanner; åtte av 32 årsverk skal bort, om lag hvert fjerde",
+   "status": "varslet",
+   "dato": "2026-12-16",
+   "sektor": "Eiendom / boligutvikling",
+   "oppsummering": "Eiendoms- og boligutvikleren Stor-Oslo Eiendom nedbemanner etter to emisjoner på til sammen 900 millioner kroner, ifølge EiendomsWatch 16. desember. Åtte av 32 årsverk skal bort, om lag hvert fjerde. Bygg.no skriver at selskapet varslet kutt i en fjerdedel av stillingene mandag, etter å ha tapt milliarder de siste årene.",
+   "kilder": [
+    "https://eiendomswatch.no/nyheter/mennesker/article19932301.ece",
+    "https://www.bygg.no/buskerud-eiendom-naeringsliv/milliarder-i-minus-boligutvikler-nedbemanner/2983153"
+   ],
+   "orgnr": "994931369",
+   "kommentar": "Antall 8 av 32 årsverk fra EiendomsWatch 16.12.26 (betalingsmur; overskrift og ingress). Bygg.no 16.12.26 (betalingsmur; ingress) skriver at selskapet mandag (14.12.26) varslet kutt i en fjerdedel av stillingene. Årsverk, ikke nødvendigvis personer. Brreg oppgir 33 ansatte i Stor-Oslo Eiendom AS totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Stor-Oslo%20Eiendom%20AS"
+  },
+  {
+   "id": "birger-n-haug-royken-2026-12",
+   "selskap": "Birger N. Haug AS (anlegget i Røyken)",
+   "sok": "BIRGER N HAUG AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Klargjøringsanlegget og bruktbil-outleten i Røyken Næringspark (Asker) avvikles; antall berørte medarbeidere er ikke oppgitt",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Bilbransjen / bilimport og -forhandling",
+   "oppsummering": "Styret i bilimportøren og -forhandleren Birger N. Haug har besluttet å avvikle virksomheten ved anlegget i Røyken Næringspark, ifølge Bilbransje24 16. desember. Anlegget har i hovedsak vært en felles enhet for klargjøring av nye og brukte biler for alle forhandlerne i selskapet, og klargjøringen skal framover gjøres lokalt hos forhandlerne. Selskapet sier avviklingen får konsekvenser for mange medarbeidere, og at mulighetene for annet passende arbeid i selskapet vil bli vurdert. Antall berørte er ikke oppgitt.",
+   "kilder": [
+    "https://www.bilbransje24.no/nyheter/1381184",
+    "https://www.bilnytt.no/subscriber/showArticle.aspx?articleID=14560"
+   ],
+   "orgnr": "952335863",
+   "kommentar": "Antall berørte er ikke oppgitt; kildene skriver at beslutningen «får konsekvenser for mange dyktige medarbeidere» (Bilbransje24 16.12.26). Brreg oppgir 337 ansatte i Birger N Haug AS totalt. Hovedkontoret ligger på samme adresse (Johan Follestads vei 15), og underenhetene der (avd. salg Røyken 31 ansatte, avd. verksted Røyken 39 ansatte) omfatter trolig mer enn klargjøringsanlegget og outleten; Brreg-tallene er derfor ikke brukt som antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Birger%20N.%20Haug%20AS"
+  },
+  {
+   "id": "trondelag-politidistrikt-2026-12",
+   "selskap": "Trøndelag politidistrikt",
+   "sok": "TRØNDELAG POLITIDISTRIKT",
+   "antall": 30,
+   "enhet": "stillinger",
+   "omfang": "Trøndelag politidistrikt ligger an til et budsjettkutt på 30 millioner kroner neste år, tilsvarende rundt 30 stillinger; reduksjonen skal tas gjennom naturlig avgang, ingen skal sies opp",
+   "status": "varslet",
+   "dato": "2026-12-15",
+   "sektor": "Offentlig forvaltning / politi",
+   "oppsummering": "Trøndelag politidistrikt ligger an til et budsjettkutt på 30 millioner kroner neste år, noe som tilsvarer rundt 30 stillinger, ifølge Trønder-Avisa. Politimesteren sier at distriktet i så fall må redusere antall medarbeidere, men at det vil skje gjennom naturlig avgang og at ingen vil bli sagt opp. Endelig budsjett er ikke klart. Tillitsvalgte og verneombud melder allerede om stort press på bemanningen.",
+   "kilder": [
+    "https://www.t-a.no/politiet-ma-kutte-30-stillinger-neste-ar-star-i-en-skvis/s/80-116-69103",
+    "https://www.bladet.no/nyheter/n/R1yzL5/kan-maatte-kutte-flere-stillinger-melder-allerede-om-stort-press",
+    "https://www.adressa.no/nyheter/trondelag/i/8PBqR2/politiet-i-troendelag-kan-maatte-kutte-titalls-stillinger"
+   ],
+   "orgnr": "983998631",
+   "kommentar": "Antall «rundt 30 stillinger» fra Trønder-Avisa 15.12.26 (betalingsmur; overskrift «Politiet må kutte 30 stillinger neste år»), gjengitt av Bladet 16.12.26. Reduksjonen skal tas gjennom naturlig avgang, og ingen skal sies opp; budsjettet er ikke endelig. Adresseavisen 16.12.26 skriver «titalls stillinger». Brreg oppgir 1 303 ansatte i Trøndelag politidistrikt totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tr%C3%B8ndelag%20politidistrikt"
   },
   {
    "id": "wood-group-norway-2026-12",
@@ -58,6 +116,24 @@
    "brreg_navn": "ALUDYNE NORWAY AS",
    "kommentar": "Antall «inntil 45» ansatte fra overskriften i Lister24 11.12.26 (betalingsmur); ingressen sier «rundt 45 personer». Brreg oppgir 243 ansatte i selskapet totalt, ikke antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aludyne%20Norway%20AS"
+  },
+  {
+   "id": "scaleaq-2026-12",
+   "selskap": "ScaleAQ (Scale Aquaculture AS, Frøya)",
+   "sok": "SCALE AQUACULTURE AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Havbruksleverandøren ScaleAQ permitterer ansatte etter svakere ordreinngang enn ventet; antall berørte er ikke kjent",
+   "status": "permittering",
+   "dato": "2026-12-11",
+   "sektor": "Havbruk / leverandørindustri",
+   "oppsummering": "Havbruksleverandøren ScaleAQ permitterer ansatte fordi ordreboken er mindre enn forventet, melder Hitra-Frøya 11. desember. Selskapet viser til usikkerhet rundt rammevilkår og investeringer. Hvor mange ansatte som blir permittert, går ikke fram av det som er offentlig tilgjengelig.",
+   "kilder": [
+    "https://www.hitra-froya.no/nyheter/n/3B9v3L/scaleaq-permitterer-etter-svakere-ordreinngang-enn-ventet"
+   ],
+   "orgnr": "929013581",
+   "kommentar": "Antall ikke oppgitt i åpne kilder (Hitra-Frøya 11.12.26, betalingsmur; kun overskrift «ScaleAQ permitterer etter svakere ordreinngang enn ventet» og ingress tilgjengelig). Brreg oppgir 365 ansatte i Scale Aquaculture AS totalt, ikke antall berørte. Ikke registrert ved forrige oppdatering; funnet ved gjennomgang av 11.–16.12.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=ScaleAQ"
   },
   {
    "id": "oslo-universitetssykehus-2026-12",
@@ -690,12 +766,13 @@
     "https://www.avisa-st.no/nyheter/n/Jr93eJ/93-ansatte-og-alle-innleide-har-faatt-permitteringsvarsel",
     "https://ilaks.no/det-er-ingen-hemmelighet-at-det-er-en-vanskelig-situasjon/",
     "https://www.kyst.no/foredling-isfjord-norway-konkurs/300-mister-jobben-veldig-vondt/2210634",
-    "https://www.nesnanett.com/index.cfm?action=main.article&id=69843"
+    "https://www.nesnanett.com/index.cfm?action=main.article&id=69843",
+    "https://www.frifagbevegelse.no/nnn-arbeideren/280-mistet-jobben-for-jul-na-gir-eierne-opp/2746654"
    ],
    "orgnr": "981647459",
    "brreg_navn": "ISFJORD NORWAY AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Isfjord%20Norway%20AS",
-   "kommentar": "Brreg oppgir 247 registrerte ansatte (Aa-registeret). Nyhetene oppgir at rundt 300 ansatte mister jobben ved oppbud (Kyst.no/FriFagbevegelse 13.11.26; Adresseavisen, se kilder). Tidligere permitteringsvarsel til 93 ansatte (24.10.26) inngår i dette. Det er håp om nye eiere som kan videreføre deler av driften."
+   "kommentar": "Brreg oppgir 247 registrerte ansatte (Aa-registeret). Nyhetene oppgir at rundt 300 ansatte mister jobben ved oppbud (Kyst.no/FriFagbevegelse 13.11.26; Adresseavisen, se kilder). Tidligere permitteringsvarsel til 93 ansatte (24.10.26) inngår i dette. Det er håp om nye eiere som kan videreføre deler av driften. Oppdatering 16.12.26 (FriFagbevegelse): De tidligere eierne har gitt opp forsøket på å starte ny drift i anlegget i Orkanger etter at forhandlingene med kommunen om leievilkår ikke førte fram; målet var rask oppstart for omtrent halvparten av rundt 300 som mistet jobben. FriFagbevegelse skriver at rundt 280 ansatte har mistet jobben."
   },
   {
    "id": "sus-stavanger-2026-11",
