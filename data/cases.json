@@ -1,6 +1,25 @@
 {
- "oppdatert": "2026-12-15T14:56:58+01:00",
+ "oppdatert": "2026-12-16T08:58:19+01:00",
  "saker": [
+  {
+   "id": "narvesen-alti-arendal-2026-12",
+   "selskap": "Narvesen Alti Arendal (Butikkdrift Erik Klippenberg AS)",
+   "sok": "BUTIKKDRIFT ERIK KLIPPENBERG AS",
+   "antall": 8,
+   "enhet": "ansatte",
+   "omfang": "Narvesen-kiosken på Alti Arendal legges ned etter nyttår; Agderposten skriver at seks ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Varehandel / kiosk",
+   "oppsummering": "Narvesen-kiosken på kjøpesenteret Alti Arendal legges ned etter nyttår, melder Agderposten 16. desember. Avisen skriver at seks ansatte mister jobben, og at nye leietakere allerede står klare til å overta lokalene.",
+   "kilder": [
+    "https://www.agderposten.no/nyheter/n/GPQ3pl/narvesen-legges-ned-seks-ansatte-mister-jobben"
+   ],
+   "orgnr": "936441661",
+   "kommentar": "Antall 8 ansatte fra Brreg (underenheten NARVESEN BUTIKKEN 498, Vesterveien 4, Arendal, registrert 8 ansatte). Agderposten 16.12.26 (betalingsmur; overskrift og ingress) skriver at seks ansatte mister jobben: https://www.agderposten.no/nyheter/n/GPQ3pl/narvesen-legges-ned-seks-ansatte-mister-jobben. Orgnr er driftsselskapet/franchisetakeren BUTIKKDRIFT ERIK KLIPPENBERG AS (52 ansatte i Brreg totalt, ikke antall berørte); underenheten har orgnr 974823195.",
+   "brreg_navn": "BUTIKKDRIFT ERIK KLIPPENBERG AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Narvesen%20Alti%20Arendal"
+  },
   {
    "id": "wood-group-norway-2026-12",
    "selskap": "Wood Group Norway AS (Sandefjord)",

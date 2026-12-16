@@ -1,7 +1,40 @@
 {
- "oppdatert": "2026-12-15T14:56",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-18",
+ "oppdatert": "2026-12-16T08:51",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-19",
  "enheter": [
+  {
+   "orgnr": "915198503",
+   "navn": "HELL CATERING AS",
+   "type": "konkurs",
+   "dato": "2026-12-15",
+   "antallAnsatte": 12,
+   "bransje": "Catering for arrangementer",
+   "naeringskode": "56.210",
+   "kommune": "STJØRDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/915198503"
+  },
+  {
+   "orgnr": "990829292",
+   "navn": "VESTMUR AS",
+   "type": "konkurs",
+   "dato": "2026-12-15",
+   "antallAnsatte": 10,
+   "bransje": "Gulvlegging og tapetsering",
+   "naeringskode": "43.330",
+   "kommune": "SULA",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/990829292"
+  },
+  {
+   "orgnr": "918757163",
+   "navn": "VINTAGE KITCHEN AS",
+   "type": "avvikling",
+   "dato": "2026-12-15",
+   "antallAnsatte": 28,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/918757163"
+  },
   {
    "orgnr": "834965542",
    "navn": "BERGEN STREET FOOD AS",
@@ -12,17 +45,6 @@
    "naeringskode": "56.110",
    "kommune": "BERGEN",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/834965542"
-  },
-  {
-   "orgnr": "935997879",
-   "navn": "ERA DRIFT AS",
-   "type": "konkurs",
-   "dato": "2026-12-14",
-   "antallAnsatte": 14,
-   "bransje": "Godstransport på vei",
-   "naeringskode": "49.410",
-   "kommune": "ÅLESUND",
-   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935997879"
   },
   {
    "orgnr": "934873009",
@@ -91,6 +113,17 @@
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931508830"
   },
   {
+   "orgnr": "935997879",
+   "navn": "ERA DRIFT AS",
+   "type": "konkurs",
+   "dato": "2026-12-14",
+   "antallAnsatte": 14,
+   "bransje": "Godstransport på vei",
+   "naeringskode": "49.410",
+   "kommune": "ÅLESUND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/935997879"
+  },
+  {
    "orgnr": "928651908",
    "navn": "INNLANDET GOKARTSENTER AS",
    "type": "konkurs",
@@ -128,7 +161,7 @@
    "navn": "MATHIAS BJØRGE AS",
    "type": "konkurs",
    "dato": "2026-12-09",
-   "antallAnsatte": 118,
+   "antallAnsatte": 119,
    "bransje": "Produksjon av saltfisk, tørrfisk og klippfisk",
    "naeringskode": "10.201",
    "kommune": "ÅLESUND",
@@ -370,7 +403,7 @@
    "navn": "ENDÚR MARITIME AS",
    "type": "konkurs",
    "dato": "2026-11-24",
-   "antallAnsatte": 60,
+   "antallAnsatte": 59,
    "bransje": "Produksjon av kjøle- og ventilasjonsanlegg, unntatt til husholdningsbruk",
    "naeringskode": "28.250",
    "kommune": "BERGEN",
@@ -481,7 +514,7 @@
    "navn": "AK NORD AS",
    "type": "konkurs",
    "dato": "2026-11-17",
-   "antallAnsatte": 13,
+   "antallAnsatte": 12,
    "bransje": "Oppføring av bygninger",
    "naeringskode": "41.000",
    "kommune": "FREDRIKSTAD",
@@ -2011,7 +2044,7 @@
    "navn": "BAUHAUS NORGE KS",
    "type": "avvikling",
    "dato": "2026-08-25",
-   "antallAnsatte": 190,
+   "antallAnsatte": 164,
    "bransje": "Detaljhandel med jernvarer, byggevarer, fargevarer og glass",
    "naeringskode": "47.520",
    "kommune": "LIER",
