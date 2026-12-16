@@ -1,6 +1,67 @@
 {
- "oppdatert": "2026-12-16T11:59:39+01:00",
+ "oppdatert": "2026-12-16T15:10:27+01:00",
  "saker": [
+  {
+   "id": "frichs-hotel-surnadal-2026-12",
+   "selskap": "Frich's Hotel Surnadal (Frich's Hotel & Spiseri Surnadal AS)",
+   "sok": "FRICH'S HOTEL & SPISERI SURNADAL AS",
+   "antall": 8,
+   "enhet": "ansatte",
+   "omfang": "Hotellet i Surnadal permitterer åtte ansatte fra 21. desember etter svært lavt belegg i januar",
+   "status": "permittering",
+   "dato": "2026-12-16",
+   "sektor": "Reiseliv / hotell",
+   "oppsummering": "Frich's Hotel Surnadal permitterer åtte ansatte fra 21. desember, melder Driva 16. desember. Ifølge bildeteksten i saken sa hotelldirektøren at bestillingene for januar tilsvarte rundt én prosent belegg da hotellet besluttet å permittere åtte ansatte, og hotellet må ta grep for å begrense tapet.",
+   "kilder": [
+    "https://www.driva.no/naeringsliv/n/pMpBV6/varsler-permitteringer-maa-ta-grep-for-aa-begrense-tapet"
+   ],
+   "orgnr": "936063314",
+   "brreg_navn": "FRICH'S HOTEL & SPISERI SURNADAL AS",
+   "kommentar": "Antall 8 permitterte ansatte fra ingressen i Driva 16.12.26 (betalingsmur; overskrift, ingress og bildetekst). Brreg oppgir 37 ansatte i FRICH'S HOTEL & SPISERI SURNADAL AS totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Frich%27s%20Hotel%20Surnadal"
+  },
+  {
+   "id": "helse-nord-trondelag-2026-12",
+   "selskap": "Helse Nord-Trøndelag HF",
+   "sok": "HELSE NORD-TRØNDELAG HF",
+   "antall": 100,
+   "enhet": "årsverk",
+   "omfang": "Budsjett 2027: utviklings- og omstillingstiltak skal redusere lønnskostnadene tilsvarende 100 årsverk, i hovedsak gjennom behovsstyrt erstatningsrekruttering og naturlig avgang",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Offentlig forvaltning / helse",
+   "oppsummering": "Styret i Helse Nord-Trøndelag vedtok 16. desember budsjettet for 2027, som krever at sykehusene får ned utgiftene fra starten av året, og mesteparten skal komme fra lavere lønnskostnader, ifølge Innherred. Ifølge styresaken skal de budsjetterte utviklings- og omstillingstiltakene redusere lønnskostnadene tilsvarende 100 årsverk i 2027, og budsjettert bemanning er om lag 100 årsverk lavere enn forventet nivå ved utgangen av 2026. Tilpasningen av bemanningen skal som hovedregel skje gjennom behovsstyrt erstatningsrekruttering og naturlig avgang. Da budsjettforslaget ble lagt fram i desember, uttrykte tillitsvalgte frykt for at kuttene går utover pasientsikkerheten.",
+   "kilder": [
+    "https://www.innherred.no/nyheter/n/9BEKJ5/maa-bedre-oekonomien-med-14-5-millioner-allerede-i-januar",
+    "https://styreportal.helse-midt.no/1007/Saksdokumenter/2026-12-16/Sak%2068-26%20Budsjett%202027.pdf",
+    "https://www.namdalsavisa.no/helse-nord-trondelag-ma-redusere-lonnskostnader-tilsvarende-100-arsverk-neste-ar/s/80-121-42110",
+    "https://www.bladet.no/nyheter/n/M51LqR/budsjetterer-med-100-faerre-aarsverk-jeg-er-jo-bekymret"
+   ],
+   "orgnr": "983974791",
+   "brreg_navn": "HELSE NORD-TRØNDELAG HF",
+   "kommentar": "Årsverk, ikke personer. Antall 100 årsverk fra styresak 68/2026 Budsjett 2027 (revidert 14.12.26): tiltakene skal redusere lønnskostnadene tilsvarende 100 årsverk i 2027. Namdalsavisa 10.12.26 og Bladet 15.12.26 omtalte budsjettforslaget med rundt/100 færre årsverk. Innherred 16.12.26 melder at styret har vedtatt budsjettet. Brreg oppgir 4 136 ansatte i Helse Nord-Trøndelag HF totalt, ikke antall berørte.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Nord-Tr%C3%B8ndelag%20HF"
+  },
+  {
+   "id": "real-indisk-restaurant-kristiansand-2026-12",
+   "selskap": "Real Indisk Restaurant & Bar AS (Sørlandssenteret, Kristiansand)",
+   "sok": "REAL INDISK -RESTAURANT & BAR AS",
+   "antall": 5,
+   "enhet": "ansatte",
+   "omfang": "Den indiske restauranten ved Sørlandssenteret i Kristiansand; selskapet har meldt oppbud og konkursbo er registrert 16. desember",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Real Indisk Restaurant & Bar AS, som har hatt lokaler i nærheten av Coop Obs på Sørlandssenteret i Kristiansand, har meldt oppbud, melder avisen KRS 16. desember. Avisen skriver at fire mister jobben. Konkursboet er registrert i Brønnøysundregistrene 16. desember.",
+   "kilder": [
+    "https://www.krs.no/restaurant-konkurs-fire-mister-jobben/s/80-157-83434",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/928061515"
+   ],
+   "orgnr": "928061515",
+   "brreg_navn": "REAL INDISK -RESTAURANT & BAR AS",
+   "kommentar": "Antall 5 ansatte fra Brreg (REAL INDISK -RESTAURANT & BAR AS, registrert 5 ansatte). Avisen KRS 16.12.26 (betalingsmur; overskrift og ingress) skriver at fire mister jobben: https://www.krs.no/restaurant-konkurs-fire-mister-jobben/s/80-157-83434. Konkursboet REAL INDISK -RESTAURANT & BAR AS KONKURSBO (orgnr 939122079) er registrert 16.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Real%20Indisk%20Restaurant%20%26%20Bar%20AS"
+  },
   {
    "id": "narvesen-alti-arendal-2026-12",
    "selskap": "Narvesen Alti Arendal (Butikkdrift Erik Klippenberg AS)",
