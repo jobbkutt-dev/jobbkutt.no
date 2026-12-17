@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-16T15:10:27+01:00",
+ "oppdatert": "2026-12-17T15:06:35+01:00",
  "saker": [
   {
    "id": "frichs-hotel-surnadal-2026-12",
@@ -118,6 +118,25 @@
    "orgnr": "952335863",
    "kommentar": "Antall berørte er ikke oppgitt; kildene skriver at beslutningen «får konsekvenser for mange dyktige medarbeidere» (Bilbransje24 16.12.26). Brreg oppgir 337 ansatte i Birger N Haug AS totalt. Hovedkontoret ligger på samme adresse (Johan Follestads vei 15), og underenhetene der (avd. salg Røyken 31 ansatte, avd. verksted Røyken 39 ansatte) omfatter trolig mer enn klargjøringsanlegget og outleten; Brreg-tallene er derfor ikke brukt som antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Birger%20N.%20Haug%20AS"
+  },
+  {
+   "id": "larvik-kommune-gyda-2026-12",
+   "selskap": "Larvik kommune (Gyda ressurssenter)",
+   "sok": "LARVIK KOMMUNE",
+   "antall": 13,
+   "enhet": "ansatte",
+   "omfang": "Larvik kommune legger ned den kommunale barnevernsinstitusjonen Gyda ressurssenter etter budsjettvedtak; senteret drifter som nå fram til sommeren, og 13 ansatte står uten jobb ved senteret",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Offentlig / kommune",
+   "oppsummering": "Kommunestyret i Larvik vedtok 16. desember budsjettkutt som betyr at den kommunale barnevernsinstitusjonen Gyda ressurssenter legges ned, melder Fontene 17. desember. Senteret skal kuttes med tre millioner kroner neste år og ytterligere seks millioner i årene 2028–2030. Ifølge Fontene mister 13 ansatte jobben, og sju ungdommer som bor på senteret må flytte. Gyda skal drifte som nå fram til sommeren. Kommunen skal finne nye jobber til de 13 ansatte, og hovedtillitsvalgt for FO i Larvik sier at de ansatte vil bli ivaretatt, men at det ikke er plass til alle i barnevernet. Noen kan få mulighet til å jobbe videre i et annet tilbud ved Gyda.",
+   "kilder": [
+    "https://www.fontene.no/nyheter/13-ansatte-mister-jobben-og-sju-ungdommer-ma-flytte/2747255"
+   ],
+   "orgnr": "918082956",
+   "brreg_navn": "LARVIK KOMMUNE",
+   "kommentar": "Antall 13 ansatte fra Fontene 17.12.26. Vedtak i kommunestyret 16.12.26 (onsdag). Fontene skriver at kommunen skal finne nye jobber til de 13 ansatte, og at noen kan få jobbe videre i et annet tilbud ved Gyda; det er ikke opplyst om noen blir oppsagt fra kommunen. Orgnr er Larvik kommune (6 385 ansatte i Brreg totalt, ikke antall berørte).",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Larvik%20kommune"
   },
   {
    "id": "trondelag-politidistrikt-2026-12",
@@ -280,18 +299,21 @@
    "sok": "HELSE BERGEN HF",
    "antall": 250,
    "enhet": "årsverk",
-   "omfang": "Planlagt reduksjon av lønnskostnadene tilsvarende 250 årsverk i 2027, i hovedsak gjennom naturlig avgang og ubesatte stillinger",
-   "status": "varslet",
+   "omfang": "Vedtatt budsjett 2027: reduksjon av lønnskostnadene tilsvarende 250 årsverk i 2027, i hovedsak gjennom naturlig avgang og ubesatte stillinger; styret vedtok også å avvikle ambulansestasjonen på Dale og nattambulansen i Øygarden",
+   "status": "vedtatt",
    "dato": "2026-12-09",
    "sektor": "Offentlig forvaltning / helse",
-   "oppsummering": "Helse Bergen vil redusere lønnskostnadene tilsvarende 250 årsverk i 2027 for å få budsjettet for neste år til å gå opp, ifølge Bergensavisen. Det går fram av det foreløpige budsjettforslaget, og alle enheter i foretaket skal redusere antall årsverk. Det meste skal tas gjennom naturlig avgang og ved å la stillinger stå ubesatt. Tillitsvalgte fra 14 fagforeninger og vernetjenesten mener budsjettet samlet sett ikke er realistisk. Styret i Helse Bergen skal behandle budsjettet 17. desember.",
+   "oppsummering": "Styret i Helse Bergen vedtok 17. desember budsjettet for 2027, som innebærer at lønnskostnadene skal reduseres tilsvarende 250 årsverk. Planen fra det foreløpige budsjettforslaget var at alle enheter i foretaket skal redusere antall årsverk, og at det meste skal tas gjennom naturlig avgang og ved å la stillinger stå ubesatt. Tillitsvalgte fra 14 fagforeninger og vernetjenesten mente før behandlingen at budsjettet samlet sett ikke er realistisk. Styret vedtok også å avvikle ambulansestasjonen på Dale og nattambulansen i Øygarden, mens fødetilbudet på Voss om sommeren blir beholdt. Ifølge verneombudet for ambulanseksjonen i Vaksdal har arbeidsgiver vært klar på at ingen mister jobben som følge av ambulansekuttene.",
    "kilder": [
     "https://www.ba.no/helse-bergen-planlegger-a-kutte-250-arsverk-ikke-realistisk/s/80-8-147418",
-    "https://www.vg.no/nyheter/i/pMA8JX/helse-bergen-foreslaar-aa-kutte-250-stillinger-neste-aar"
+    "https://www.vg.no/nyheter/i/pMA8JX/helse-bergen-foreslaar-aa-kutte-250-stillinger-neste-aar",
+    "https://www.bt.no/helse/i/6PkPM8/vedtok-helse-bergen-kutt-blir-ikke-lett",
+    "https://www.avisa-hordaland.no/legg-ned-ambulansestasjonen-pa-dale/s/80-132-109340",
+    "https://www.ba.no/helse-bergen-ma-spare-flere-hundre-millioner-sporsmalet-blir-hvor-de-ma-kutte/s/80-8-158487"
    ],
    "orgnr": "983974724",
    "brreg_navn": "HELSE BERGEN HF",
-   "kommentar": "Antall 250 årsverk fra Bergensavisen 09.12.26. VG (NTB) skriver «250 stillinger». Brreg oppgir 14 709 ansatte totalt, ikke antall berørte. Plan i foreløpig budsjettforslag; styret skal behandle budsjettet 17.12.26.",
+   "kommentar": "Antall 250 årsverk fra Bergensavisen 09.12.26. VG (NTB) skriver «250 stillinger». Brreg oppgir 14 709 ansatte totalt, ikke antall berørte. Plan i foreløpig budsjettforslag; styret skal behandle budsjettet 17.12.26. Oppdatert 17.12.26: styret vedtok budsjettet for 2027 denne dagen. Avisa Hordaland 17.12.26 viser til BT og skriver at det skal kuttast 250 stillingar; BT 17.12.26 omtaler vedtaket. Status endret fra varslet til vedtatt.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Bergen%20HF"
   },
   {
