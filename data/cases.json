@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-18T09:00:30+01:00",
+ "oppdatert": "2026-12-18T14:59:14+01:00",
  "saker": [
   {
    "id": "varme-flis-kongsberg-2026-12",
@@ -42,6 +42,26 @@
    "brreg_navn": "ARENA MIDT-NORGE AS",
    "kommentar": "Antall 38 ansatte fra NTB-saken (VG/ABC Nyheter 17.12.26): samtlige 38 ansatte ved Varig Orkla Arena har fått permitteringsvarsel fra nyttår. Nidaros 17.12.26 (betalingsmur; overskrift og ingress) skriver at styret har besluttet å permittere samtlige ansatte fra 1. januar 2027. Brreg oppgir 67 ansatte i ARENA MIDT-NORGE AS totalt, ikke antall berørte. Permittering, ikke oppsigelser; utfallet avhenger av tilskuddsforhandlingene med DNT.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Arena%20Midt-Norge%20AS"
+  },
+  {
+   "id": "immerbygg-heggedal-2026-12",
+   "selskap": "Immerbygg AS (Heggedal, Asker)",
+   "sok": "IMMERBYGG AS",
+   "antall": 6,
+   "enhet": "ansatte",
+   "omfang": "Byggefirmaet Immerbygg AS i Heggedal i Asker; slått konkurs, seks ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-17",
+   "sektor": "Bygg og anlegg / snekkerarbeid",
+   "oppsummering": "Byggefirmaet Immerbygg AS i Heggedal i Asker er slått konkurs med milliongjeld, og seks ansatte mister jobben, melder Budstikka 17. desember. Brønnøysundregistrene har registrert konkurs i selskapet 14. desember.",
+   "kilder": [
+    "https://www.budstikka.no/konkurs-med-milliongjeld-seks-ansatte-mister-jobben/s/80-55-82527",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/934873009"
+   ],
+   "orgnr": "934873009",
+   "brreg_navn": "IMMERBYGG AS",
+   "kommentar": "Antall 6 ansatte som mister jobben fra overskrift og ingress i Budstikka 17.12.26 (betalingsmur; overskrift og ingress). Brreg oppgir 10 ansatte i IMMERBYGG AS totalt, ikke antall berørte. Konkurs registrert i Brreg 14.12.26; konkursboet IMMERBYGG AS KONKURSBO har orgnr 839050542. Selskapet står også i konkurslisten fra Brreg. Dato er publiseringsdatoen i Budstikka.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Immerbygg%20AS"
   },
   {
    "id": "frichs-hotel-surnadal-2026-12",
@@ -199,6 +219,27 @@
    "orgnr": "983998631",
    "kommentar": "Antall «rundt 30 stillinger» fra Trønder-Avisa 15.12.26 (betalingsmur; overskrift «Politiet må kutte 30 stillinger neste år»), gjengitt av Bladet 16.12.26. Reduksjonen skal tas gjennom naturlig avgang, og ingen skal sies opp; budsjettet er ikke endelig. Adresseavisen 16.12.26 skriver «titalls stillinger». Brreg oppgir 1 303 ansatte i Trøndelag politidistrikt totalt, ikke antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tr%C3%B8ndelag%20politidistrikt"
+  },
+  {
+   "id": "tbm-anlegg-utne-2026-12",
+   "selskap": "TBM & Anlegg AS (Utne, Ullensvang)",
+   "sok": "TBM & ANLEGG AS",
+   "antall": 13,
+   "enhet": "ansatte",
+   "omfang": "Tunnelentreprenøren TBM & Anlegg AS i Utne i Hardanger; konkurs åpnet 14. desember etter oppbud, driften innstilt",
+   "status": "vedtatt",
+   "dato": "2026-12-14",
+   "sektor": "Bygg og anlegg / tunnel",
+   "oppsummering": "Tunnelentreprenøren TBM & Anlegg AS i Utne i Ullensvang, Hardanger, er slått konkurs to år etter oppstart, og driften er innstilt. Hardanger og Voss tingrett åpnet konkurs 14. desember etter at styret meldte oppbud, med gjeld på over 21 millioner kroner. Selskapet hadde 13 ansatte da oppbudet ble meldt.",
+   "kilder": [
+    "https://e24.no/naeringsliv/i/Vx1zXr/tunnelentreprenoer-konkurs-23-personer-rammes",
+    "https://www.at.no/anlegg/tunnelentreprenor-konkurs-med-over-21-millioner-i-gjeld/1379553",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/833331752"
+   ],
+   "orgnr": "833331752",
+   "brreg_navn": "TBM & ANLEGG AS",
+   "kommentar": "Antall 13 ansatte da styret meldte oppbud, ifølge AT.no 14.12.26 og E24 17.12.26. E24s overskrift sier at 23 personer rammes; bostyrer oppgir overfor E24 oversikt over 14 ansatte samt 9 tidligere ansatte med mulige krav mot lønnsgarantien. Brreg oppgir 14 ansatte i TBM & ANLEGG AS. Konkurs registrert i Brreg 14.12.26. Selskapet står også i konkurslisten fra Brreg.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=TBM%20%26%20Anlegg%20AS"
   },
   {
    "id": "wood-group-norway-2026-12",
@@ -905,15 +946,17 @@
    "sok": null,
    "antall": 250,
    "enhet": "årsverk",
-   "omfang": "Reduksjon i 2027-budsjettet: ca. 150 årsverk gjennom justert pleiefaktor i somatiske sengeposter og 100–110 årsverk i andre deler av organisasjonen",
-   "status": "varslet",
+   "omfang": "Vedtatt budsjett 2027: kutt i lønnskostnader på 250 millioner kroner, tilsvarende 250 årsverk; rundt 140 årsverk på de somatiske sengepostene og rundt 110 årsverk fordelt på klinikkene",
+   "status": "vedtatt",
    "dato": "2026-11-11",
    "sektor": "Helse",
-   "oppsummering": "Ledergruppen ved Stavanger universitetssjukehus (SUS) foreslår å redusere bemanningen med minst 250 årsverk i 2027 for å komme i budsjettbalanse. Sykehuset opplyser at ingen fast ansatte skal miste jobben, og at forskning skal skjermes. Siden 2019 har SUS økt bemanningen med over 1000 årsverk.",
+   "oppsummering": "Ledergruppen ved Stavanger universitetssjukehus (SUS) foreslo i november å redusere bemanningen med minst 250 årsverk i 2027 for å komme i budsjettbalanse. Styret i Helse Stavanger HF vedtok 18. desember budsjettet for 2027, med sju mot fire stemmer, og dermed kuttene tilsvarende 250 årsverk. Kuttet gjelder lønnskostnader på 250 millioner kroner og omfatter både faste stillinger og variabel lønn. Sykehuset opplyser at ingen fast ansatte skal miste jobben, og at forskning skal skjermes.",
    "kilder": [
-    "https://www.nettavisen.no/nyheter/sykehus-ma-ta-grep-anbefaler-a-kutte-250-arsverk/s/80-95-240536"
+    "https://www.nettavisen.no/nyheter/sykehus-ma-ta-grep-anbefaler-a-kutte-250-arsverk/s/80-95-240536",
+    "https://www.nrk.no/artikkel/sus-kuttar-tilsvarande-250-arsverk-trass-protestar-1536419",
+    "https://www.nettavisen.no/nyheter/vedtatt-sus-kutter-tilsvarende-250-arsverk/s/80-95-350479"
    ],
-   "kommentar": "Forslag fra ledergruppen, ikke vedtatt. Styret fatter endelig beslutning om pleiefaktor og årsverkreduksjon 18. desember 2026 når budsjettet for 2027 behandles. Helse Stavanger opplyser at ingen faste ansatte skal miste jobben.",
+   "kommentar": "Forslag fra ledergruppen i november, ikke vedtatt da. Styret fatter endelig beslutning om pleiefaktor og årsverkreduksjon 18. desember 2026 når budsjettet for 2027 behandles. Helse Stavanger opplyser at ingen faste ansatte skal miste jobben. Oppdatert 18.12.26: Styret i Helse Stavanger vedtok budsjettet for 2027 med sju mot fire stemmer (NRK 18.12.26); Nettavisen/Stavanger Aftenblad 18.12.26 melder at SUS besluttet å gå videre med kuttene tilsvarende 250 årsverk. NRK skriver at rundt 140 årsverk skal tas på de somatiske sengepostene og 110 årsverk fordeles på klinikkene; forslaget i november nevnte ca. 150 og 100–110. Årsverk, ikke personer. Status endret fra varslet til vedtatt.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Stavanger%20universitetssjukehus",
    "orgnr": "983974678",
    "brreg_navn": "HELSE STAVANGER HF"
@@ -2588,20 +2631,21 @@
    "sok": "NORSK RIKSKRINGKASTING AS",
    "antall": 150,
    "enhet": "årsverk",
-   "omfang": "Norge (150 årsverk over to år; 75 årsverk er målet for 2026)",
+   "omfang": "Norge: ny organisasjon dimensjoneres for i overkant av 300 færre årsverk enn i dag, med mål om at den er i drift fra høsten 2027; prosessene strekker seg inn i 2028. Tidligere vedtak: 150 årsverk over to år (75 i 2026)",
    "status": "vedtatt",
    "dato": "2026-01-08",
    "sektor": "Media",
-   "oppsummering": "NRK reduserer bemanningen med 150 årsverk over to år, opplyst i møte med Kulturdepartementet i desember. Ifølge økonomidirektøren skal det skje gjennom naturlig avgang. I 2026 har NRK i tillegg gjennomført en runde med frivillige sluttpakker med mål om 75 færre årsverk i år. Per 26. oktober har 106 ansatte fått innvilget sluttpakke: av 183 søknader ble 51 avslått av hensyn til kritisk kompetanse, ti ble trukket og 16 er fortsatt under behandling. NRK har som mål å bli 300–400 færre ansatte innen utgangen av 2028.",
+   "oppsummering": "NRK reduserer bemanningen med 150 årsverk over to år, opplyst i møte med Kulturdepartementet i desember. Ifølge økonomidirektøren skal det skje gjennom naturlig avgang. I 2026 har NRK i tillegg gjennomført en runde med frivillige sluttpakker med mål om 75 færre årsverk i år. Per 26. oktober har 106 ansatte fått innvilget sluttpakke: av 183 søknader ble 51 avslått av hensyn til kritisk kompetanse, ti ble trukket og 16 er fortsatt under behandling. NRK har som mål å bli 300–400 færre ansatte innen utgangen av 2028. Oppdatering 18. desember 2026: Ifølge Journalisten har NRK-ledelsen formidlet internt at tempoet i nedbemanningen økes, og at den nye organisasjonen skal være på plass innen høsten 2027. NRKs HR-ledelse bekrefter at den nye organisasjonen dimensjoneres for i overkant av 300 færre årsverk enn i dag, at reduksjonen i hovedsak skal løses gjennom frivillige ordninger, og at prosessene vil strekke seg inn i 2028.",
    "kilder": [
     "https://www.nrk.no/nyheter/nrk-reduserer-bemanningen-med-150-arsverk-over-to-ar-1.17718967",
     "https://www.m24.no/nedbemanning-nrk-sluttpakker/68-har-tatt-sluttpakke-i-nrk-se-listen/960760",
-    "https://www.nrk.no/nyheter/106-ansatte-far-sluttpakke-i-nrk-1.18064707"
+    "https://www.nrk.no/nyheter/106-ansatte-far-sluttpakke-i-nrk-1.18064707",
+    "https://www.journalisten.no/dramatisk-nrk-beskjed-skal-bli-300-faerre-innen-neste-host/692527"
    ],
    "orgnr": "976390512",
    "brreg_navn": "NORSK RIKSKRINGKASTING AS",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NRK",
-   "kommentar": "Over to år, gjennom naturlig avgang og frivillige sluttpakker. Sluttpakkerunden 2026 (mål 75 årsverk): 106 personer innvilget per 26.10.26, 16 søknader under behandling. Samlet mål om 300–400 færre ansatte innen utgangen av 2028 er ikke regnet med i antallet."
+   "kommentar": "Over to år, gjennom naturlig avgang og frivillige sluttpakker. Sluttpakkerunden 2026 (mål 75 årsverk): 106 personer innvilget per 26.10.26, 16 søknader under behandling. Samlet mål om 300–400 færre ansatte innen utgangen av 2028 er ikke regnet med i antallet. Oppdatert 18.12.26 (Journalisten): Den nye organisasjonen dimensjoneres for i overkant av 300 færre årsverk enn i dag og skal være i drift fra høsten 2027, over to år tidligere enn det tidligere langsiktige målet; full effekt først i 2028. Journalisten skriver at ytterligere 300 årsverk skal bort innen høsten 2027, på toppen av over 100 innvilgede sluttpakker i år. Antall 150 er beholdt fordi det gjelder det vedtatte kuttet for 2026–2027; det nye måltallet er ikke et formelt vedtak om oppsigelser og skal i hovedsak løses frivillig."
   },
   {
    "id": "aker-solutions-2026-01",
