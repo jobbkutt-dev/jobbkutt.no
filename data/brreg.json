@@ -1,7 +1,51 @@
 {
- "oppdatert": "2026-12-17T14:49",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-20",
+ "oppdatert": "2026-12-18T08:51",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-21",
  "enheter": [
+  {
+   "orgnr": "960505646",
+   "navn": "GLOMSRØD MEKANISK VERKSTED AS",
+   "type": "konkurs",
+   "dato": "2026-12-17",
+   "antallAnsatte": 24,
+   "bransje": "Produksjon av radiatorer til sentralvarmeanlegg og dampgeneratorer og -kjeler",
+   "naeringskode": "25.210",
+   "kommune": "HALDEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/960505646"
+  },
+  {
+   "orgnr": "924859857",
+   "navn": "RPI AS",
+   "type": "konkurs",
+   "dato": "2026-12-17",
+   "antallAnsatte": 13,
+   "bransje": "Snekkerarbeid",
+   "naeringskode": "43.320",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/924859857"
+  },
+  {
+   "orgnr": "922413045",
+   "navn": "SOOLO AS",
+   "type": "konkurs",
+   "dato": "2026-12-17",
+   "antallAnsatte": 14,
+   "bransje": "Annen teknisk konsulentvirksomhet",
+   "naeringskode": "71.129",
+   "kommune": "SANDNES",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922413045"
+  },
+  {
+   "orgnr": "923568204",
+   "navn": "PROGRESJON TRENING AS",
+   "type": "tvangsavvikling",
+   "dato": "2026-12-17",
+   "antallAnsatte": 15,
+   "bransje": "Treningssentervirksomhet",
+   "naeringskode": "93.130",
+   "kommune": "BERGEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/923568204"
+  },
   {
    "orgnr": "915198503",
    "navn": "HELL CATERING AS",

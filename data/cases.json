@@ -1,6 +1,48 @@
 {
- "oppdatert": "2026-12-17T15:06:35+01:00",
+ "oppdatert": "2026-12-18T09:00:30+01:00",
  "saker": [
+  {
+   "id": "varme-flis-kongsberg-2026-12",
+   "selskap": "Varme & Flis AS (Kongsberg)",
+   "sok": "VARME & FLIS AS",
+   "antall": 3,
+   "enhet": "ansatte",
+   "omfang": "Butikken Varme & Flis i Kongsberg; konkurs åpnet 15. desember etter oppbud, tre ansatte mister jobben",
+   "status": "vedtatt",
+   "dato": "2026-12-18",
+   "sektor": "Varehandel / byggevarer og flis",
+   "oppsummering": "Varme & Flis AS i Kongsberg er slått konkurs etter 18 år, og tre ansatte mister jobben, melder Laagendalsposten 18. desember. Ifølge avisen har selskapet åpnet konkurs med 2,4 millioner kroner i gjeld. Brønnøysundregistrene har registrert konkurs i selskapet 15. desember.",
+   "kilder": [
+    "https://www.laagendalsposten.no/konkurs-etter-18-ar-tre-ansatte-mister-jobben-en-litt-kjedelig-julegave/s/80-64-22994",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/992666986"
+   ],
+   "orgnr": "992666986",
+   "brreg_navn": "VARME & FLIS AS",
+   "kommentar": "Antall 3 ansatte som mister jobben fra overskriften i Laagendalsposten 18.12.26 (betalingsmur; overskrift og ingress). Brreg viser ikke antall ansatte for VARME & FLIS AS (orgnr 992666986), så tallet kan ikke kontrolleres mot Brreg. Konkurs registrert i Brreg 15.12.26; konkursboet VARME & FLIS AS KONKURSBO har orgnr 939112375. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er publiseringsdatoen i Laagendalsposten.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Varme%20%26%20Flis%20AS"
+  },
+  {
+   "id": "arena-midt-norge-orkla-2026-12",
+   "selskap": "Arena Midt-Norge AS (Varig Orkla Arena, Fannrem)",
+   "sok": "ARENA MIDT-NORGE AS",
+   "antall": 38,
+   "enhet": "ansatte",
+   "omfang": "Travbanen Varig Orkla Arena på Fannrem i Orkland; styret i driftsselskapet har vedtatt å permittere alle ansatte og innstille driften fra 1. januar 2027",
+   "status": "permittering",
+   "dato": "2026-12-17",
+   "sektor": "Sport / trav og idrettsanlegg",
+   "oppsummering": "Styret i Arena Midt-Norge AS, som driver travbanen Varig Orkla Arena på Fannrem i Orkland, har vedtatt å permittere alle ansatte og innstille driften fra 1. januar 2027, melder NTB 17. desember. Ifølge NTB har samtlige 38 ansatte fått permitteringsvarsel fra nyttår. Bakgrunnen er uenighet med Det Norske Travselskap om tilskudd; driftsselskapet har opplyst at den foreslåtte modellen ville redusere tilskuddet fra 14,6 millioner kroner i år til 5,8 millioner neste år, mens selskapet mener det trengs minst 16 millioner kroner for forsvarlig helårsdrift. Partene har foreløpig ikke blitt enige.",
+   "kilder": [
+    "https://www.abcnyheter.no/sport/pengekrangel-i-travsporten-stenger-travbane-fra-nyttar/1767045",
+    "https://www.vg.no/sport/i/Wmqk1g/pengekrangel-i-travsporten-stenger-travbane-fra-nyttaar",
+    "https://www.nidaros.no/flyttet-fra-trondheim-permitterer-alle-ansatte-for-jul/s/80-113-67142",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/981322916"
+   ],
+   "orgnr": "981322916",
+   "brreg_navn": "ARENA MIDT-NORGE AS",
+   "kommentar": "Antall 38 ansatte fra NTB-saken (VG/ABC Nyheter 17.12.26): samtlige 38 ansatte ved Varig Orkla Arena har fått permitteringsvarsel fra nyttår. Nidaros 17.12.26 (betalingsmur; overskrift og ingress) skriver at styret har besluttet å permittere samtlige ansatte fra 1. januar 2027. Brreg oppgir 67 ansatte i ARENA MIDT-NORGE AS totalt, ikke antall berørte. Permittering, ikke oppsigelser; utfallet avhenger av tilskuddsforhandlingene med DNT.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Arena%20Midt-Norge%20AS"
+  },
   {
    "id": "frichs-hotel-surnadal-2026-12",
    "selskap": "Frich's Hotel Surnadal (Frich's Hotel & Spiseri Surnadal AS)",
