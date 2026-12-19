@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-18T11:47",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-21",
+ "oppdatert": "2026-12-19T11:53",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-22",
  "enheter": [
   {
    "orgnr": "960505646",
