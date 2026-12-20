@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-19T11:53",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-22",
+ "oppdatert": "2026-12-20T11:52",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-23",
  "enheter": [
+  {
+   "orgnr": "925148164",
+   "navn": "TRANSPORT & ANLEGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-18",
+   "antallAnsatte": 33,
+   "bransje": "Grunnarbeid",
+   "naeringskode": "43.120",
+   "kommune": "TRONDHEIM",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/925148164"
+  },
   {
    "orgnr": "960505646",
    "navn": "GLOMSRØD MEKANISK VERKSTED AS",
@@ -34,6 +45,28 @@
    "naeringskode": "71.129",
    "kommune": "SANDNES",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922413045"
+  },
+  {
+   "orgnr": "983611087",
+   "navn": "TINGVALLA ELEKTRO AS",
+   "type": "konkurs",
+   "dato": "2026-12-17",
+   "antallAnsatte": 28,
+   "bransje": "Elektrisk installasjonsarbeid",
+   "naeringskode": "43.210",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/983611087"
+  },
+  {
+   "orgnr": "916662610",
+   "navn": "TRIMERIET VENNESLA AS",
+   "type": "konkurs",
+   "dato": "2026-12-17",
+   "antallAnsatte": 15,
+   "bransje": "Treningssentervirksomhet",
+   "naeringskode": "93.130",
+   "kommune": "VENNESLA",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/916662610"
   },
   {
    "orgnr": "923568204",
