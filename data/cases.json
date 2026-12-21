@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-21T08:56:53+01:00",
+  "oppdatert": "2026-12-21T11:48:45+01:00",
   "saker": [
     {
       "id": "nrk-2026-12",
@@ -41,7 +41,7 @@
       "orgnr": "983974678",
       "brreg_navn": "HELSE STAVANGER HF",
       "kommentar": "Antall er tilsvarende 250 årsverk i kostnadskutt (NRK/Nettavisen/Aftenbladet 18.12.26), ikke nødvendigvis oppsigelser. Brreg oppgir 9823 ansatte totalt, ikke antall berørte.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Stavanger"
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Stavanger%20HF"
     },
     {
       "id": "varme-flis-kongsberg-2026-12",
@@ -2707,6 +2707,26 @@
       "brreg_navn": "AKER SOLUTIONS ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aker%20Solutions%20ASA",
       "kommentar": "Norge og internasjonalt; ca. 300 ved verftet i Verdal."
+    },
+    {
+      "id": "glomsrod-mek-halden-2026-12",
+      "selskap": "Glomsrød Mekanisk Verksted AS (Halden)",
+      "sok": "GLOMSRØD MEKANISK VERKSTED AS",
+      "antall": 24,
+      "enhet": "ansatte",
+      "omfang": "Mekanisk verksted i Halden; konkurs åpnet 17. desember, alle ansatte mister jobben med mindre virksomheten selges videre",
+      "status": "vedtatt",
+      "dato": "2026-12-18",
+      "sektor": "Industri / metallkonstruksjoner",
+      "oppsummering": "Det mekaniske verkstedet Glomsrød i Halden er slått konkurs etter 77 år, med om lag 9 millioner kroner i gjeld. Ifølge E24 bidro betalingsproblemer etter et forsinket oppdrag til konkursen. Bostyrer vil forsøke å selge virksomheten videre, og ansatte kan være aktuelle for å overta driften. Brønnøysundregistrene registrerte konkursen 17. desember.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/z0r6e1/konkurs-etter-77-aar",
+        "https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/960505646"
+      ],
+      "orgnr": "960505646",
+      "brreg_navn": "GLOMSRØD MEKANISK VERKSTED AS",
+      "kommentar": "Antall 24 ansatte fra Brreg (registrert 15.12.26). E24 og Halden Arbeiderblad oppgir rundt 20 ansatte (https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233). Konkurs registrert i Brreg 17.12.26. Dato er publiseringsdatoen i E24."
     }
   ]
 }
