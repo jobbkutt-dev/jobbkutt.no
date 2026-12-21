@@ -1,6 +1,26 @@
 {
-  "oppdatert": "2026-12-21T11:48:45+01:00",
+  "oppdatert": "2026-12-21T14:56:10+01:00",
   "saker": [
+    {
+      "id": "trondheim-spektrum-2026-12",
+      "selskap": "Trondheim Spektrum AS",
+      "sok": "TRONDHEIM SPEKTRUM AS",
+      "antall": 18,
+      "enhet": "ansatte",
+      "omfang": "Permitteringsvarsel til 33 ansatte i drift, eiendomsselskap og catering etter brann i deler av Trondheim Spektrum",
+      "status": "permittering",
+      "dato": "2026-12-21",
+      "sektor": "Kultur / arrangement",
+      "oppsummering": "Etter brannen som ødela deler av Trondheim Spektrum har 33 ansatte fått permitteringsvarsel. Varselet rammer ansatte i driften, eiendomsselskapet og cateringen.",
+      "kilder": [
+        "https://www.nrk.no/artikkel/varslar-permittering-av-tilsette-etter-brannen-i-trondheim-spektrum-1536673",
+        "https://www.vg.no/nyheter/i/qORXJ1/permitteringsvarsel-i-trondheim-spektrum",
+        "https://www.finansavisen.no/samfunn/2026/12/21/8405312/trondheim-spektrum-permitterer-33-ansatte"
+      ],
+      "orgnr": "961562767",
+      "kommentar": "Antall 18 ansatte fra Brreg for Trondheim Spektrum AS (registrert 14.12.26). NRK/VG oppgir 33 permitteringsvarslede på tvers av drift, eiendomsselskap og catering (https://www.nrk.no/artikkel/varslar-permittering-av-tilsette-etter-brannen-i-trondheim-spektrum-1536673).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Trondheim%20Spektrum%20AS"
+    },
     {
       "id": "nrk-2026-12",
       "selskap": "NRK",
@@ -62,6 +82,27 @@
       "brreg_navn": "VARME & FLIS AS",
       "kommentar": "Antall 3 ansatte som mister jobben fra overskriften i Laagendalsposten 18.12.26 (betalingsmur; overskrift og ingress). Brreg viser ikke antall ansatte for VARME & FLIS AS (orgnr 992666986), så tallet kan ikke kontrolleres mot Brreg. Konkurs registrert i Brreg 15.12.26; konkursboet VARME & FLIS AS KONKURSBO har orgnr 939112375. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er publiseringsdatoen i Laagendalsposten.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Varme%20%26%20Flis%20AS"
+    },
+    {
+      "id": "glomsrod-mek-halden-2026-12",
+      "selskap": "Glomsrød Mekanisk Verksted AS (Halden)",
+      "sok": "GLOMSRØD MEKANISK VERKSTED AS",
+      "antall": 24,
+      "enhet": "ansatte",
+      "omfang": "Mekanisk verksted i Halden; konkurs åpnet 17. desember, alle ansatte mister jobben med mindre virksomheten selges videre",
+      "status": "vedtatt",
+      "dato": "2026-12-18",
+      "sektor": "Industri / metallkonstruksjoner",
+      "oppsummering": "Det mekaniske verkstedet Glomsrød i Halden er slått konkurs etter 77 år, med om lag 9 millioner kroner i gjeld. Ifølge E24 bidro betalingsproblemer etter et forsinket oppdrag til konkursen. Bostyrer vil forsøke å selge virksomheten videre, og ansatte kan være aktuelle for å overta driften. Brønnøysundregistrene registrerte konkursen 17. desember.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/z0r6e1/konkurs-etter-77-aar",
+        "https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/960505646"
+      ],
+      "orgnr": "960505646",
+      "brreg_navn": "GLOMSRØD MEKANISK VERKSTED AS",
+      "kommentar": "Antall 24 ansatte fra Brreg (registrert 15.12.26). E24 og Halden Arbeiderblad oppgir rundt 20 ansatte (https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233). Konkurs registrert i Brreg 17.12.26. Dato er publiseringsdatoen i E24.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Glomsr%C3%B8d%20Mekanisk%20Verksted%20AS"
     },
     {
       "id": "arena-midt-norge-orkla-2026-12",
@@ -2707,26 +2748,6 @@
       "brreg_navn": "AKER SOLUTIONS ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aker%20Solutions%20ASA",
       "kommentar": "Norge og internasjonalt; ca. 300 ved verftet i Verdal."
-    },
-    {
-      "id": "glomsrod-mek-halden-2026-12",
-      "selskap": "Glomsrød Mekanisk Verksted AS (Halden)",
-      "sok": "GLOMSRØD MEKANISK VERKSTED AS",
-      "antall": 24,
-      "enhet": "ansatte",
-      "omfang": "Mekanisk verksted i Halden; konkurs åpnet 17. desember, alle ansatte mister jobben med mindre virksomheten selges videre",
-      "status": "vedtatt",
-      "dato": "2026-12-18",
-      "sektor": "Industri / metallkonstruksjoner",
-      "oppsummering": "Det mekaniske verkstedet Glomsrød i Halden er slått konkurs etter 77 år, med om lag 9 millioner kroner i gjeld. Ifølge E24 bidro betalingsproblemer etter et forsinket oppdrag til konkursen. Bostyrer vil forsøke å selge virksomheten videre, og ansatte kan være aktuelle for å overta driften. Brønnøysundregistrene registrerte konkursen 17. desember.",
-      "kilder": [
-        "https://e24.no/naeringsliv/i/z0r6e1/konkurs-etter-77-aar",
-        "https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233",
-        "https://virksomhet.brreg.no/nb/oppslag/enheter/960505646"
-      ],
-      "orgnr": "960505646",
-      "brreg_navn": "GLOMSRØD MEKANISK VERKSTED AS",
-      "kommentar": "Antall 24 ansatte fra Brreg (registrert 15.12.26). E24 og Halden Arbeiderblad oppgir rundt 20 ansatte (https://www.ha-halden.no/halden-bedrift-med-20-ansatte-slatt-konkurs-ansatte-kan-overta-driften/s/80-20-75233). Konkurs registrert i Brreg 17.12.26. Dato er publiseringsdatoen i E24."
     }
   ]
 }
