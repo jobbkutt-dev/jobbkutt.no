@@ -1,7 +1,51 @@
 {
- "oppdatert": "2026-12-22T14:48",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-25",
+ "oppdatert": "2026-12-23T08:46",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-26",
  "enheter": [
+  {
+   "orgnr": "922142416",
+   "navn": "BERGEN BYGGMONTERING AS",
+   "type": "konkurs",
+   "dato": "2026-12-22",
+   "antallAnsatte": 11,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "ASKØY",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/922142416"
+  },
+  {
+   "orgnr": "911978865",
+   "navn": "GHGULV AS",
+   "type": "konkurs",
+   "dato": "2026-12-22",
+   "antallAnsatte": 15,
+   "bransje": "Gulvlegging og tapetsering",
+   "naeringskode": "43.330",
+   "kommune": "STAVANGER",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/911978865"
+  },
+  {
+   "orgnr": "936596142",
+   "navn": "HANGRY HUB AS",
+   "type": "konkurs",
+   "dato": "2026-12-22",
+   "antallAnsatte": 11,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "BERGEN",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/936596142"
+  },
+  {
+   "orgnr": "911944693",
+   "navn": "PARK KIOSKEN AS",
+   "type": "konkurs",
+   "dato": "2026-12-22",
+   "antallAnsatte": 16,
+   "bransje": "Detaljhandel med bredt vareutvalg med hovedvekt på nærings- og nytelsesmidler",
+   "naeringskode": "47.110",
+   "kommune": "SOGNDAL",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/911944693"
+  },
   {
    "orgnr": "998919126",
    "navn": "TMG 56 AS",
