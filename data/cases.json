@@ -1,6 +1,45 @@
 {
- "oppdatert": "2026-12-24T11:56:19+01:00",
+ "oppdatert": "2026-12-24T14:55:45+01:00",
  "saker": [
+  {
+   "id": "ghgulv-stavanger-2026-12",
+   "selskap": "GHGulv AS (Stavanger)",
+   "sok": "GHGULV AS",
+   "antall": 15,
+   "enhet": "ansatte",
+   "omfang": "Gulventreprenøren GHGulv AS i Stavanger; konkurs, 15 registrerte ansatte",
+   "status": "vedtatt",
+   "dato": "2026-12-23",
+   "sektor": "Bygg og anlegg / gulvlegging",
+   "oppsummering": "Gulventreprenøren GHGulv AS i Stavanger er konkurs, melder Stavanger Aftenblad 23. desember. Avisen omtaler selskapet som en gulvbedrift med 14 ansatte. Brønnøysundregistrene har registrert konkurs i selskapet 22. desember.",
+   "kilder": [
+    "https://www.aftenbladet.no/lokalt/i/bkzByl/gulventreprenoeren-ghgulv-as-i-stavanger-er-konkurs",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/911978865"
+   ],
+   "orgnr": "911978865",
+   "brreg_navn": "GHGULV AS",
+   "kommentar": "Antall 15 ansatte fra Brreg (GHGULV AS). Stavanger Aftenblad 23.12.26 (betalingsmur; overskrift og ingress) omtaler det som en gulvbedrift med 14 ansatte: https://www.aftenbladet.no/lokalt/i/bkzByl/gulventreprenoeren-ghgulv-as-i-stavanger-er-konkurs. Konkurs registrert i Brreg 22.12.26; konkursboet GHGULV AS KONKURSBO har orgnr 839158572. Selskapet står også i konkurslisten fra Brreg. Dato er publiseringsdatoen i Stavanger Aftenblad.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=GHGulv%20AS"
+  },
+  {
+   "id": "dsv-road-sandefjord-2026-12",
+   "selskap": "DSV Road AS (avdelingen i Sandefjord)",
+   "sok": "DSV ROAD AS",
+   "antall": 4,
+   "enhet": "ansatte",
+   "omfang": "DSV Roads avdeling i Sandefjord; permitteringer rammer fire ansatte",
+   "status": "permittering",
+   "dato": "2026-12-23",
+   "sektor": "Transport og logistikk",
+   "oppsummering": "Transport- og logistikkselskapet DSV varsler permitteringer, og fire ansatte ved DSV Roads avdeling i Sandefjord blir rammet, melder Sandefjords Blad 23. desember. Ifølge overskriften er permitteringene begrunnet med å redde arbeidsplasser.",
+   "kilder": [
+    "https://www.sb.no/varsler-permitteringer-rett-for-jul-snakk-om-a-redde-arbeidsplasser/s/80-73-60853"
+   ],
+   "orgnr": "930923869",
+   "brreg_navn": "DSV ROAD AS",
+   "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
+  },
   {
    "id": "haverstad-entreprenor-2026-12",
    "selskap": "Haverstad Entreprenør AS (Nord-Fron)",
