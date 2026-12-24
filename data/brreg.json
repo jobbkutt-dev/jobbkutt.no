@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-23T14:54",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-26",
+ "oppdatert": "2026-12-24T08:46",
+ "filter": "antallAnsatte >= 10, dato >= 2026-06-27",
  "enheter": [
+  {
+   "orgnr": "933175456",
+   "navn": "RJ BYGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-23",
+   "antallAnsatte": 20,
+   "bransje": "Snekkerarbeid",
+   "naeringskode": "43.320",
+   "kommune": "MODUM",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/933175456"
+  },
   {
    "orgnr": "922142416",
    "navn": "BERGEN BYGGMONTERING AS",

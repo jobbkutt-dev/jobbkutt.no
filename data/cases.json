@@ -1,6 +1,66 @@
 {
-  "oppdatert": "2026-12-21T14:56:10+01:00",
+  "oppdatert": "2026-12-24T08:55:12+01:00",
   "saker": [
+    {
+      "id": "haverstad-entreprenor-2026-12",
+      "selskap": "Haverstad Entreprenør AS (Nord-Fron)",
+      "sok": "HAVERSTAD ENTREPRENØR AS",
+      "antall": null,
+      "enhet": "ansatte",
+      "omfang": "Nord-Fron: alle ansatte har fått permitteringsvarsel, og halvparten blir permittert fra januar på grunn av oppdragstørke",
+      "status": "permittering",
+      "dato": "2026-12-22",
+      "sektor": "Bygg og anlegg (maskinentreprenør)",
+      "oppsummering": "Maskinentreprenøren Haverstad Entreprenør, som normalt har nærmere 40 personer i arbeid, har sendt permitteringsvarsel til alle ansatte, og halvparten blir permittert fra januar, melder Gudbrandsdølen Dagningen 22. desember. Bakgrunnen er oppdragstørke i anleggsbransjen. Daglig leder beskriver det som sitt verste mareritt å ikke klare å holde de ansatte i jobb.",
+      "kilder": [
+        "https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032",
+        "https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154"
+      ],
+      "orgnr": "938236194",
+      "brreg_navn": "HAVERSTAD ENTREPRENØR AS",
+      "kommentar": "Eksakt antall permitterte er ikke oppgitt; AT.no (gjengir GD) 23.12.26 skriver at alle ansatte har fått permitteringsvarsel og at halvparten blir permittert fra januar, og at bedriften normalt har nærmere 40 personer i arbeid. Brreg oppgir 35 ansatte i HAVERSTAD ENTREPRENØR AS (forretningsadresse Sør-Fron). GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken (også gjengitt av Oppland Arbeiderblad).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Haverstad%20Entrepren%C3%B8r%20AS"
+    },
+    {
+      "id": "loype-anleggsdrift-2026-12",
+      "selskap": "Løype Anleggsdrift AS (Gausdal)",
+      "sok": "LØYPE ANLEGGSDRIFT AS",
+      "antall": 14,
+      "enhet": "ansatte",
+      "omfang": "Gausdal: 14 av 60 ansatte permitteres midlertidig etter at arbeidene på nye E6 ved Lillehammer foreløpig er avsluttet for selskapets del",
+      "status": "permittering",
+      "dato": "2026-12-22",
+      "sektor": "Bygg og anlegg (maskinentreprenør)",
+      "oppsummering": "Løype Anleggsdrift i Gausdal permitterer 14 av 60 ansatte, melder Gudbrandsdølen Dagningen 22. desember. Selskapet har hatt oppdrag på nye E6 ved Lillehammer, blant annet på Lågen bru, men disse arbeidene er foreløpig avsluttet for selskapets del. Selskapet regner med å være tilbake på E6-prosjektet i mars og har for lite arbeid og få nye anbud å regne på.",
+      "kilder": [
+        "https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032",
+        "https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154"
+      ],
+      "orgnr": "933283607",
+      "brreg_navn": "LØYPE ANLEGGSDRIFT AS",
+      "kommentar": "Antall 14 av 60 ansatte fra AT.no (gjengir GD) 23.12.26. Brreg oppgir 61 ansatte i LØYPE ANLEGGSDRIFT AS. GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=L%C3%B8ype%20Anleggsdrift%20AS"
+    },
+    {
+      "id": "age-haverstad-vinstra-2026-12",
+      "selskap": "Åge Haverstad AS (Vinstra)",
+      "sok": "ÅGE HAVERSTAD AS",
+      "antall": 8,
+      "enhet": "ansatte",
+      "omfang": "Vinstra (Nord-Fron): 8 av 50 ansatte permitteres fra 4. januar",
+      "status": "permittering",
+      "dato": "2026-12-22",
+      "sektor": "Bygg og anlegg (maskinentreprenør)",
+      "oppsummering": "Maskinentreprenøren Åge Haverstad AS på Vinstra permitterer åtte av 50 ansatte fra 4. januar, melder Gudbrandsdølen Dagningen 22. desember. Daglig leder sier selskapet trenger flere oppdrag etter jul for å unngå ytterligere permitteringer.",
+      "kilder": [
+        "https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032",
+        "https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154"
+      ],
+      "orgnr": "989063030",
+      "brreg_navn": "ÅGE HAVERSTAD AS",
+      "kommentar": "Antall 8 av 50 ansatte fra 4. januar fra AT.no (gjengir GD) 23.12.26. Brreg oppgir 50 ansatte i ÅGE HAVERSTAD AS. GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=%C3%85ge%20Haverstad%20AS"
+    },
     {
       "id": "trondheim-spektrum-2026-12",
       "selskap": "Trondheim Spektrum AS",
