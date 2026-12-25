@@ -5,7 +5,7 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:05:15 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:56:06 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Rogaland fylkeskommune (videregående skoler) – 100 stillinger (varslet)</title>
@@ -28,6 +28,17 @@ Kilder: https://www.aftenbladet.no/lokalt/i/z0rXxv/maa-kutte-tilsvarende-100-sti
 Uenighet i kildene: Brreg viser 15 sist registrerte ansatte i Enhetsregisteret, mens Stavanger Aftenblad 23.12.26 omtaler bedriften med 14 ansatte. Konkurs registrert i Brreg 22.12.26 (bo orgnr 839158572); står også i konkurslisten.
 
 Kilder: https://www.aftenbladet.no/lokalt/i/bkzByl/gulventreprenoeren-ghgulv-as-i-stavanger-er-konkurs, https://virksomhet.brreg.no/nb/oppslag/enheter/911978865</description>
+    </item>
+    <item>
+      <title>Dokka Entreprenør AS (Dokka, Nordre Land) – 13 ansatte (gjennomført)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-dokka-entreprenor-2026-12</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Graveentreprenøren Dokka Entreprenør på Dokka i Nordre Land har måttet si opp ansatte fordi det har vært lite oppdrag, melder Oppland Arbeiderblad 23. desember. Ifølge ingressen har selskapet sagt opp flere ansatte og en lærling i løpet av høsten, og ledelsen beskriver situasjonen som tøff.
+
+Tallet 13 står i forsidesaken til Oppland Arbeiderblad («Måtte si opp 13 ansatte»), mens ingressen i selve artikkelen bare sier at selskapet har måttet si opp flere ansatte og en lærling i høst. Det er ikke opplyst om lærlingen er med i de 13. Saken er bak betalingsmur; innholdet er hentet fra overskrift, forsidetittel, ingress og bildetekst. Oppsigelsene skjedde i løpet av høsten, og datoen er satt til publiseringsdatoen 23.12.26. Selskapet er identifisert via bildeteksten, som navngir daglig leder, og emneknaggen Dokka. Brreg oppgir 38 ansatte i DOKKA ENTREPRENØR AS, ikke antall berørte.
+
+Kilder: https://www.oa.no/oppdragstorke-har-fort-til-oppsigelser-det-er-drittoft/s/80-35-89705</description>
     </item>
     <item>
       <title>DSV Road AS (avdelingen i Sandefjord) – 4 ansatte (permittering)</title>
@@ -325,17 +336,6 @@ Kilder: https://www.laagendalsposten.no/kongsberg-maritime-i-norge-reduserer-med
 Antall 8 ansatte som mister jobben fra overskriften i Lierposten 10.12.26 (betalingsmur). Ingressen sier at boligbyggelaget Usbl legger ned en avdeling på Tranby, og bildeteksten omtaler nedbemanningen av Usbl-kontoret på Tranby. Brreg oppgir 363 ansatte i Boligbyggelaget Usbl totalt, ikke antall berørte.
 
 Kilder: https://www.lierposten.no/atte-ansatte-mister-jobben-pa-tranby-det-er-klart-dette-preger-oss/s/80-65-9859</description>
-    </item>
-    <item>
-      <title>Mathias Bjørge AS (Ålesund) – 118 ansatte (vedtatt)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-mathias-bjorge-2026-12</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Fiskeforedlingsbedriften Mathias Bjørge AS på Ellingsøya i Ålesund er konkurs etter at styret 8. desember besluttet å begjære oppbud, og 118 ansatte mister jobben. Familiebedriften har produsert saltfisk og klippfisk siden 1962 og satset senere stort på lakseforedling. Selskapet peker på at laksesatsingen ikke ga de forventede resultatene, med krevende markedsforhold og problemer under innkjøringen av den nye fabrikken. Gjelden er på nær 180 millioner kroner, og det er foreløpig uklart om virksomheten kan selges samlet.
-
-Antall 118 ansatte som mister jobben fra E24, NRK og Nettavisen 09.12.26; Brreg oppgir også 118 ansatte. Styret besluttet oppbud 08.12.26 (Nettavisen); konkurs registrert i Brreg 09.12.26. NRK skriver at mange av de ansatte har vært permittert den siste tiden. Konkursen står også i konkurslisten fra Brreg.
-
-Kilder: https://e24.no/naeringsliv/i/xJ3B6j/konkurs-etter-laksesatsing-118-ansatte-mister-jobben, https://www.nrk.no/mr/fiskeribedrifta-mathias-bjorge-pa-ellingsoya-er-konkurs-1.18095362, https://www.nettavisen.no/nyheter/mathias-bjorge-as-melder-oppbud-og-118-ansatte-mister-jobben/s/80-95-323705</description>
     </item>
   </channel>
 </rss>

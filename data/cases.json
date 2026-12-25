@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-25T09:05:02+01:00",
+  "oppdatert": "2026-12-25T14:55:57+01:00",
   "saker": [
     {
       "id": "rogaland-fylkeskommune-vgs-2026-12",
@@ -59,6 +59,25 @@
       "brreg_navn": "DSV ROAD AS",
       "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
+    },
+    {
+      "id": "dokka-entreprenor-2026-12",
+      "selskap": "Dokka Entreprenør AS (Dokka, Nordre Land)",
+      "sok": "DOKKA ENTREPRENØR AS",
+      "antall": 13,
+      "enhet": "ansatte",
+      "omfang": "Dokka (Nordre Land): graveentreprenøren har måttet si opp ansatte i løpet av høsten på grunn av oppdragstørke; forsiden i Oppland Arbeiderblad oppgir 13 ansatte",
+      "status": "gjennomført",
+      "dato": "2026-12-23",
+      "sektor": "Bygg og anlegg (maskinentreprenør)",
+      "oppsummering": "Graveentreprenøren Dokka Entreprenør på Dokka i Nordre Land har måttet si opp ansatte fordi det har vært lite oppdrag, melder Oppland Arbeiderblad 23. desember. Ifølge ingressen har selskapet sagt opp flere ansatte og en lærling i løpet av høsten, og ledelsen beskriver situasjonen som tøff.",
+      "kilder": [
+        "https://www.oa.no/oppdragstorke-har-fort-til-oppsigelser-det-er-drittoft/s/80-35-89705"
+      ],
+      "orgnr": "986652469",
+      "brreg_navn": "DOKKA ENTREPRENØR AS",
+      "kommentar": "Tallet 13 står i forsidesaken til Oppland Arbeiderblad («Måtte si opp 13 ansatte»), mens ingressen i selve artikkelen bare sier at selskapet har måttet si opp flere ansatte og en lærling i høst. Det er ikke opplyst om lærlingen er med i de 13. Saken er bak betalingsmur; innholdet er hentet fra overskrift, forsidetittel, ingress og bildetekst. Oppsigelsene skjedde i løpet av høsten, og datoen er satt til publiseringsdatoen 23.12.26. Selskapet er identifisert via bildeteksten, som navngir daglig leder, og emneknaggen Dokka. Brreg oppgir 38 ansatte i DOKKA ENTREPRENØR AS, ikke antall berørte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Dokka%20Entrepren%C3%B8r%20AS"
     },
     {
       "id": "haverstad-entreprenor-2026-12",
