@@ -5,8 +5,19 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:47:32 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:05:15 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rogaland fylkeskommune (videregående skoler) – 100 stillinger (varslet)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-rogaland-fylkeskommune-vgs-2026-12</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>De videregående skolene i Rogaland må kutte tilsvarende 100 stillinger, melder Stavanger Aftenblad 25. desember. Opplæringsdirektøren i fylkeskommunen sier han ikke lenger ser hvordan det er mulig å unngå større skoleklasser, og frykter at politikernes kutt gir flere elever i klassene og færre lærere. Utdanningsforbundet frykter dramatiske konsekvenser for undervisningen og oppfølgingen av elevene. Fylkeskommunen står overfor økende innsparingskrav i videregående opplæring fram mot 2030.
+
+Overskriften i Stavanger Aftenblad 25.12.26 sier «tilsvarende 100 stillinger»; tallet er altså omregnet til stillinger, ikke nødvendigvis 100 personer som sies opp. Saken er bak betalingsmur; innholdet er hentet fra overskrift, ingress og bildetekst. Det er ikke opplyst om kuttet tas gjennom oppsigelser eller naturlig avgang. Radio Haugaland 23.12.26 (som viser til Aftenbladet) oppgir innsparingskrav for videregående opplæring på 75 millioner kroner i 2027, økende til 195 millioner i 2030, og at opplæringsdirektøren bekrefter at overtallighet også kan føre til oppsigelser av lærere. Brreg oppgir 4 891 ansatte i Rogaland fylkeskommune totalt, ikke antall berørte.
+
+Kilder: https://www.aftenbladet.no/lokalt/i/z0rXxv/maa-kutte-tilsvarende-100-stillinger-i-videregaaende-skoler, https://radioh.no/bruker-sju-millioner-pa-konsulenter-mens-skolene-ma-kutte/</description>
+    </item>
     <item>
       <title>GHGulv AS (Stavanger) – 15 ansatte (vedtatt)</title>
       <link>https://jobbkutt.no/#saker</link>
@@ -325,17 +336,6 @@ Kilder: https://www.lierposten.no/atte-ansatte-mister-jobben-pa-tranby-det-er-kl
 Antall 118 ansatte som mister jobben fra E24, NRK og Nettavisen 09.12.26; Brreg oppgir også 118 ansatte. Styret besluttet oppbud 08.12.26 (Nettavisen); konkurs registrert i Brreg 09.12.26. NRK skriver at mange av de ansatte har vært permittert den siste tiden. Konkursen står også i konkurslisten fra Brreg.
 
 Kilder: https://e24.no/naeringsliv/i/xJ3B6j/konkurs-etter-laksesatsing-118-ansatte-mister-jobben, https://www.nrk.no/mr/fiskeribedrifta-mathias-bjorge-pa-ellingsoya-er-konkurs-1.18095362, https://www.nettavisen.no/nyheter/mathias-bjorge-as-melder-oppbud-og-118-ansatte-mister-jobben/s/80-95-323705</description>
-    </item>
-    <item>
-      <title>Helse Bergen HF – 250 årsverk (vedtatt)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-helse-bergen-2026-12</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Styret i Helse Bergen vedtok 17. desember budsjettet for 2027, som innebærer at lønnskostnadene skal reduseres tilsvarende 250 årsverk. Planen fra det foreløpige budsjettforslaget var at alle enheter i foretaket skal redusere antall årsverk, og at det meste skal tas gjennom naturlig avgang og ved å la stillinger stå ubesatt. Tillitsvalgte fra 14 fagforeninger og vernetjenesten mente før behandlingen at budsjettet samlet sett ikke er realistisk. Styret vedtok også å avvikle ambulansestasjonen på Dale og nattambulansen i Øygarden, mens fødetilbudet på Voss om sommeren blir beholdt. Ifølge verneombudet for ambulanseksjonen i Vaksdal har arbeidsgiver vært klar på at ingen mister jobben som følge av ambulansekuttene.
-
-Antall 250 årsverk fra Bergensavisen 09.12.26. VG (NTB) skriver «250 stillinger». Brreg oppgir 14 709 ansatte totalt, ikke antall berørte. Plan i foreløpig budsjettforslag; styret skal behandle budsjettet 17.12.26. Oppdatert 17.12.26: styret vedtok budsjettet for 2027 denne dagen. Avisa Hordaland 17.12.26 viser til BT og skriver at det skal kuttast 250 stillingar; BT 17.12.26 omtaler vedtaket. Status endret fra varslet til vedtatt.
-
-Kilder: https://www.ba.no/helse-bergen-planlegger-a-kutte-250-arsverk-ikke-realistisk/s/80-8-147418, https://www.vg.no/nyheter/i/pMA8JX/helse-bergen-foreslaar-aa-kutte-250-stillinger-neste-aar, https://www.bt.no/helse/i/6PkPM8/vedtok-helse-bergen-kutt-blir-ikke-lett, https://www.avisa-hordaland.no/legg-ned-ambulansestasjonen-pa-dale/s/80-132-109340, https://www.ba.no/helse-bergen-ma-spare-flere-hundre-millioner-sporsmalet-blir-hvor-de-ma-kutte/s/80-8-158487</description>
     </item>
   </channel>
 </rss>

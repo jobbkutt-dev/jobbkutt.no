@@ -1,6 +1,26 @@
 {
-  "oppdatert": "2026-12-24T14:55:45+01:00",
+  "oppdatert": "2026-12-25T09:05:02+01:00",
   "saker": [
+    {
+      "id": "rogaland-fylkeskommune-vgs-2026-12",
+      "selskap": "Rogaland fylkeskommune (videregående skoler)",
+      "sok": "ROGALAND FYLKESKOMMUNE",
+      "antall": 100,
+      "enhet": "stillinger",
+      "omfang": "Rogaland: de videregående skolene i fylket må kutte tilsvarende 100 stillinger etter politikernes kutt; opplæringsdirektøren frykter større klasser og færre lærere",
+      "status": "varslet",
+      "dato": "2026-12-25",
+      "sektor": "Offentlig / videregående opplæring",
+      "oppsummering": "De videregående skolene i Rogaland må kutte tilsvarende 100 stillinger, melder Stavanger Aftenblad 25. desember. Opplæringsdirektøren i fylkeskommunen sier han ikke lenger ser hvordan det er mulig å unngå større skoleklasser, og frykter at politikernes kutt gir flere elever i klassene og færre lærere. Utdanningsforbundet frykter dramatiske konsekvenser for undervisningen og oppfølgingen av elevene. Fylkeskommunen står overfor økende innsparingskrav i videregående opplæring fram mot 2030.",
+      "kilder": [
+        "https://www.aftenbladet.no/lokalt/i/z0rXxv/maa-kutte-tilsvarende-100-stillinger-i-videregaaende-skoler",
+        "https://radioh.no/bruker-sju-millioner-pa-konsulenter-mens-skolene-ma-kutte/"
+      ],
+      "orgnr": "971045698",
+      "brreg_navn": "ROGALAND FYLKESKOMMUNE",
+      "kommentar": "Overskriften i Stavanger Aftenblad 25.12.26 sier «tilsvarende 100 stillinger»; tallet er altså omregnet til stillinger, ikke nødvendigvis 100 personer som sies opp. Saken er bak betalingsmur; innholdet er hentet fra overskrift, ingress og bildetekst. Det er ikke opplyst om kuttet tas gjennom oppsigelser eller naturlig avgang. Radio Haugaland 23.12.26 (som viser til Aftenbladet) oppgir innsparingskrav for videregående opplæring på 75 millioner kroner i 2027, økende til 195 millioner i 2030, og at opplæringsdirektøren bekrefter at overtallighet også kan føre til oppsigelser av lærere. Brreg oppgir 4 891 ansatte i Rogaland fylkeskommune totalt, ikke antall berørte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Rogaland%20fylkeskommune"
+    },
     {
       "id": "ghgulv-stavanger-2026-12",
       "selskap": "GHGulv AS (Stavanger)",
@@ -1621,19 +1641,20 @@
       "id": "titania-2026-10",
       "selskap": "Titania AS (Sokndal)",
       "sok": "TITANIA AS",
-      "antall": null,
+      "antall": 30,
       "enhet": "ansatte",
-      "omfang": "Norge: gruvebedriften i Hauge i Dalane, Sokndal (rundt 245 ansatte); går fra fire til tre skift",
-      "status": "varslet",
+      "omfang": "Norge: gruvebedriften i Hauge i Dalane, Sokndal (om lag 250 ansatte); går fra fire til tre skift, rundt 30 personer har mistet jobben",
+      "status": "gjennomført",
       "dato": "2026-10-28",
       "sektor": "Industri (gruvedrift)",
-      "oppsummering": "Titania i Sokndal venter lavere salgsvolum neste år og går derfor ned fra fire til tre skift. Ifølge Dalane Tidende betyr omleggingen oppsigelser, ikke permitteringer. Hvor mange av de rundt 245 ansatte som mister jobben, er foreløpig ikke avklart.",
+      "oppsummering": "Titania i Sokndal venter lavere salgsvolum og går ned fra fire til tre skift, noe som betyr oppsigelser, ikke permitteringer. Ifølge FriFagbevegelse 21. desember har rundt 30 personer så langt mistet jobben, noen av dem gjennom sluttpakker. Både hovedtillitsvalgt og administrerende direktør oppgir rundt 30 berørte, og direktøren sier det foreløpig er uvisst om flere mister jobben. Sviktende marked, høye energipriser og dyrere frakt av malmen til Kina oppgis som årsaker.",
       "kilder": [
-        "https://www.dalane-tidende.no/gar-fra-fire-til-tre-skift-det-blir-oppseiing-ikkje-permittering/s/80-101-9118"
+        "https://www.dalane-tidende.no/gar-fra-fire-til-tre-skift-det-blir-oppseiing-ikkje-permittering/s/80-101-9118",
+        "https://www.frifagbevegelse.no/arbeidsmanden/midtosten-blokaden-30-mister-jobben-i-norsk-gruve/2748136"
       ],
       "orgnr": "916769318",
       "brreg_navn": "TITANIA AS",
-      "kommentar": "Antallet som sies opp er ikke kjent ennå (rundt 245 ansatte totalt). Kilden er bak betalingsmur; opplysningene er hentet fra den åpne ingressen.",
+      "kommentar": "Antall: rundt 30 personer har så langt mistet jobben, ifølge hovedtillitsvalgt og administrerende direktør (FriFagbevegelse/Arbeidsmanden 21.12.26, oppdatert 22.12.26); tallet er et omtrentlig tall og inkluderer noen som har tatt sluttpakke. Det er uvisst om flere mister jobben. Da nedbemanningen ble varslet 28.10.26 var antallet ikke kjent (rundt 245 ansatte totalt ifølge Dalane Tidende; FriFagbevegelse oppgir om lag 250 ansatte).",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Titania%20AS"
     },
     {
