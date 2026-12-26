@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-25T14:55:57+01:00",
+  "oppdatert": "2026-12-26T11:04:19+01:00",
   "saker": [
     {
       "id": "rogaland-fylkeskommune-vgs-2026-12",
@@ -42,25 +42,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=GHGulv%20AS"
     },
     {
-      "id": "dsv-road-sandefjord-2026-12",
-      "selskap": "DSV Road AS (avdelingen i Sandefjord)",
-      "sok": "DSV ROAD AS",
-      "antall": 4,
-      "enhet": "ansatte",
-      "omfang": "DSV Roads avdeling i Sandefjord; permitteringer rammer fire ansatte",
-      "status": "permittering",
-      "dato": "2026-12-23",
-      "sektor": "Transport og logistikk",
-      "oppsummering": "Transport- og logistikkselskapet DSV varsler permitteringer, og fire ansatte ved DSV Roads avdeling i Sandefjord blir rammet, melder Sandefjords Blad 23. desember. Ifølge overskriften er permitteringene begrunnet med å redde arbeidsplasser.",
-      "kilder": [
-        "https://www.sb.no/varsler-permitteringer-rett-for-jul-snakk-om-a-redde-arbeidsplasser/s/80-73-60853"
-      ],
-      "orgnr": "930923869",
-      "brreg_navn": "DSV ROAD AS",
-      "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
-    },
-    {
       "id": "dokka-entreprenor-2026-12",
       "selskap": "Dokka Entreprenør AS (Dokka, Nordre Land)",
       "sok": "DOKKA ENTREPRENØR AS",
@@ -80,24 +61,43 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Dokka%20Entrepren%C3%B8r%20AS"
     },
     {
-      "id": "haverstad-entreprenor-2026-12",
-      "selskap": "Haverstad Entreprenør AS (Nord-Fron)",
-      "sok": "HAVERSTAD ENTREPRENØR AS",
-      "antall": null,
+      "id": "dsv-road-sandefjord-2026-12",
+      "selskap": "DSV Road AS (avdelingen i Sandefjord)",
+      "sok": "DSV ROAD AS",
+      "antall": 4,
       "enhet": "ansatte",
-      "omfang": "Nord-Fron: alle ansatte har fått permitteringsvarsel, og halvparten blir permittert fra januar på grunn av oppdragstørke",
+      "omfang": "DSV Roads avdeling i Sandefjord; permitteringer rammer fire ansatte",
+      "status": "permittering",
+      "dato": "2026-12-23",
+      "sektor": "Transport og logistikk",
+      "oppsummering": "Transport- og logistikkselskapet DSV varsler permitteringer, og fire ansatte ved DSV Roads avdeling i Sandefjord blir rammet, melder Sandefjords Blad 23. desember. Ifølge overskriften er permitteringene begrunnet med å redde arbeidsplasser.",
+      "kilder": [
+        "https://www.sb.no/varsler-permitteringer-rett-for-jul-snakk-om-a-redde-arbeidsplasser/s/80-73-60853"
+      ],
+      "orgnr": "930923869",
+      "brreg_navn": "DSV ROAD AS",
+      "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
+    },
+    {
+      "id": "age-haverstad-vinstra-2026-12",
+      "selskap": "Åge Haverstad AS (Vinstra)",
+      "sok": "ÅGE HAVERSTAD AS",
+      "antall": 8,
+      "enhet": "ansatte",
+      "omfang": "Vinstra (Nord-Fron): 8 av 50 ansatte permitteres fra 4. januar",
       "status": "permittering",
       "dato": "2026-12-22",
       "sektor": "Bygg og anlegg (maskinentreprenør)",
-      "oppsummering": "Maskinentreprenøren Haverstad Entreprenør, som normalt har nærmere 40 personer i arbeid, har sendt permitteringsvarsel til alle ansatte, og halvparten blir permittert fra januar, melder Gudbrandsdølen Dagningen 22. desember. Bakgrunnen er oppdragstørke i anleggsbransjen. Daglig leder beskriver det som sitt verste mareritt å ikke klare å holde de ansatte i jobb.",
+      "oppsummering": "Maskinentreprenøren Åge Haverstad AS på Vinstra permitterer åtte av 50 ansatte fra 4. januar, melder Gudbrandsdølen Dagningen 22. desember. Daglig leder sier selskapet trenger flere oppdrag etter jul for å unngå ytterligere permitteringer.",
       "kilder": [
         "https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032",
         "https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154"
       ],
-      "orgnr": "938236194",
-      "brreg_navn": "HAVERSTAD ENTREPRENØR AS",
-      "kommentar": "Eksakt antall permitterte er ikke oppgitt; AT.no (gjengir GD) 23.12.26 skriver at alle ansatte har fått permitteringsvarsel og at halvparten blir permittert fra januar, og at bedriften normalt har nærmere 40 personer i arbeid. Brreg oppgir 35 ansatte i HAVERSTAD ENTREPRENØR AS (forretningsadresse Sør-Fron). GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken (også gjengitt av Oppland Arbeiderblad).",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Haverstad%20Entrepren%C3%B8r%20AS"
+      "orgnr": "989063030",
+      "brreg_navn": "ÅGE HAVERSTAD AS",
+      "kommentar": "Antall 8 av 50 ansatte fra 4. januar fra AT.no (gjengir GD) 23.12.26. Brreg oppgir 50 ansatte i ÅGE HAVERSTAD AS. GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=%C3%85ge%20Haverstad%20AS"
     },
     {
       "id": "loype-anleggsdrift-2026-12",
@@ -120,24 +120,24 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=L%C3%B8ype%20Anleggsdrift%20AS"
     },
     {
-      "id": "age-haverstad-vinstra-2026-12",
-      "selskap": "Åge Haverstad AS (Vinstra)",
-      "sok": "ÅGE HAVERSTAD AS",
-      "antall": 8,
+      "id": "haverstad-entreprenor-2026-12",
+      "selskap": "Haverstad Entreprenør AS (Nord-Fron)",
+      "sok": "HAVERSTAD ENTREPRENØR AS",
+      "antall": null,
       "enhet": "ansatte",
-      "omfang": "Vinstra (Nord-Fron): 8 av 50 ansatte permitteres fra 4. januar",
+      "omfang": "Nord-Fron: alle ansatte har fått permitteringsvarsel, og halvparten blir permittert fra januar på grunn av oppdragstørke",
       "status": "permittering",
       "dato": "2026-12-22",
       "sektor": "Bygg og anlegg (maskinentreprenør)",
-      "oppsummering": "Maskinentreprenøren Åge Haverstad AS på Vinstra permitterer åtte av 50 ansatte fra 4. januar, melder Gudbrandsdølen Dagningen 22. desember. Daglig leder sier selskapet trenger flere oppdrag etter jul for å unngå ytterligere permitteringer.",
+      "oppsummering": "Maskinentreprenøren Haverstad Entreprenør, som normalt har nærmere 40 personer i arbeid, har sendt permitteringsvarsel til alle ansatte, og halvparten blir permittert fra januar, melder Gudbrandsdølen Dagningen 22. desember. Bakgrunnen er oppdragstørke i anleggsbransjen. Daglig leder beskriver det som sitt verste mareritt å ikke klare å holde de ansatte i jobb.",
       "kilder": [
         "https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032",
         "https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154"
       ],
-      "orgnr": "989063030",
-      "brreg_navn": "ÅGE HAVERSTAD AS",
-      "kommentar": "Antall 8 av 50 ansatte fra 4. januar fra AT.no (gjengir GD) 23.12.26. Brreg oppgir 50 ansatte i ÅGE HAVERSTAD AS. GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=%C3%85ge%20Haverstad%20AS"
+      "orgnr": "938236194",
+      "brreg_navn": "HAVERSTAD ENTREPRENØR AS",
+      "kommentar": "Eksakt antall permitterte er ikke oppgitt; AT.no (gjengir GD) 23.12.26 skriver at alle ansatte har fått permitteringsvarsel og at halvparten blir permittert fra januar, og at bedriften normalt har nærmere 40 personer i arbeid. Brreg oppgir 35 ansatte i HAVERSTAD ENTREPRENØR AS (forretningsadresse Sør-Fron). GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken (også gjengitt av Oppland Arbeiderblad).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Haverstad%20Entrepren%C3%B8r%20AS"
     },
     {
       "id": "bergen-byggmontering-storebotn-2026-12",
@@ -178,6 +178,26 @@
       "orgnr": "961562767",
       "kommentar": "Uenighet i kildene: Brreg viser 18 ansatte i selve driftsselskapet Trondheim Spektrum AS, mens NRK, VG og Finansavisen oppgir 33 permitteringsvarslede fordi tallet også omfatter eiendomsselskapet og catering.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Trondheim%20Spektrum%20AS"
+    },
+    {
+      "id": "varme-flis-kongsberg-2026-12",
+      "selskap": "Varme & Flis AS (Kongsberg)",
+      "sok": "VARME & FLIS AS",
+      "antall": 3,
+      "enhet": "ansatte",
+      "omfang": "Butikken Varme & Flis i Kongsberg; konkurs åpnet 15. desember etter oppbud, tre ansatte mister jobben",
+      "status": "vedtatt",
+      "dato": "2026-12-18",
+      "sektor": "Varehandel / byggevarer og flis",
+      "oppsummering": "Varme & Flis AS i Kongsberg er slått konkurs etter 18 år, og tre ansatte mister jobben, melder Laagendalsposten 18. desember. Ifølge avisen har selskapet åpnet konkurs med 2,4 millioner kroner i gjeld. Brønnøysundregistrene har registrert konkurs i selskapet 15. desember.",
+      "kilder": [
+        "https://www.laagendalsposten.no/konkurs-etter-18-ar-tre-ansatte-mister-jobben-en-litt-kjedelig-julegave/s/80-64-22994",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/992666986"
+      ],
+      "orgnr": "992666986",
+      "brreg_navn": "VARME & FLIS AS",
+      "kommentar": "Antall 3 ansatte som mister jobben fra overskriften i Laagendalsposten 18.12.26 (betalingsmur; overskrift og ingress). Brreg viser ikke antall ansatte for VARME & FLIS AS (orgnr 992666986), så tallet kan ikke kontrolleres mot Brreg. Konkurs registrert i Brreg 15.12.26; konkursboet VARME & FLIS AS KONKURSBO har orgnr 939112375. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er publiseringsdatoen i Laagendalsposten.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Varme%20%26%20Flis%20AS"
     },
     {
       "id": "nrk-2026-12",
@@ -222,26 +242,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Stavanger%20HF"
     },
     {
-      "id": "varme-flis-kongsberg-2026-12",
-      "selskap": "Varme & Flis AS (Kongsberg)",
-      "sok": "VARME & FLIS AS",
-      "antall": 3,
-      "enhet": "ansatte",
-      "omfang": "Butikken Varme & Flis i Kongsberg; konkurs åpnet 15. desember etter oppbud, tre ansatte mister jobben",
-      "status": "vedtatt",
-      "dato": "2026-12-18",
-      "sektor": "Varehandel / byggevarer og flis",
-      "oppsummering": "Varme & Flis AS i Kongsberg er slått konkurs etter 18 år, og tre ansatte mister jobben, melder Laagendalsposten 18. desember. Ifølge avisen har selskapet åpnet konkurs med 2,4 millioner kroner i gjeld. Brønnøysundregistrene har registrert konkurs i selskapet 15. desember.",
-      "kilder": [
-        "https://www.laagendalsposten.no/konkurs-etter-18-ar-tre-ansatte-mister-jobben-en-litt-kjedelig-julegave/s/80-64-22994",
-        "https://virksomhet.brreg.no/nb/oppslag/enheter/992666986"
-      ],
-      "orgnr": "992666986",
-      "brreg_navn": "VARME & FLIS AS",
-      "kommentar": "Antall 3 ansatte som mister jobben fra overskriften i Laagendalsposten 18.12.26 (betalingsmur; overskrift og ingress). Brreg viser ikke antall ansatte for VARME & FLIS AS (orgnr 992666986), så tallet kan ikke kontrolleres mot Brreg. Konkurs registrert i Brreg 15.12.26; konkursboet VARME & FLIS AS KONKURSBO har orgnr 939112375. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er publiseringsdatoen i Laagendalsposten.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Varme%20%26%20Flis%20AS"
-    },
-    {
       "id": "glomsrod-mek-halden-2026-12",
       "selskap": "Glomsrød Mekanisk Verksted AS (Halden)",
       "sok": "GLOMSRØD MEKANISK VERKSTED AS",
@@ -261,6 +261,26 @@
       "brreg_navn": "GLOMSRØD MEKANISK VERKSTED AS",
       "kommentar": "Uenighet i kildene: Brreg viser 24 sist registrerte ansatte (per 15.12.26), mens E24 og Halden Arbeiderblad oppgir rundt 20 ansatte ved konkursen (registrert i Brreg 17.12.26).",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Glomsr%C3%B8d%20Mekanisk%20Verksted%20AS"
+    },
+    {
+      "id": "immerbygg-heggedal-2026-12",
+      "selskap": "Immerbygg AS (Heggedal, Asker)",
+      "sok": "IMMERBYGG AS",
+      "antall": 6,
+      "enhet": "ansatte",
+      "omfang": "Byggefirmaet Immerbygg AS i Heggedal i Asker; slått konkurs, seks ansatte mister jobben",
+      "status": "vedtatt",
+      "dato": "2026-12-17",
+      "sektor": "Bygg og anlegg / snekkerarbeid",
+      "oppsummering": "Byggefirmaet Immerbygg AS i Heggedal i Asker er slått konkurs med milliongjeld, og seks ansatte mister jobben, melder Budstikka 17. desember. Brønnøysundregistrene har registrert konkurs i selskapet 14. desember.",
+      "kilder": [
+        "https://www.budstikka.no/konkurs-med-milliongjeld-seks-ansatte-mister-jobben/s/80-55-82527",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/934873009"
+      ],
+      "orgnr": "934873009",
+      "brreg_navn": "IMMERBYGG AS",
+      "kommentar": "Antall 6 ansatte som mister jobben fra overskrift og ingress i Budstikka 17.12.26 (betalingsmur; overskrift og ingress). Brreg oppgir 10 ansatte i IMMERBYGG AS totalt, ikke antall berørte. Konkurs registrert i Brreg 14.12.26; konkursboet IMMERBYGG AS KONKURSBO har orgnr 839050542. Selskapet står også i konkurslisten fra Brreg. Dato er publiseringsdatoen i Budstikka.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Immerbygg%20AS"
     },
     {
       "id": "arena-midt-norge-orkla-2026-12",
@@ -285,65 +305,23 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Arena%20Midt-Norge%20AS"
     },
     {
-      "id": "immerbygg-heggedal-2026-12",
-      "selskap": "Immerbygg AS (Heggedal, Asker)",
-      "sok": "IMMERBYGG AS",
-      "antall": 6,
-      "enhet": "ansatte",
-      "omfang": "Byggefirmaet Immerbygg AS i Heggedal i Asker; slått konkurs, seks ansatte mister jobben",
-      "status": "vedtatt",
-      "dato": "2026-12-17",
-      "sektor": "Bygg og anlegg / snekkerarbeid",
-      "oppsummering": "Byggefirmaet Immerbygg AS i Heggedal i Asker er slått konkurs med milliongjeld, og seks ansatte mister jobben, melder Budstikka 17. desember. Brønnøysundregistrene har registrert konkurs i selskapet 14. desember.",
-      "kilder": [
-        "https://www.budstikka.no/konkurs-med-milliongjeld-seks-ansatte-mister-jobben/s/80-55-82527",
-        "https://virksomhet.brreg.no/nb/oppslag/enheter/934873009"
-      ],
-      "orgnr": "934873009",
-      "brreg_navn": "IMMERBYGG AS",
-      "kommentar": "Antall 6 ansatte som mister jobben fra overskrift og ingress i Budstikka 17.12.26 (betalingsmur; overskrift og ingress). Brreg oppgir 10 ansatte i IMMERBYGG AS totalt, ikke antall berørte. Konkurs registrert i Brreg 14.12.26; konkursboet IMMERBYGG AS KONKURSBO har orgnr 839050542. Selskapet står også i konkurslisten fra Brreg. Dato er publiseringsdatoen i Budstikka.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Immerbygg%20AS"
-    },
-    {
-      "id": "frichs-hotel-surnadal-2026-12",
-      "selskap": "Frich's Hotel Surnadal (Frich's Hotel & Spiseri Surnadal AS)",
-      "sok": "FRICH'S HOTEL & SPISERI SURNADAL AS",
+      "id": "stor-oslo-eiendom-2026-12",
+      "selskap": "Stor-Oslo Eiendom AS (Oslo)",
+      "sok": "STOR-OSLO EIENDOM AS",
       "antall": 8,
-      "enhet": "ansatte",
-      "omfang": "Hotellet i Surnadal permitterer åtte ansatte fra 21. desember etter svært lavt belegg i januar",
-      "status": "permittering",
-      "dato": "2026-12-16",
-      "sektor": "Reiseliv / hotell",
-      "oppsummering": "Frich's Hotel Surnadal permitterer åtte ansatte fra 21. desember, melder Driva 16. desember. Ifølge bildeteksten i saken sa hotelldirektøren at bestillingene for januar tilsvarte rundt én prosent belegg da hotellet besluttet å permittere åtte ansatte, og hotellet må ta grep for å begrense tapet.",
-      "kilder": [
-        "https://www.driva.no/naeringsliv/n/pMpBV6/varsler-permitteringer-maa-ta-grep-for-aa-begrense-tapet"
-      ],
-      "orgnr": "936063314",
-      "brreg_navn": "FRICH'S HOTEL & SPISERI SURNADAL AS",
-      "kommentar": "Antall 8 permitterte ansatte fra ingressen i Driva 16.12.26 (betalingsmur; overskrift, ingress og bildetekst). Brreg oppgir 37 ansatte i FRICH'S HOTEL & SPISERI SURNADAL AS totalt, ikke antall berørte.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Frich%27s%20Hotel%20Surnadal"
-    },
-    {
-      "id": "helse-nord-trondelag-2026-12",
-      "selskap": "Helse Nord-Trøndelag HF",
-      "sok": "HELSE NORD-TRØNDELAG HF",
-      "antall": 100,
       "enhet": "årsverk",
-      "omfang": "Budsjett 2027: utviklings- og omstillingstiltak skal redusere lønnskostnadene tilsvarende 100 årsverk, i hovedsak gjennom behovsstyrt erstatningsrekruttering og naturlig avgang",
-      "status": "vedtatt",
+      "omfang": "Eiendoms- og boligutvikleren i Oslo nedbemanner; åtte av 32 årsverk skal bort, om lag hvert fjerde",
+      "status": "varslet",
       "dato": "2026-12-16",
-      "sektor": "Offentlig forvaltning / helse",
-      "oppsummering": "Styret i Helse Nord-Trøndelag vedtok 16. desember budsjettet for 2027, som krever at sykehusene får ned utgiftene fra starten av året, og mesteparten skal komme fra lavere lønnskostnader, ifølge Innherred. Ifølge styresaken skal de budsjetterte utviklings- og omstillingstiltakene redusere lønnskostnadene tilsvarende 100 årsverk i 2027, og budsjettert bemanning er om lag 100 årsverk lavere enn forventet nivå ved utgangen av 2026. Tilpasningen av bemanningen skal som hovedregel skje gjennom behovsstyrt erstatningsrekruttering og naturlig avgang. Da budsjettforslaget ble lagt fram i desember, uttrykte tillitsvalgte frykt for at kuttene går utover pasientsikkerheten.",
+      "sektor": "Eiendom / boligutvikling",
+      "oppsummering": "Eiendoms- og boligutvikleren Stor-Oslo Eiendom nedbemanner etter to emisjoner på til sammen 900 millioner kroner, ifølge EiendomsWatch 16. desember. Åtte av 32 årsverk skal bort, om lag hvert fjerde. Bygg.no skriver at selskapet varslet kutt i en fjerdedel av stillingene mandag, etter å ha tapt milliarder de siste årene.",
       "kilder": [
-        "https://www.innherred.no/nyheter/n/9BEKJ5/maa-bedre-oekonomien-med-14-5-millioner-allerede-i-januar",
-        "https://styreportal.helse-midt.no/1007/Saksdokumenter/2026-12-16/Sak%2068-26%20Budsjett%202027.pdf",
-        "https://www.namdalsavisa.no/helse-nord-trondelag-ma-redusere-lonnskostnader-tilsvarende-100-arsverk-neste-ar/s/80-121-42110",
-        "https://www.bladet.no/nyheter/n/M51LqR/budsjetterer-med-100-faerre-aarsverk-jeg-er-jo-bekymret"
+        "https://eiendomswatch.no/nyheter/mennesker/article19932301.ece",
+        "https://www.bygg.no/buskerud-eiendom-naeringsliv/milliarder-i-minus-boligutvikler-nedbemanner/2983153"
       ],
-      "orgnr": "983974791",
-      "brreg_navn": "HELSE NORD-TRØNDELAG HF",
-      "kommentar": "Årsverk, ikke personer. Antall 100 årsverk fra styresak 68/2026 Budsjett 2027 (revidert 14.12.26): tiltakene skal redusere lønnskostnadene tilsvarende 100 årsverk i 2027. Namdalsavisa 10.12.26 og Bladet 15.12.26 omtalte budsjettforslaget med rundt/100 færre årsverk. Innherred 16.12.26 melder at styret har vedtatt budsjettet. Brreg oppgir 4 136 ansatte i Helse Nord-Trøndelag HF totalt, ikke antall berørte.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Nord-Tr%C3%B8ndelag%20HF"
+      "orgnr": "994931369",
+      "kommentar": "Antall 8 av 32 årsverk fra EiendomsWatch 16.12.26 (betalingsmur; overskrift og ingress). Bygg.no 16.12.26 (betalingsmur; ingress) skriver at selskapet mandag (14.12.26) varslet kutt i en fjerdedel av stillingene. Årsverk, ikke nødvendigvis personer. Brreg oppgir 33 ansatte i Stor-Oslo Eiendom AS totalt, ikke antall berørte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Stor-Oslo%20Eiendom%20AS"
     },
     {
       "id": "real-indisk-restaurant-kristiansand-2026-12",
@@ -385,23 +363,64 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Narvesen%20Alti%20Arendal"
     },
     {
-      "id": "stor-oslo-eiendom-2026-12",
-      "selskap": "Stor-Oslo Eiendom AS (Oslo)",
-      "sok": "STOR-OSLO EIENDOM AS",
-      "antall": 8,
-      "enhet": "årsverk",
-      "omfang": "Eiendoms- og boligutvikleren i Oslo nedbemanner; åtte av 32 årsverk skal bort, om lag hvert fjerde",
-      "status": "varslet",
+      "id": "larvik-kommune-gyda-2026-12",
+      "selskap": "Larvik kommune (Gyda ressurssenter)",
+      "sok": "LARVIK KOMMUNE",
+      "antall": 13,
+      "enhet": "ansatte",
+      "omfang": "Larvik kommune legger ned den kommunale barnevernsinstitusjonen Gyda ressurssenter etter budsjettvedtak; senteret drifter som nå fram til sommeren, og 13 ansatte står uten jobb ved senteret",
+      "status": "vedtatt",
       "dato": "2026-12-16",
-      "sektor": "Eiendom / boligutvikling",
-      "oppsummering": "Eiendoms- og boligutvikleren Stor-Oslo Eiendom nedbemanner etter to emisjoner på til sammen 900 millioner kroner, ifølge EiendomsWatch 16. desember. Åtte av 32 årsverk skal bort, om lag hvert fjerde. Bygg.no skriver at selskapet varslet kutt i en fjerdedel av stillingene mandag, etter å ha tapt milliarder de siste årene.",
+      "sektor": "Offentlig / kommune",
+      "oppsummering": "Kommunestyret i Larvik vedtok 16. desember budsjettkutt som betyr at den kommunale barnevernsinstitusjonen Gyda ressurssenter legges ned, melder Fontene 17. desember. Senteret skal kuttes med tre millioner kroner neste år og ytterligere seks millioner i årene 2028–2030. Ifølge Fontene mister 13 ansatte jobben, og sju ungdommer som bor på senteret må flytte. Gyda skal drifte som nå fram til sommeren. Kommunen skal finne nye jobber til de 13 ansatte, og hovedtillitsvalgt for FO i Larvik sier at de ansatte vil bli ivaretatt, men at det ikke er plass til alle i barnevernet. Noen kan få mulighet til å jobbe videre i et annet tilbud ved Gyda.",
       "kilder": [
-        "https://eiendomswatch.no/nyheter/mennesker/article19932301.ece",
-        "https://www.bygg.no/buskerud-eiendom-naeringsliv/milliarder-i-minus-boligutvikler-nedbemanner/2983153"
+        "https://www.fontene.no/nyheter/13-ansatte-mister-jobben-og-sju-ungdommer-ma-flytte/2747255"
       ],
-      "orgnr": "994931369",
-      "kommentar": "Antall 8 av 32 årsverk fra EiendomsWatch 16.12.26 (betalingsmur; overskrift og ingress). Bygg.no 16.12.26 (betalingsmur; ingress) skriver at selskapet mandag (14.12.26) varslet kutt i en fjerdedel av stillingene. Årsverk, ikke nødvendigvis personer. Brreg oppgir 33 ansatte i Stor-Oslo Eiendom AS totalt, ikke antall berørte.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Stor-Oslo%20Eiendom%20AS"
+      "orgnr": "918082956",
+      "brreg_navn": "LARVIK KOMMUNE",
+      "kommentar": "Antall 13 ansatte fra Fontene 17.12.26. Vedtak i kommunestyret 16.12.26 (onsdag). Fontene skriver at kommunen skal finne nye jobber til de 13 ansatte, og at noen kan få jobbe videre i et annet tilbud ved Gyda; det er ikke opplyst om noen blir oppsagt fra kommunen. Orgnr er Larvik kommune (6 385 ansatte i Brreg totalt, ikke antall berørte).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Larvik%20kommune"
+    },
+    {
+      "id": "helse-nord-trondelag-2026-12",
+      "selskap": "Helse Nord-Trøndelag HF",
+      "sok": "HELSE NORD-TRØNDELAG HF",
+      "antall": 100,
+      "enhet": "årsverk",
+      "omfang": "Budsjett 2027: utviklings- og omstillingstiltak skal redusere lønnskostnadene tilsvarende 100 årsverk, i hovedsak gjennom behovsstyrt erstatningsrekruttering og naturlig avgang",
+      "status": "vedtatt",
+      "dato": "2026-12-16",
+      "sektor": "Offentlig forvaltning / helse",
+      "oppsummering": "Styret i Helse Nord-Trøndelag vedtok 16. desember budsjettet for 2027, som krever at sykehusene får ned utgiftene fra starten av året, og mesteparten skal komme fra lavere lønnskostnader, ifølge Innherred. Ifølge styresaken skal de budsjetterte utviklings- og omstillingstiltakene redusere lønnskostnadene tilsvarende 100 årsverk i 2027, og budsjettert bemanning er om lag 100 årsverk lavere enn forventet nivå ved utgangen av 2026. Tilpasningen av bemanningen skal som hovedregel skje gjennom behovsstyrt erstatningsrekruttering og naturlig avgang. Da budsjettforslaget ble lagt fram i desember, uttrykte tillitsvalgte frykt for at kuttene går utover pasientsikkerheten.",
+      "kilder": [
+        "https://www.innherred.no/nyheter/n/9BEKJ5/maa-bedre-oekonomien-med-14-5-millioner-allerede-i-januar",
+        "https://styreportal.helse-midt.no/1007/Saksdokumenter/2026-12-16/Sak%2068-26%20Budsjett%202027.pdf",
+        "https://www.namdalsavisa.no/helse-nord-trondelag-ma-redusere-lonnskostnader-tilsvarende-100-arsverk-neste-ar/s/80-121-42110",
+        "https://www.bladet.no/nyheter/n/M51LqR/budsjetterer-med-100-faerre-aarsverk-jeg-er-jo-bekymret"
+      ],
+      "orgnr": "983974791",
+      "brreg_navn": "HELSE NORD-TRØNDELAG HF",
+      "kommentar": "Årsverk, ikke personer. Antall 100 årsverk fra styresak 68/2026 Budsjett 2027 (revidert 14.12.26): tiltakene skal redusere lønnskostnadene tilsvarende 100 årsverk i 2027. Namdalsavisa 10.12.26 og Bladet 15.12.26 omtalte budsjettforslaget med rundt/100 færre årsverk. Innherred 16.12.26 melder at styret har vedtatt budsjettet. Brreg oppgir 4 136 ansatte i Helse Nord-Trøndelag HF totalt, ikke antall berørte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Nord-Tr%C3%B8ndelag%20HF"
+    },
+    {
+      "id": "frichs-hotel-surnadal-2026-12",
+      "selskap": "Frich's Hotel Surnadal (Frich's Hotel & Spiseri Surnadal AS)",
+      "sok": "FRICH'S HOTEL & SPISERI SURNADAL AS",
+      "antall": 8,
+      "enhet": "ansatte",
+      "omfang": "Hotellet i Surnadal permitterer åtte ansatte fra 21. desember etter svært lavt belegg i januar",
+      "status": "permittering",
+      "dato": "2026-12-16",
+      "sektor": "Reiseliv / hotell",
+      "oppsummering": "Frich's Hotel Surnadal permitterer åtte ansatte fra 21. desember, melder Driva 16. desember. Ifølge bildeteksten i saken sa hotelldirektøren at bestillingene for januar tilsvarte rundt én prosent belegg da hotellet besluttet å permittere åtte ansatte, og hotellet må ta grep for å begrense tapet.",
+      "kilder": [
+        "https://www.driva.no/naeringsliv/n/pMpBV6/varsler-permitteringer-maa-ta-grep-for-aa-begrense-tapet"
+      ],
+      "orgnr": "936063314",
+      "brreg_navn": "FRICH'S HOTEL & SPISERI SURNADAL AS",
+      "kommentar": "Antall 8 permitterte ansatte fra ingressen i Driva 16.12.26 (betalingsmur; overskrift, ingress og bildetekst). Brreg oppgir 37 ansatte i FRICH'S HOTEL & SPISERI SURNADAL AS totalt, ikke antall berørte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Frich%27s%20Hotel%20Surnadal"
     },
     {
       "id": "birger-n-haug-royken-2026-12",
@@ -421,25 +440,6 @@
       "orgnr": "952335863",
       "kommentar": "Antall berørte er ikke oppgitt; kildene skriver at beslutningen «får konsekvenser for mange dyktige medarbeidere» (Bilbransje24 16.12.26). Brreg oppgir 337 ansatte i Birger N Haug AS totalt. Hovedkontoret ligger på samme adresse (Johan Follestads vei 15), og underenhetene der (avd. salg Røyken 31 ansatte, avd. verksted Røyken 39 ansatte) omfatter trolig mer enn klargjøringsanlegget og outleten; Brreg-tallene er derfor ikke brukt som antall berørte.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Birger%20N.%20Haug%20AS"
-    },
-    {
-      "id": "larvik-kommune-gyda-2026-12",
-      "selskap": "Larvik kommune (Gyda ressurssenter)",
-      "sok": "LARVIK KOMMUNE",
-      "antall": 13,
-      "enhet": "ansatte",
-      "omfang": "Larvik kommune legger ned den kommunale barnevernsinstitusjonen Gyda ressurssenter etter budsjettvedtak; senteret drifter som nå fram til sommeren, og 13 ansatte står uten jobb ved senteret",
-      "status": "vedtatt",
-      "dato": "2026-12-16",
-      "sektor": "Offentlig / kommune",
-      "oppsummering": "Kommunestyret i Larvik vedtok 16. desember budsjettkutt som betyr at den kommunale barnevernsinstitusjonen Gyda ressurssenter legges ned, melder Fontene 17. desember. Senteret skal kuttes med tre millioner kroner neste år og ytterligere seks millioner i årene 2028–2030. Ifølge Fontene mister 13 ansatte jobben, og sju ungdommer som bor på senteret må flytte. Gyda skal drifte som nå fram til sommeren. Kommunen skal finne nye jobber til de 13 ansatte, og hovedtillitsvalgt for FO i Larvik sier at de ansatte vil bli ivaretatt, men at det ikke er plass til alle i barnevernet. Noen kan få mulighet til å jobbe videre i et annet tilbud ved Gyda.",
-      "kilder": [
-        "https://www.fontene.no/nyheter/13-ansatte-mister-jobben-og-sju-ungdommer-ma-flytte/2747255"
-      ],
-      "orgnr": "918082956",
-      "brreg_navn": "LARVIK KOMMUNE",
-      "kommentar": "Antall 13 ansatte fra Fontene 17.12.26. Vedtak i kommunestyret 16.12.26 (onsdag). Fontene skriver at kommunen skal finne nye jobber til de 13 ansatte, og at noen kan få jobbe videre i et annet tilbud ved Gyda; det er ikke opplyst om noen blir oppsagt fra kommunen. Orgnr er Larvik kommune (6 385 ansatte i Brreg totalt, ikke antall berørte).",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Larvik%20kommune"
     },
     {
       "id": "trondelag-politidistrikt-2026-12",
@@ -503,6 +503,24 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Wood%20Group%20Norway%20AS"
     },
     {
+      "id": "scaleaq-2026-12",
+      "selskap": "ScaleAQ (Scale Aquaculture AS, Frøya)",
+      "sok": "SCALE AQUACULTURE AS",
+      "antall": null,
+      "enhet": "ansatte",
+      "omfang": "Havbruksleverandøren ScaleAQ permitterer ansatte etter svakere ordreinngang enn ventet; antall berørte er ikke kjent",
+      "status": "permittering",
+      "dato": "2026-12-11",
+      "sektor": "Havbruk / leverandørindustri",
+      "oppsummering": "Havbruksleverandøren ScaleAQ permitterer ansatte fordi ordreboken er mindre enn forventet, melder Hitra-Frøya 11. desember. Selskapet viser til usikkerhet rundt rammevilkår og investeringer. Hvor mange ansatte som blir permittert, går ikke fram av det som er offentlig tilgjengelig.",
+      "kilder": [
+        "https://www.hitra-froya.no/nyheter/n/3B9v3L/scaleaq-permitterer-etter-svakere-ordreinngang-enn-ventet"
+      ],
+      "orgnr": "929013581",
+      "kommentar": "Antall ikke oppgitt i åpne kilder (Hitra-Frøya 11.12.26, betalingsmur; kun overskrift «ScaleAQ permitterer etter svakere ordreinngang enn ventet» og ingress tilgjengelig). Brreg oppgir 365 ansatte i Scale Aquaculture AS totalt, ikke antall berørte. Ikke registrert ved forrige oppdatering; funnet ved gjennomgang av 11.–16.12.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=ScaleAQ"
+    },
+    {
       "id": "aludyne-norway-2026-12",
       "selskap": "Aludyne Norway AS (Farsund)",
       "sok": "ALUDYNE NORWAY AS",
@@ -520,24 +538,6 @@
       "brreg_navn": "ALUDYNE NORWAY AS",
       "kommentar": "Antall «inntil 45» ansatte fra overskriften i Lister24 11.12.26 (betalingsmur); ingressen sier «rundt 45 personer». Brreg oppgir 243 ansatte i selskapet totalt, ikke antall berørte.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aludyne%20Norway%20AS"
-    },
-    {
-      "id": "scaleaq-2026-12",
-      "selskap": "ScaleAQ (Scale Aquaculture AS, Frøya)",
-      "sok": "SCALE AQUACULTURE AS",
-      "antall": null,
-      "enhet": "ansatte",
-      "omfang": "Havbruksleverandøren ScaleAQ permitterer ansatte etter svakere ordreinngang enn ventet; antall berørte er ikke kjent",
-      "status": "permittering",
-      "dato": "2026-12-11",
-      "sektor": "Havbruk / leverandørindustri",
-      "oppsummering": "Havbruksleverandøren ScaleAQ permitterer ansatte fordi ordreboken er mindre enn forventet, melder Hitra-Frøya 11. desember. Selskapet viser til usikkerhet rundt rammevilkår og investeringer. Hvor mange ansatte som blir permittert, går ikke fram av det som er offentlig tilgjengelig.",
-      "kilder": [
-        "https://www.hitra-froya.no/nyheter/n/3B9v3L/scaleaq-permitterer-etter-svakere-ordreinngang-enn-ventet"
-      ],
-      "orgnr": "929013581",
-      "kommentar": "Antall ikke oppgitt i åpne kilder (Hitra-Frøya 11.12.26, betalingsmur; kun overskrift «ScaleAQ permitterer etter svakere ordreinngang enn ventet» og ingress tilgjengelig). Brreg oppgir 365 ansatte i Scale Aquaculture AS totalt, ikke antall berørte. Ikke registrert ved forrige oppdatering; funnet ved gjennomgang av 11.–16.12.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=ScaleAQ"
     },
     {
       "id": "oslo-universitetssykehus-2026-12",
@@ -599,23 +599,25 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Boligbyggelaget%20Usbl"
     },
     {
-      "id": "apotek-1-servicekontor-2026-12",
-      "selskap": "Apotek 1 (servicekontoret i Lørenskog)",
-      "sok": "APOTEK 1 GRUPPEN AS",
-      "antall": 60,
-      "enhet": "årsverk",
-      "omfang": "Servicekontoret i Lørenskog; 70 årsverk forsvinner og 10 opprettes, netto reduksjon på 60 årsverk",
-      "status": "varslet",
+      "id": "mathias-bjorge-2026-12",
+      "selskap": "Mathias Bjørge AS (Ålesund)",
+      "sok": "MATHIAS BJØRGE AS",
+      "antall": 118,
+      "enhet": "ansatte",
+      "omfang": "Fiskeforedlingsbedriften på Ellingsøya; konkurs etter oppbud, 118 ansatte mister jobben",
+      "status": "vedtatt",
       "dato": "2026-12-09",
-      "sektor": "Varehandel / apotek",
-      "oppsummering": "Apotek 1 forenkler servicekontoret i Lørenskog, som i dag har 395 årsverk. 70 årsverk forsvinner og 10 nye opprettes, en netto reduksjon på 60 årsverk, ifølge selskapets pressemelding. Administrerende direktør sier selskapet skal ta godt vare på de berørte. Medarbeidere i apotek og lager er ikke berørt.",
+      "sektor": "Sjømat / fiskeforedling",
+      "oppsummering": "Fiskeforedlingsbedriften Mathias Bjørge AS på Ellingsøya i Ålesund er konkurs etter at styret 8. desember besluttet å begjære oppbud, og 118 ansatte mister jobben. Familiebedriften har produsert saltfisk og klippfisk siden 1962 og satset senere stort på lakseforedling. Selskapet peker på at laksesatsingen ikke ga de forventede resultatene, med krevende markedsforhold og problemer under innkjøringen av den nye fabrikken. Gjelden er på nær 180 millioner kroner, og det er foreløpig uklart om virksomheten kan selges samlet.",
       "kilder": [
-        "https://kommunikasjon.ntb.no/pressemelding/19171160/apotek-1-forenkler-servicekontoret-og-reduserer-bemanningen-med-60-arsverk?lang=no&publisherId=17848936"
+        "https://e24.no/naeringsliv/i/xJ3B6j/konkurs-etter-laksesatsing-118-ansatte-mister-jobben",
+        "https://www.nrk.no/mr/fiskeribedrifta-mathias-bjorge-pa-ellingsoya-er-konkurs-1.18095362",
+        "https://www.nettavisen.no/nyheter/mathias-bjorge-as-melder-oppbud-og-118-ansatte-mister-jobben/s/80-95-323705"
       ],
-      "orgnr": "983044778",
-      "brreg_navn": "APOTEK 1 GRUPPEN AS",
-      "kommentar": "Antall 60 (netto årsverk) fra selskapets pressemelding 09.12.26; brutto 70 årsverk forsvinner. Brreg oppgir 7 071 ansatte i Apotek 1 Gruppen AS, ikke antall berørte. Kilden er selskapets egen pressemelding.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Apotek%201"
+      "orgnr": "995471175",
+      "brreg_navn": "MATHIAS BJØRGE AS",
+      "kommentar": "Antall 118 ansatte som mister jobben fra E24, NRK og Nettavisen 09.12.26; Brreg oppgir også 118 ansatte. Styret besluttet oppbud 08.12.26 (Nettavisen); konkurs registrert i Brreg 09.12.26. NRK skriver at mange av de ansatte har vært permittert den siste tiden. Konkursen står også i konkurslisten fra Brreg.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Mathias%20Bj%C3%B8rge%20AS"
     },
     {
       "id": "helse-bergen-2026-12",
@@ -641,25 +643,42 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Helse%20Bergen%20HF"
     },
     {
-      "id": "mathias-bjorge-2026-12",
-      "selskap": "Mathias Bjørge AS (Ålesund)",
-      "sok": "MATHIAS BJØRGE AS",
-      "antall": 118,
-      "enhet": "ansatte",
-      "omfang": "Fiskeforedlingsbedriften på Ellingsøya; konkurs etter oppbud, 118 ansatte mister jobben",
-      "status": "vedtatt",
+      "id": "apotek-1-servicekontor-2026-12",
+      "selskap": "Apotek 1 (servicekontoret i Lørenskog)",
+      "sok": "APOTEK 1 GRUPPEN AS",
+      "antall": 60,
+      "enhet": "årsverk",
+      "omfang": "Servicekontoret i Lørenskog; 70 årsverk forsvinner og 10 opprettes, netto reduksjon på 60 årsverk",
+      "status": "varslet",
       "dato": "2026-12-09",
-      "sektor": "Sjømat / fiskeforedling",
-      "oppsummering": "Fiskeforedlingsbedriften Mathias Bjørge AS på Ellingsøya i Ålesund er konkurs etter at styret 8. desember besluttet å begjære oppbud, og 118 ansatte mister jobben. Familiebedriften har produsert saltfisk og klippfisk siden 1962 og satset senere stort på lakseforedling. Selskapet peker på at laksesatsingen ikke ga de forventede resultatene, med krevende markedsforhold og problemer under innkjøringen av den nye fabrikken. Gjelden er på nær 180 millioner kroner, og det er foreløpig uklart om virksomheten kan selges samlet.",
+      "sektor": "Varehandel / apotek",
+      "oppsummering": "Apotek 1 forenkler servicekontoret i Lørenskog, som i dag har 395 årsverk. 70 årsverk forsvinner og 10 nye opprettes, en netto reduksjon på 60 årsverk, ifølge selskapets pressemelding. Administrerende direktør sier selskapet skal ta godt vare på de berørte. Medarbeidere i apotek og lager er ikke berørt.",
       "kilder": [
-        "https://e24.no/naeringsliv/i/xJ3B6j/konkurs-etter-laksesatsing-118-ansatte-mister-jobben",
-        "https://www.nrk.no/mr/fiskeribedrifta-mathias-bjorge-pa-ellingsoya-er-konkurs-1.18095362",
-        "https://www.nettavisen.no/nyheter/mathias-bjorge-as-melder-oppbud-og-118-ansatte-mister-jobben/s/80-95-323705"
+        "https://kommunikasjon.ntb.no/pressemelding/19171160/apotek-1-forenkler-servicekontoret-og-reduserer-bemanningen-med-60-arsverk?lang=no&publisherId=17848936"
       ],
-      "orgnr": "995471175",
-      "brreg_navn": "MATHIAS BJØRGE AS",
-      "kommentar": "Antall 118 ansatte som mister jobben fra E24, NRK og Nettavisen 09.12.26; Brreg oppgir også 118 ansatte. Styret besluttet oppbud 08.12.26 (Nettavisen); konkurs registrert i Brreg 09.12.26. NRK skriver at mange av de ansatte har vært permittert den siste tiden. Konkursen står også i konkurslisten fra Brreg.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Mathias%20Bj%C3%B8rge%20AS"
+      "orgnr": "983044778",
+      "brreg_navn": "APOTEK 1 GRUPPEN AS",
+      "kommentar": "Antall 60 (netto årsverk) fra selskapets pressemelding 09.12.26; brutto 70 årsverk forsvinner. Brreg oppgir 7 071 ansatte i Apotek 1 Gruppen AS, ikke antall berørte. Kilden er selskapets egen pressemelding.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Apotek%201"
+    },
+    {
+      "id": "viknes-2026-12",
+      "selskap": "Viknes Båt og Service AS (Askøy)",
+      "sok": "VIKNES BÅT OG SERVICE AS",
+      "antall": 11,
+      "enhet": "ansatte",
+      "omfang": "Permittering av 11 ansatte i produksjonen i Bakarvågen på Askøy",
+      "status": "permittering",
+      "dato": "2026-12-08",
+      "sektor": "Industri (fritidsbåter)",
+      "oppsummering": "Fritidsbåtprodusenten Viknes Båt og Service på Askøy utenfor Bergen har permittert 11 ansatte i produksjonen. Daglig leder sier at ordrereserven krymper og at permitteringer er eneste løsning, og beskriver tiltaket som føre var på grunn av usikkerheten i norsk og internasjonal økonomi.",
+      "kilder": [
+        "https://www.batmagasinet.no/toppsak-viknes/viknes-permitterer-vi-er-fore-var/1005346"
+      ],
+      "orgnr": "948126648",
+      "brreg_navn": "VIKNES BÅT OG SERVICE AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Viknes%20B%C3%A5t%20og%20Service%20AS",
+      "kommentar": "Antall 11 permitterte i produksjonen fra Båtmagasinet 08.12.26. Brreg oppgir 69 ansatte i selskapet totalt, ikke antall berørte."
     },
     {
       "id": "pink-by-utseende-kristiansand-2026-12",
@@ -681,25 +700,6 @@
       "kommentar": "Antall 9 ansatte som mister jobben fra overskriften i Agderposten 08.12.26 (betalingsmur). Brreg oppgir 8 ansatte i PINK BY UTSEENDE.NO KRISTIANSAND AS, ikke antall berørte. Konkursåpning kunngjort i Brreg 08.12.26; konkursboet er registrert 08.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.",
       "brreg_navn": "PINK BY UTSEENDE.NO KRISTIANSAND AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Pink%20By%20Utseende.no%20Kristiansand%20AS"
-    },
-    {
-      "id": "viknes-2026-12",
-      "selskap": "Viknes Båt og Service AS (Askøy)",
-      "sok": "VIKNES BÅT OG SERVICE AS",
-      "antall": 11,
-      "enhet": "ansatte",
-      "omfang": "Permittering av 11 ansatte i produksjonen i Bakarvågen på Askøy",
-      "status": "permittering",
-      "dato": "2026-12-08",
-      "sektor": "Industri (fritidsbåter)",
-      "oppsummering": "Fritidsbåtprodusenten Viknes Båt og Service på Askøy utenfor Bergen har permittert 11 ansatte i produksjonen. Daglig leder sier at ordrereserven krymper og at permitteringer er eneste løsning, og beskriver tiltaket som føre var på grunn av usikkerheten i norsk og internasjonal økonomi.",
-      "kilder": [
-        "https://www.batmagasinet.no/toppsak-viknes/viknes-permitterer-vi-er-fore-var/1005346"
-      ],
-      "orgnr": "948126648",
-      "brreg_navn": "VIKNES BÅT OG SERVICE AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Viknes%20B%C3%A5t%20og%20Service%20AS",
-      "kommentar": "Antall 11 permitterte i produksjonen fra Båtmagasinet 08.12.26. Brreg oppgir 69 ansatte i selskapet totalt, ikke antall berørte."
     },
     {
       "id": "ferda-grimstad-2026-12",
@@ -766,24 +766,24 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Andersen%20Mek.%20Verksted%20AS"
     },
     {
-      "id": "hydrogenpro-2026-12",
-      "selskap": "Hydrogenpro ASA (Porsgrunn)",
-      "sok": "HYDROGENPRO ASA",
+      "id": "nte-2026-12",
+      "selskap": "NTE AS (Steinkjer)",
+      "sok": "NTE AS",
       "antall": 24,
       "enhet": "ansatte",
-      "omfang": "Konkurs i det norske morselskapet; datterselskap i utlandet drives videre",
+      "omfang": "24 ansatte er erklært overtallige, de fleste i IT-avdelingen",
       "status": "vedtatt",
       "dato": "2026-12-02",
-      "sektor": "Industri / teknologi",
-      "oppsummering": "Hydrogenselskapet Hydrogenpro ASA i Porsgrunn er slått konkurs etter at styret begjærte oppbud. Selskapet fikk ikke på plass ny finansiering etter en strategisk gjennomgang og sa at pengene ikke ville rekke lenger enn til slutten av februar. Konkursen gjelder bare det norske selskapet, og bostyrer venter et raskt salg av virksomheten.",
+      "sektor": "Energi / telekom",
+      "oppsummering": "24 ansatte i kraftkonsernet NTE har fått beskjed om at de er overtallige, de aller fleste i IT-avdelingen, som følge av ny konsernstrategi og at standard IT-drift settes ut til eksterne leverandører. Tillitsvalgte kritiserer prosessen og kriteriene, og ledelsen vil evaluere omstillingen sammen med de tillitsvalgte.",
       "kilder": [
-        "https://e24.no/boers-og-finans/i/LonPxJ/hydrogenpro-konkursen-gjeld-paa-43-millioner-kroner",
-        "https://live.euronext.com/en/products/equities/company-news/2026-11-30-hydrogenpro-asa-board-resolves-file-bankruptcy"
+        "https://www.frifagbevegelse.no/nettverk/mister-jobben-i-kraftselskap-sinne-og-mistillit/2740555",
+        "https://www.europower.no/okonomi/nte-kutter-rundt-20-stillinger/2-1-2043550"
       ],
-      "orgnr": "912305198",
-      "brreg_navn": "HYDROGENPRO ASA",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Hydrogenpro%20ASA",
-      "kommentar": "Antall fra Brreg (24 ansatte). E24 oppgir 23 ansatte ifølge konkursåpningskjennelsen (E24 03.12.26); Proff.no via Telemarksavisa oppgir 35."
+      "kommentar": "Opprinnelig varslet 15. september 2026 med rundt 20 stillinger (Europower); Fri Fagbevegelse oppgir 24 overtallige 2. desember 2026.",
+      "orgnr": "897051982",
+      "brreg_navn": "NTE AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NTE%20AS"
     },
     {
       "id": "lundamo-auto-2026-12",
@@ -806,24 +806,24 @@
       "kommentar": "Antall fra Brreg (10 ansatte). Bostyrer oppgir 7–8 berørte ansatte, alle oppsagt (E24 03.12.26); Nidaros: 7 ansatte."
     },
     {
-      "id": "nte-2026-12",
-      "selskap": "NTE AS (Steinkjer)",
-      "sok": "NTE AS",
+      "id": "hydrogenpro-2026-12",
+      "selskap": "Hydrogenpro ASA (Porsgrunn)",
+      "sok": "HYDROGENPRO ASA",
       "antall": 24,
       "enhet": "ansatte",
-      "omfang": "24 ansatte er erklært overtallige, de fleste i IT-avdelingen",
+      "omfang": "Konkurs i det norske morselskapet; datterselskap i utlandet drives videre",
       "status": "vedtatt",
       "dato": "2026-12-02",
-      "sektor": "Energi / telekom",
-      "oppsummering": "24 ansatte i kraftkonsernet NTE har fått beskjed om at de er overtallige, de aller fleste i IT-avdelingen, som følge av ny konsernstrategi og at standard IT-drift settes ut til eksterne leverandører. Tillitsvalgte kritiserer prosessen og kriteriene, og ledelsen vil evaluere omstillingen sammen med de tillitsvalgte.",
+      "sektor": "Industri / teknologi",
+      "oppsummering": "Hydrogenselskapet Hydrogenpro ASA i Porsgrunn er slått konkurs etter at styret begjærte oppbud. Selskapet fikk ikke på plass ny finansiering etter en strategisk gjennomgang og sa at pengene ikke ville rekke lenger enn til slutten av februar. Konkursen gjelder bare det norske selskapet, og bostyrer venter et raskt salg av virksomheten.",
       "kilder": [
-        "https://www.frifagbevegelse.no/nettverk/mister-jobben-i-kraftselskap-sinne-og-mistillit/2740555",
-        "https://www.europower.no/okonomi/nte-kutter-rundt-20-stillinger/2-1-2043550"
+        "https://e24.no/boers-og-finans/i/LonPxJ/hydrogenpro-konkursen-gjeld-paa-43-millioner-kroner",
+        "https://live.euronext.com/en/products/equities/company-news/2026-11-30-hydrogenpro-asa-board-resolves-file-bankruptcy"
       ],
-      "kommentar": "Opprinnelig varslet 15. september 2026 med rundt 20 stillinger (Europower); Fri Fagbevegelse oppgir 24 overtallige 2. desember 2026.",
-      "orgnr": "897051982",
-      "brreg_navn": "NTE AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NTE%20AS"
+      "orgnr": "912305198",
+      "brreg_navn": "HYDROGENPRO ASA",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Hydrogenpro%20ASA",
+      "kommentar": "Antall fra Brreg (24 ansatte). E24 oppgir 23 ansatte ifølge konkursåpningskjennelsen (E24 03.12.26); Proff.no via Telemarksavisa oppgir 35."
     },
     {
       "id": "overaasen-2026-12",
@@ -866,6 +866,26 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Norse%20Atlantic%20Airways%20AS"
     },
     {
+      "id": "vipps-mobilepay-2026-11",
+      "selskap": "Vipps MobilePay AS",
+      "sok": "VIPPS MOBILEPAY AS",
+      "antall": 335,
+      "enhet": "ansatte",
+      "omfang": "Kundehåndtering (kundeservice, merchant services og forebygging av økonomisk kriminalitet); drøyt 20 av ca. 600 ansatte i Norge, Danmark og Finland berøres",
+      "status": "varslet",
+      "dato": "2026-11-26",
+      "sektor": "Finans / betaling",
+      "oppsummering": "Vipps har fortalt ansatte i kundehåndtering at bemanningen justeres. Kommunikasjonssjefen sier drøyt 20 av rundt 600 ansatte på tvers av Norge, Danmark og Finland berøres, og begrunner det med færre henvendelser, automatisering og KI. Noen har fått tilbud om nye oppgaver eller deltid, og selskapet rekrutterer samtidig i andre team.",
+      "kilder": [
+        "https://www.kampanje.com/premium/vipps-nedbemanner-peker-pa-ki-og-automatisering/1045166",
+        "https://www.kode24.no/artikkel/vipps-nedbemanner-pa-grunn-av-ki/279724"
+      ],
+      "kommentar": "Antall fra Brreg (335 ansatte i Vipps MobilePay AS). Nyhetene (Kampanje 26.11.26, kode24 27.11.26): drøyt 20 berørte av ca. 600 ansatte i tre land; fordeling per land ikke oppgitt.",
+      "orgnr": "918713867",
+      "brreg_navn": "VIPPS MOBILEPAY AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Vipps%20MobilePay%20AS"
+    },
+    {
       "id": "aider-2026-11",
       "selskap": "Aider (regnskapskonsern)",
       "sok": "AIDER AS",
@@ -885,26 +905,6 @@
       "orgnr_merknad": "Orgnr for AIDER AS (driftsselskap, 1360 ansatte i Brreg); konsernets øvrige selskaper kan også være berørt.",
       "kommentar": "Antall (40) er permitterte ifølge Aiders Q3-rapport og DN/Nettavisen; Brreg-tallet (1360) er alle ansatte i AIDER AS, ikke berørte. Tidligere varslet opptil 60 permitteringer (Økonomi24, aug. 2026).",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aider"
-    },
-    {
-      "id": "vipps-mobilepay-2026-11",
-      "selskap": "Vipps MobilePay AS",
-      "sok": "VIPPS MOBILEPAY AS",
-      "antall": 335,
-      "enhet": "ansatte",
-      "omfang": "Kundehåndtering (kundeservice, merchant services og forebygging av økonomisk kriminalitet); drøyt 20 av ca. 600 ansatte i Norge, Danmark og Finland berøres",
-      "status": "varslet",
-      "dato": "2026-11-26",
-      "sektor": "Finans / betaling",
-      "oppsummering": "Vipps har fortalt ansatte i kundehåndtering at bemanningen justeres. Kommunikasjonssjefen sier drøyt 20 av rundt 600 ansatte på tvers av Norge, Danmark og Finland berøres, og begrunner det med færre henvendelser, automatisering og KI. Noen har fått tilbud om nye oppgaver eller deltid, og selskapet rekrutterer samtidig i andre team.",
-      "kilder": [
-        "https://www.kampanje.com/premium/vipps-nedbemanner-peker-pa-ki-og-automatisering/1045166",
-        "https://www.kode24.no/artikkel/vipps-nedbemanner-pa-grunn-av-ki/279724"
-      ],
-      "kommentar": "Antall fra Brreg (335 ansatte i Vipps MobilePay AS). Nyhetene (Kampanje 26.11.26, kode24 27.11.26): drøyt 20 berørte av ca. 600 ansatte i tre land; fordeling per land ikke oppgitt.",
-      "orgnr": "918713867",
-      "brreg_navn": "VIPPS MOBILEPAY AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Vipps%20MobilePay%20AS"
     },
     {
       "id": "zinus-2026-11",
@@ -927,25 +927,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Zinus%20AS"
     },
     {
-      "id": "moller-mobility-group-2026-11",
-      "selskap": "Møller Mobility Group AS",
-      "sok": "MØLLER MOBILITY GROUP AS",
-      "antall": 52,
-      "enhet": "ansatte",
-      "omfang": "Hovedkontor og logistikkfunksjoner i Norge; inntil 100 stillinger (10–15 % av arbeidsstokken)",
-      "status": "varslet",
-      "dato": "2026-11-24",
-      "sektor": "Bilhandel / import",
-      "oppsummering": "Norges største bilkonsern planlegger å kutte opp mot 100 stillinger på hovedkontoret og i logistikkfunksjoner i Norge, ifølge BilNytt.no gjengitt av TV 2. Konsernet opplyser at det pågår samtaler med medarbeiderne som kan bli berørt. Bakgrunnen er lavere salgsvolum og hard konkurranse. Også forhandlernettet kan få flere kutt.",
-      "kilder": [
-        "https://www.tv2.no/broom/norges-storste-ma-kutte-dramatisk/19462326/"
-      ],
-      "kommentar": "Antall fra Brreg (52 ansatte i morselskapet). Nyhetene (TV 2, 24.11.26, via BilNytt.no): opp mot 100 ansatte i hovedkontor og logistikk i Norge, ca. 10–15 % av arbeidsstokken.",
-      "orgnr": "984599730",
-      "brreg_navn": "MØLLER MOBILITY GROUP AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=M%C3%B8ller%20Mobility%20Group%20AS"
-    },
-    {
       "id": "nordisk-bergteknik-2026-11",
       "selskap": "Nordisk Bergteknik (norske selskaper)",
       "sok": "NORDISK BERGTEKNIK AS",
@@ -963,6 +944,25 @@
       "orgnr": "926828673",
       "brreg_navn": "NORDISK BERGTEKNIK AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Nordisk%20Bergteknik"
+    },
+    {
+      "id": "moller-mobility-group-2026-11",
+      "selskap": "Møller Mobility Group AS",
+      "sok": "MØLLER MOBILITY GROUP AS",
+      "antall": 52,
+      "enhet": "ansatte",
+      "omfang": "Hovedkontor og logistikkfunksjoner i Norge; inntil 100 stillinger (10–15 % av arbeidsstokken)",
+      "status": "varslet",
+      "dato": "2026-11-24",
+      "sektor": "Bilhandel / import",
+      "oppsummering": "Norges største bilkonsern planlegger å kutte opp mot 100 stillinger på hovedkontoret og i logistikkfunksjoner i Norge, ifølge BilNytt.no gjengitt av TV 2. Konsernet opplyser at det pågår samtaler med medarbeiderne som kan bli berørt. Bakgrunnen er lavere salgsvolum og hard konkurranse. Også forhandlernettet kan få flere kutt.",
+      "kilder": [
+        "https://www.tv2.no/broom/norges-storste-ma-kutte-dramatisk/19462326/"
+      ],
+      "kommentar": "Antall fra Brreg (52 ansatte i morselskapet). Nyhetene (TV 2, 24.11.26, via BilNytt.no): opp mot 100 ansatte i hovedkontor og logistikk i Norge, ca. 10–15 % av arbeidsstokken.",
+      "orgnr": "984599730",
+      "brreg_navn": "MØLLER MOBILITY GROUP AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=M%C3%B8ller%20Mobility%20Group%20AS"
     },
     {
       "id": "axess-orkanger-2026-11",
@@ -1042,25 +1042,6 @@
       "kommentar": "Antall fra Brreg (54 ansatte). NRK oppgir 73 ansatte ifølge proff.no, trolig inkludert sesongarbeid (NRK 20.11.26). Konkursboet avgjør senere om arbeidsforhold videreføres eller sies opp."
     },
     {
-      "id": "fagerhaug-maskin-2026-11",
-      "selskap": "Fagerhaug Maskin AS",
-      "sok": "FAGERHAUG MASKIN AS",
-      "antall": 15,
-      "enhet": "ansatte",
-      "omfang": "Evenes (Nordland); konkurs etter oppbud",
-      "status": "vedtatt",
-      "dato": "2026-11-18",
-      "sektor": "Bygg og anlegg / skogsdrift",
-      "oppsummering": "Maskin- og skogsentreprenøren Fagerhaug Maskin i Evenes ble tatt under konkursbehandling 18. november etter at styret begjærte oppbud. Driften var allerede stanset. Styret oppga en samlet gjeld på rundt 20 millioner kroner, mot eiendeler anslått til drøyt 9 millioner.",
-      "kilder": [
-        "https://www.at.no/anlegg/maskin-og-skogsentreprenor-konkurs/1363621"
-      ],
-      "orgnr": "913871979",
-      "brreg_navn": "FAGERHAUG MASKIN AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Fagerhaug%20Maskin%20AS",
-      "kommentar": "Antall fra Brreg (15). Anlegg & Transport oppgir ti ansatte (18.11.26)."
-    },
-    {
       "id": "slipehuset-2026-11",
       "selskap": "Slipehuset AS (Steinkjer)",
       "sok": "SLIPEHUSET AS",
@@ -1079,6 +1060,25 @@
       "brreg_navn": "SLIPEHUSET AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Slipehuset%20AS",
       "kommentar": "Indirekte rammet av konkursen hos Isfjord Norway AS. Brreg oppgir 5 ansatte."
+    },
+    {
+      "id": "fagerhaug-maskin-2026-11",
+      "selskap": "Fagerhaug Maskin AS",
+      "sok": "FAGERHAUG MASKIN AS",
+      "antall": 15,
+      "enhet": "ansatte",
+      "omfang": "Evenes (Nordland); konkurs etter oppbud",
+      "status": "vedtatt",
+      "dato": "2026-11-18",
+      "sektor": "Bygg og anlegg / skogsdrift",
+      "oppsummering": "Maskin- og skogsentreprenøren Fagerhaug Maskin i Evenes ble tatt under konkursbehandling 18. november etter at styret begjærte oppbud. Driften var allerede stanset. Styret oppga en samlet gjeld på rundt 20 millioner kroner, mot eiendeler anslått til drøyt 9 millioner.",
+      "kilder": [
+        "https://www.at.no/anlegg/maskin-og-skogsentreprenor-konkurs/1363621"
+      ],
+      "orgnr": "913871979",
+      "brreg_navn": "FAGERHAUG MASKIN AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Fagerhaug%20Maskin%20AS",
+      "kommentar": "Antall fra Brreg (15). Anlegg & Transport oppgir ti ansatte (18.11.26)."
     },
     {
       "id": "noroff-2026-11",
@@ -1100,25 +1100,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Noroff%20Fagskole"
     },
     {
-      "id": "strix-2026-11",
-      "selskap": "Strix (Fremantle)",
-      "sok": null,
-      "antall": 10,
-      "enhet": "årsverk",
-      "omfang": "Reduksjon av fast ansatte stab med anslagsvis 10 årsverk (av 67 fast ansatte)",
-      "status": "varslet",
-      "dato": "2026-11-16",
-      "sektor": "Media",
-      "oppsummering": "Produksjonsselskapet Strix, som blant annet lager TV 2-programmer som «Farmen», er i en prosess for å redusere den faste staben med rundt ti årsverk. Selskapet vil tilpasse faste kostnader til forventet produksjonsvolum og håper å løse det gjennom frivillige fratredelsesordninger.",
-      "kilder": [
-        "https://www.kampanje.com/premium/farmen-produsent-ma-nedbemanne/1042244"
-      ],
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Strix",
-      "kommentar": "Anslag oppgitt av daglig leder; selskapet håper på frivillige løsninger.",
-      "orgnr": "935491177",
-      "brreg_navn": "STRIX TELEVISJON AS"
-    },
-    {
       "id": "sorlandet-sykehus-2026-11",
       "selskap": "Sørlandet sykehus HF",
       "sok": null,
@@ -1137,6 +1118,25 @@
       "orgnr": "983975240",
       "brreg_navn": "SØRLANDET SYKEHUS HF",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=S%C3%B8rlandet%20sykehus%20HF"
+    },
+    {
+      "id": "strix-2026-11",
+      "selskap": "Strix (Fremantle)",
+      "sok": null,
+      "antall": 10,
+      "enhet": "årsverk",
+      "omfang": "Reduksjon av fast ansatte stab med anslagsvis 10 årsverk (av 67 fast ansatte)",
+      "status": "varslet",
+      "dato": "2026-11-16",
+      "sektor": "Media",
+      "oppsummering": "Produksjonsselskapet Strix, som blant annet lager TV 2-programmer som «Farmen», er i en prosess for å redusere den faste staben med rundt ti årsverk. Selskapet vil tilpasse faste kostnader til forventet produksjonsvolum og håper å løse det gjennom frivillige fratredelsesordninger.",
+      "kilder": [
+        "https://www.kampanje.com/premium/farmen-produsent-ma-nedbemanne/1042244"
+      ],
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Strix",
+      "kommentar": "Anslag oppgitt av daglig leder; selskapet håper på frivillige løsninger.",
+      "orgnr": "935491177",
+      "brreg_navn": "STRIX TELEVISJON AS"
     },
     {
       "id": "stella-polaris-2026-11",
@@ -1220,6 +1220,25 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Antirasistisk%20Senter"
     },
     {
+      "id": "tromso-kommune-2026-11",
+      "selskap": "Tromsø kommune",
+      "sok": null,
+      "antall": 200,
+      "enhet": "årsverk",
+      "omfang": "Kommuneledelsen foreslår å redusere bemanningen med 200 årsverk innen 2028 i handlingsprogram 2027–2030",
+      "status": "varslet",
+      "dato": "2026-11-06",
+      "sektor": "Offentlig / kommune",
+      "oppsummering": "Kommuneledelsen i Robek-kommunen Tromsø la 6. november fram forslag til handlingsprogram for 2027–2030 med store kutt i velferd, bemanning og skole, blant annet 256 millioner kroner mindre til velferd, arbeid og inkludering i 2027. Bemanningen foreslås redusert med 200 årsverk innen 2028. Forslaget er på høring, og politikerne behandler det 16. desember.",
+      "kilder": [
+        "https://www.nrk.no/tromsogfinnmark/varsler-nye-store-kutt-i-robek-kommunen-tromso-1.18075439"
+      ],
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Troms%C3%B8%20kommune",
+      "kommentar": "Forslag fra kommuneledelsen, ikke endelig vedtatt; politisk behandling 16.12.2026. Ikke avklart om det blir oppsigelser eller nedgang gjennom naturlig avgang.",
+      "orgnr": "940101808",
+      "brreg_navn": "TROMSØ KOMMUNE"
+    },
+    {
       "id": "skuda-2026-11",
       "selskap": "Skuespiller- og danseralliansen (SKUDA)",
       "sok": "SKUESPILLER- OG DANSERALLIANSEN",
@@ -1240,44 +1259,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Skuespiller-%20og%20danseralliansen"
     },
     {
-      "id": "livsglede-for-eldre-2026-11",
-      "selskap": "Livsglede for Eldre (Kristiansand)",
-      "sok": null,
-      "antall": 11,
-      "enhet": "ansatte",
-      "omfang": "Kristiansand; organisasjonen trues med nedleggelse",
-      "status": "varslet",
-      "dato": "2026-11-06",
-      "sektor": "Omsorg / frivillig sektor",
-      "oppsummering": "Livsglede for Eldre i Kristiansand, etablert for 21 år siden, trues med nedleggelse, og 11 ansatte kan miste jobben, ifølge Fædrelandsvennen.",
-      "kilder": [
-        "https://www.fvn.no/nyheter/lokalt/n/d7yKw1/kan-bli-lagt-ned-vi-trengs-fortsatt"
-      ],
-      "kommentar": "Kilden er bak betalingsmur; opplysningene er hentet fra åpen ingress/forhåndsvisning. Årsak og tidspunkt er ikke verifisert.",
-      "orgnr": "991324518",
-      "brreg_navn": "STIFTELSEN LIVSGLEDE FOR ELDRE",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Livsglede%20for%20Eldre"
-    },
-    {
-      "id": "tromso-kommune-2026-11",
-      "selskap": "Tromsø kommune",
-      "sok": null,
-      "antall": 200,
-      "enhet": "årsverk",
-      "omfang": "Kommuneledelsen foreslår å redusere bemanningen med 200 årsverk innen 2028 i handlingsprogram 2027–2030",
-      "status": "varslet",
-      "dato": "2026-11-06",
-      "sektor": "Offentlig / kommune",
-      "oppsummering": "Kommuneledelsen i Robek-kommunen Tromsø la 6. november fram forslag til handlingsprogram for 2027–2030 med store kutt i velferd, bemanning og skole, blant annet 256 millioner kroner mindre til velferd, arbeid og inkludering i 2027. Bemanningen foreslås redusert med 200 årsverk innen 2028. Forslaget er på høring, og politikerne behandler det 16. desember.",
-      "kilder": [
-        "https://www.nrk.no/tromsogfinnmark/varsler-nye-store-kutt-i-robek-kommunen-tromso-1.18075439"
-      ],
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Troms%C3%B8%20kommune",
-      "kommentar": "Forslag fra kommuneledelsen, ikke endelig vedtatt; politisk behandling 16.12.2026. Ikke avklart om det blir oppsigelser eller nedgang gjennom naturlig avgang.",
-      "orgnr": "940101808",
-      "brreg_navn": "TROMSØ KOMMUNE"
-    },
-    {
       "id": "opplysningen-1881-2026-11",
       "selskap": "Opplysningen 1881 (Namsos)",
       "sok": "OPPLYSNINGEN 1881 AS",
@@ -1295,6 +1276,25 @@
       "orgnr": "995955326",
       "brreg_navn": "OPPLYSNINGEN 1881 AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Opplysningen%201881"
+    },
+    {
+      "id": "livsglede-for-eldre-2026-11",
+      "selskap": "Livsglede for Eldre (Kristiansand)",
+      "sok": null,
+      "antall": 11,
+      "enhet": "ansatte",
+      "omfang": "Kristiansand; organisasjonen trues med nedleggelse",
+      "status": "varslet",
+      "dato": "2026-11-06",
+      "sektor": "Omsorg / frivillig sektor",
+      "oppsummering": "Livsglede for Eldre i Kristiansand, etablert for 21 år siden, trues med nedleggelse, og 11 ansatte kan miste jobben, ifølge Fædrelandsvennen.",
+      "kilder": [
+        "https://www.fvn.no/nyheter/lokalt/n/d7yKw1/kan-bli-lagt-ned-vi-trengs-fortsatt"
+      ],
+      "kommentar": "Kilden er bak betalingsmur; opplysningene er hentet fra åpen ingress/forhåndsvisning. Årsak og tidspunkt er ikke verifisert.",
+      "orgnr": "991324518",
+      "brreg_navn": "STIFTELSEN LIVSGLEDE FOR ELDRE",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Livsglede%20for%20Eldre"
     },
     {
       "id": "slatlem-trondheim-2026-11",
@@ -1335,6 +1335,25 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Finnmarkssykehuset"
     },
     {
+      "id": "elverum-auto-2026-11",
+      "selskap": "Elverum Auto AS",
+      "sok": "ELVERUM AUTO AS",
+      "antall": 15,
+      "enhet": "ansatte",
+      "omfang": "Elverum; konkurs åpnet 4. november, driften stoppet",
+      "status": "vedtatt",
+      "dato": "2026-11-04",
+      "sektor": "Bilhandel",
+      "oppsummering": "Bilforhandleren i Slatlem-konsernet er slått konkurs etter underskudd i fjor, og driften er stoppet. Bostyrer opplyser at 15 ansatte mister jobben.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/2VLR64/to-bilforhandlere-har-gaatt-konkurs"
+      ],
+      "kommentar": "Antall: 15 ansatte ifølge bostyrer (E24 07.11.26).",
+      "orgnr": "827501182",
+      "brreg_navn": "ELVERUM AUTO AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Elverum%20Auto%20AS"
+    },
+    {
       "id": "coop-trondheim-lager-2026-11",
       "selskap": "Coop Norge SA (lageret i Trondheim)",
       "sok": "COOP NORGE SA",
@@ -1354,25 +1373,6 @@
       "brreg_navn": "COOP NORGE SA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Norge%20SA",
       "kommentar": "Mellom 30 og 40 årsverk ifølge Nidaros, som viser til MN24 og en pressemelding fra Coop Norge; opptil 40 oppgitt som antall. Nidaros rettet ingressen fra Coop Midt-Norge til Coop Norge. Ikke avklart om det blir oppsigelser eller naturlig avgang."
-    },
-    {
-      "id": "elverum-auto-2026-11",
-      "selskap": "Elverum Auto AS",
-      "sok": "ELVERUM AUTO AS",
-      "antall": 15,
-      "enhet": "ansatte",
-      "omfang": "Elverum; konkurs åpnet 4. november, driften stoppet",
-      "status": "vedtatt",
-      "dato": "2026-11-04",
-      "sektor": "Bilhandel",
-      "oppsummering": "Bilforhandleren i Slatlem-konsernet er slått konkurs etter underskudd i fjor, og driften er stoppet. Bostyrer opplyser at 15 ansatte mister jobben.",
-      "kilder": [
-        "https://e24.no/naeringsliv/i/2VLR64/to-bilforhandlere-har-gaatt-konkurs"
-      ],
-      "kommentar": "Antall: 15 ansatte ifølge bostyrer (E24 07.11.26).",
-      "orgnr": "827501182",
-      "brreg_navn": "ELVERUM AUTO AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Elverum%20Auto%20AS"
     },
     {
       "id": "ranheim-paper-board-2026-11",
@@ -1417,26 +1417,6 @@
       "kommentar": "20–30 årsverk ifølge Handelswatch/Nordlys; opptil 30 oppgitt som antall."
     },
     {
-      "id": "coop-bergen-lager-2026-11",
-      "selskap": "Coop Norge SA (lageret på Lønningsflaten, Bergen)",
-      "sok": "COOP NORGE SA",
-      "antall": 40,
-      "enhet": "stillinger",
-      "omfang": "Norge: lageret i Ytrebygda/Lønningsflaten i Bergen (88 ansatte i dag)",
-      "status": "vedtatt",
-      "dato": "2026-11-02",
-      "sektor": "Handel / logistikk",
-      "oppsummering": "Coop har besluttet å legge ned lageret på Lønningsflaten i Bergen, der 88 personer jobber i dag. Coop bygger en ny terminal med langt færre ansatte, og nedleggelsen skal skje i 2029. De ansatte fikk beskjeden på et allmøte mandag; de ble varslet om mulig nedleggelse allerede høsten 2025.",
-      "kilder": [
-        "https://www.nrk.no/vestland/coop-legg-ned-lager-i-bergen-1.18071289",
-        "https://www.ba.no/coop-lageret-pa-lonningsflaten-legges-ned-40-45-arbeidsplasser-forsvinner/s/80-8-93096"
-      ],
-      "orgnr": "936560288",
-      "brreg_navn": "COOP NORGE SA",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Norge%20SA",
-      "kommentar": "40–45 arbeidsplasser forsvinner ifølge Bergensavisen; nedleggelsen skjer i 2029 når ny terminal tas i bruk."
-    },
-    {
       "id": "vergence-2026-11",
       "selskap": "Vergence (konsernet, Oslo)",
       "sok": "VERGENCE AS",
@@ -1456,24 +1436,23 @@
       "kommentar": "Selskapet har ikke oppgitt antall. Finansavisen erfarer at planen er å gå fra nærmere 200 ansatte (på det meste i år) til rundt 50 i konsernet; dette er ikke bekreftet av selskapet."
     },
     {
-      "id": "kompella-kvaefjord-2026-11",
-      "selskap": "Kompella Mottaksdrift AS (Kvæfjord asylmottak)",
-      "sok": "KOMPELLA MOTTAKSDRIFT AS",
-      "antall": 15,
+      "id": "ruta-entreprenor-2026-11",
+      "selskap": "Ruta Entreprenør AS",
+      "sok": "RUTA ENTREPRENØR AS",
+      "antall": 130,
       "enhet": "ansatte",
-      "omfang": "Norge: Kvæfjord asylmottak (Borkenes); hele mottaksdriften avvikles",
+      "omfang": "Trondheim; konkurs åpnet 2. november",
       "status": "vedtatt",
       "dato": "2026-11-02",
-      "sektor": "Offentlig virksomhet / asylmottak",
-      "oppsummering": "UDI har besluttet å legge ned asylmottaket i Kvæfjord, som drives av det kommunale selskapet Kompella Mottaksdrift AS. De ansatte fikk beskjed mandag 2. november om at arbeidsplassen forsvinner. Mottaket stenger ved utgangen av februar 2027. UDI begrunner nedleggelsen med at det har kommet færre asylsøkere til Norge enn tidligere forventet, og at mottakskapasiteten derfor må tilpasses det faktiske behovet. Rundt 150 personer bor på mottaket nå, og de skal flyttes til andre mottak.",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Entreprenøren i Trondheim er slått konkurs etter at forsøket på rekonstruksjon mislyktes, blant annet på grunn av et skatte- og avgiftskrav på rundt 30 millioner kroner. Rundt 130 ansatte mister jobben.",
       "kilder": [
-        "https://www.nrk.no/tromsogfinnmark/udi-har-besluttet-at-a-legge-ned-asylmottaket-i-kvaefjord-1.18073246",
-        "https://www.iharstad.no/holdt-beskjeden-for-seg-selv-gjennom-helga-15-mister-jobben/s/80-126-25907"
+        "https://www.nettavisen.no/okonomi/entreprenor-konkurs-130-mister-jobben/s/80-95-212465"
       ],
-      "kommentar": "15 ansatte mister jobben ifølge iHarstad og NRK. Brreg oppgir 18 ansatte i Kompella Mottaksdrift AS. Mottaket stenger ved utgangen av februar 2027.",
-      "orgnr": "934990323",
-      "brreg_navn": "KOMPELLA MOTTAKSDRIFT AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kompella%20Mottaksdrift%20AS"
+      "kommentar": "Antall: rundt 130 ansatte oppgitt av selskapet (Nettavisen 02.11.26, gjengitt fra Nidaros).",
+      "orgnr": "983830196",
+      "brreg_navn": "RUTA ENTREPRENØR AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ruta%20Entrepren%C3%B8r%20AS"
     },
     {
       "id": "moller-bil-ganddal-2026-11",
@@ -1497,6 +1476,65 @@
       "brreg_navn": null
     },
     {
+      "id": "kompella-kvaefjord-2026-11",
+      "selskap": "Kompella Mottaksdrift AS (Kvæfjord asylmottak)",
+      "sok": "KOMPELLA MOTTAKSDRIFT AS",
+      "antall": 15,
+      "enhet": "ansatte",
+      "omfang": "Norge: Kvæfjord asylmottak (Borkenes); hele mottaksdriften avvikles",
+      "status": "vedtatt",
+      "dato": "2026-11-02",
+      "sektor": "Offentlig virksomhet / asylmottak",
+      "oppsummering": "UDI har besluttet å legge ned asylmottaket i Kvæfjord, som drives av det kommunale selskapet Kompella Mottaksdrift AS. De ansatte fikk beskjed mandag 2. november om at arbeidsplassen forsvinner. Mottaket stenger ved utgangen av februar 2027. UDI begrunner nedleggelsen med at det har kommet færre asylsøkere til Norge enn tidligere forventet, og at mottakskapasiteten derfor må tilpasses det faktiske behovet. Rundt 150 personer bor på mottaket nå, og de skal flyttes til andre mottak.",
+      "kilder": [
+        "https://www.nrk.no/tromsogfinnmark/udi-har-besluttet-at-a-legge-ned-asylmottaket-i-kvaefjord-1.18073246",
+        "https://www.iharstad.no/holdt-beskjeden-for-seg-selv-gjennom-helga-15-mister-jobben/s/80-126-25907"
+      ],
+      "kommentar": "15 ansatte mister jobben ifølge iHarstad og NRK. Brreg oppgir 18 ansatte i Kompella Mottaksdrift AS. Mottaket stenger ved utgangen av februar 2027.",
+      "orgnr": "934990323",
+      "brreg_navn": "KOMPELLA MOTTAKSDRIFT AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kompella%20Mottaksdrift%20AS"
+    },
+    {
+      "id": "coop-norge-mariero-2026-11",
+      "selskap": "Coop Norge SA (lageret på Mariero, Stavanger)",
+      "sok": "COOP NORGE SA",
+      "antall": 40,
+      "enhet": "årsverk",
+      "omfang": "Stavanger: 40–50 årsverk forsvinner når lageret på Mariero legges ned og driften flyttes til nytt lager på Vagle",
+      "status": "vedtatt",
+      "dato": "2026-11-02",
+      "sektor": "Dagligvare / logistikk",
+      "oppsummering": "Coop Norge SA har besluttet å legge ned lageret sitt på Mariero i Stavanger og flytte driften til et nytt lager på Vagle i Sandnes, melder Stavanger Aftenblad. Omleggingen fører til at 40–50 årsverk forsvinner.",
+      "kilder": [
+        "https://www.aftenbladet.no/lokalt/i/MAKvRo/coop-norge-legger-ned-lageret-paa-mariero"
+      ],
+      "orgnr": "936560288",
+      "brreg_navn": "COOP NORGE SA",
+      "kommentar": "Stavanger Aftenblad 02.11.26 oppgir «40–50 årsverk»; laveste tall (40) er brukt i antall-feltet. Egen lokasjonssak for Coop Norge SA (i tillegg til lagrene i Trondheim, Tromsø og Bergen som allerede er publisert).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Norge"
+    },
+    {
+      "id": "coop-bergen-lager-2026-11",
+      "selskap": "Coop Norge SA (lageret på Lønningsflaten, Bergen)",
+      "sok": "COOP NORGE SA",
+      "antall": 40,
+      "enhet": "stillinger",
+      "omfang": "Norge: lageret i Ytrebygda/Lønningsflaten i Bergen (88 ansatte i dag)",
+      "status": "vedtatt",
+      "dato": "2026-11-02",
+      "sektor": "Handel / logistikk",
+      "oppsummering": "Coop har besluttet å legge ned lageret på Lønningsflaten i Bergen, der 88 personer jobber i dag. Coop bygger en ny terminal med langt færre ansatte, og nedleggelsen skal skje i 2029. De ansatte fikk beskjeden på et allmøte mandag; de ble varslet om mulig nedleggelse allerede høsten 2025.",
+      "kilder": [
+        "https://www.nrk.no/vestland/coop-legg-ned-lager-i-bergen-1.18071289",
+        "https://www.ba.no/coop-lageret-pa-lonningsflaten-legges-ned-40-45-arbeidsplasser-forsvinner/s/80-8-93096"
+      ],
+      "orgnr": "936560288",
+      "brreg_navn": "COOP NORGE SA",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Norge%20SA",
+      "kommentar": "40–45 arbeidsplasser forsvinner ifølge Bergensavisen; nedleggelsen skjer i 2029 når ny terminal tas i bruk."
+    },
+    {
       "id": "balder-bulk-2026-11",
       "selskap": "Balder Bulk AS",
       "sok": "BALDER BULK AS",
@@ -1518,25 +1556,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Balder%20Bulk%20AS"
     },
     {
-      "id": "ruta-entreprenor-2026-11",
-      "selskap": "Ruta Entreprenør AS",
-      "sok": "RUTA ENTREPRENØR AS",
-      "antall": 130,
-      "enhet": "ansatte",
-      "omfang": "Trondheim; konkurs åpnet 2. november",
-      "status": "vedtatt",
-      "dato": "2026-11-02",
-      "sektor": "Bygg og anlegg",
-      "oppsummering": "Entreprenøren i Trondheim er slått konkurs etter at forsøket på rekonstruksjon mislyktes, blant annet på grunn av et skatte- og avgiftskrav på rundt 30 millioner kroner. Rundt 130 ansatte mister jobben.",
-      "kilder": [
-        "https://www.nettavisen.no/okonomi/entreprenor-konkurs-130-mister-jobben/s/80-95-212465"
-      ],
-      "kommentar": "Antall: rundt 130 ansatte oppgitt av selskapet (Nettavisen 02.11.26, gjengitt fra Nidaros).",
-      "orgnr": "983830196",
-      "brreg_navn": "RUTA ENTREPRENØR AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ruta%20Entrepren%C3%B8r%20AS"
-    },
-    {
       "id": "godthaab-2026-10",
       "selskap": "Godthaab Helse og Rehabilitering (Bærum)",
       "sok": "GODTHAAB HELSE OG REHABILITERING STI",
@@ -1555,6 +1574,25 @@
       "brreg_navn": "GODTHAAB HELSE OG REHABILITERING STI",
       "kommentar": "35 av rundt 60 ansatte mister jobben ifølge Budstikka; 25 fortsetter i den nye, private driften fra 2. november. Alle ansatte fikk oppsigelse allerede i januar 2026 med midlertidige kontrakter til 31.10.26.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Godthaab%20Helse%20og%20Rehabilitering"
+    },
+    {
+      "id": "transtema-norge-2026-01",
+      "selskap": "Transtema Norge AS",
+      "sok": "TRANSTEMA NORGE AS",
+      "antall": 140,
+      "enhet": "ansatte",
+      "omfang": "Norge: cirka 140 ansatte redusert i løpet av 2026 gjennom oppsigelser og naturlig avgang",
+      "status": "gjennomført",
+      "dato": "2026-10-29",
+      "sektor": "Telekom / infrastruktur",
+      "oppsummering": "Kommunikasjonsinfrastrukturselskapet Transtema Group meldte 29. oktober 2026 at spareprogrammet i konsernet har redusert arbeidsstyrken med cirka 140 personer i Norge (og cirka 90 i Sverige), etter svak markedsutvikling og fallende investeringer i det norske telekommarkedet. Reduksjonen skjedde gjennom både oppsigelser og naturlig avgang.",
+      "kilder": [
+        "https://mb.cision.com/Public/12363/4417509/9038a7d3e151d729.pdf"
+      ],
+      "orgnr": "991386343",
+      "brreg_navn": "TRANSTEMA NORGE AS",
+      "kommentar": "I starten av 2026 planla Transtema å kutte 90 stillinger i Norge, men børsmeldingen 29.10.26 oppgir at reduksjonen i Norge ble cirka 140 personer (gjennom både oppsigelser og naturlig avgang). Brreg viser 105 registrerte ansatte i TRANSTEMA NORGE AS per desember 2026.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Transtema%20Norge"
     },
     {
       "id": "am-nutrition-2026-10",
@@ -1597,27 +1635,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Unicare%20Steffensrud%20AS"
     },
     {
-      "id": "sparebank1-kundesenter-2026-10",
-      "selskap": "SpareBank 1 Kundesenter AS (Stavanger)",
-      "sok": "SPAREBANK 1 KUNDESENTER AS",
-      "antall": 113,
-      "enhet": "ansatte",
-      "omfang": "Norge: hele det felles kundesenteret for SpareBank 1-bankene i Stavanger avvikles",
-      "status": "vedtatt",
-      "dato": "2026-10-28",
-      "sektor": "Bank / finans",
-      "oppsummering": "Styret i SpareBank 1 Utvikling har besluttet å avvikle datterselskapet SpareBank 1 Kundesenter AS, det felles kundesenteret for SpareBank 1-bankene i Stavanger. Begrunnelsen er at stadig flere henvendelser løses digitalt og at trafikken til kundesenteret har falt over tid; de lokale bankenes egne kundesentre skal overta alle henvendelser. Alle de 113 fast ansatte mister jobben, ifølge E24. Driften fortsetter som normalt til 1. januar 2027, og henvendelsene overføres gradvis til bankene fram til 1. mars 2027.",
-      "kilder": [
-        "https://www.nrk.no/rogaland/sparebank-1-legger-ned-selskap-med-113-ansatte-1.18067120",
-        "https://www.mynewsdesk.com/no/sparebank-1/pressreleases/faerre-kundehenvendelser-foerer-til-avvikling-av-felles-kundesenter-3474877",
-        "https://e24.no/naeringsliv/i/lKPJvA/sparebank-1-legger-ned-felles-kundesenter-113-ansatte-beroeres"
-      ],
-      "orgnr": "998830214",
-      "brreg_navn": "SPAREBANK 1 KUNDESENTER AS",
-      "kommentar": "113 fast ansatte; hele selskapet avvikles. Drift til 1.1.2027, overgangsperiode til 1.3.2027. Formelle prosesser gjennomføres med tillitsvalgte.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SpareBank%201%20Kundesenter%20AS"
-    },
-    {
       "id": "tryg-2026-10",
       "selskap": "Tryg Forsikring (norsk skadeområde, Bergen)",
       "sok": "TRYG FORSIKRING A/S NUF",
@@ -1636,25 +1653,6 @@
       "brreg_navn": "TRYG FORSIKRING A/S NUF",
       "kommentar": "39 årsverk i Norge, i første omgang via frivillige sluttpakker. Nettavisen omtaler kuttet som 39 stillinger/personer. Nedbemanningen av 48 stillinger i 2025 er ikke regnet med.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tryg%20Forsikring"
-    },
-    {
-      "id": "ramboll-2026-10",
-      "selskap": "Rambøll Norge AS",
-      "sok": "RAMBØLL NORGE AS",
-      "antall": null,
-      "enhet": "stillinger",
-      "omfang": "Konsernet: 400 stillinger globalt, i hovedsak lederstillinger; Norge rammes, men antallet er ikke oppgitt (ca. 1 550 ansatte i Norge)",
-      "status": "varslet",
-      "dato": "2026-10-28",
-      "sektor": "Rådgivning / ingeniørtjenester",
-      "oppsummering": "Det danske ingeniør- og rådgivningskonsernet Rambøll skal kutte 400 stillinger globalt, flest lederstillinger, og nedbemanningen skal etter planen være gjennomført innen utgangen av november. Selskapet bekrefter overfor ABC Nyheter at også den norske virksomheten rammes, men vil ikke oppgi hvor mange norske ansatte som berøres. Bakgrunnen er svak lønnsomhet og et ønske om en enklere organisasjon; flere endringer, blant annet i støttefunksjonene, kan komme.",
-      "kilder": [
-        "https://www.abcnyheter.no/nyheter/ingeniorgigant-kutter-400-stillinger-bekrefter-at-norge-rammes/1713702"
-      ],
-      "orgnr": "915251293",
-      "brreg_navn": "RAMBØLL NORGE AS",
-      "kommentar": "400 stillinger gjelder konsernet globalt (ca. 18 000 ansatte). Antallet i Norge er ikke oppgitt, derfor ikke tallfestet.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ramb%C3%B8ll%20Norge%20AS"
     },
     {
       "id": "titania-2026-10",
@@ -1677,25 +1675,6 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Titania%20AS"
     },
     {
-      "id": "gjensidige-2026-10",
-      "selskap": "Gjensidige Forsikring ASA (Teknologi og Innsikt)",
-      "sok": "GJENSIDIGE FORSIKRING ASA",
-      "antall": 40,
-      "enhet": "årsverk",
-      "omfang": "Konsernet: avdelingen Teknologi og Innsikt; sluttpakker tilbys teknologiansatte",
-      "status": "varslet",
-      "dato": "2026-10-28",
-      "sektor": "Finans / forsikring",
-      "oppsummering": "Forsikringsselskapet Gjensidige skal redusere bemanningen i teknologiavdelingen Teknologi og Innsikt med rundt 40 årsverk, og tilbyr sluttpakker til teknologiansatte i konsernet. Selskapet bekrefter nedbemanningen overfor Nettavisen og sier prosessen pågår og skal være ferdig i løpet av kort tid, men gir ikke flere detaljer.",
-      "kilder": [
-        "https://www.nettavisen.no/okonomi/gjensidige-kutter-rundt-40-arsverk/s/80-95-198695"
-      ],
-      "orgnr": "995568217",
-      "brreg_navn": "GJENSIDIGE FORSIKRING ASA",
-      "kommentar": "«rundt 40 årsverk». Gjelder teknologiansatte i konsernet; det er ikke oppgitt hvor mange som er i Norge. Prosessen pågår.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Gjensidige%20Forsikring%20ASA"
-    },
-    {
       "id": "sticos-2026-10",
       "selskap": "Sticos AS (Trondheim)",
       "sok": "STICOS AS",
@@ -1714,6 +1693,65 @@
       "brreg_navn": "STICOS AS",
       "kommentar": "Oppgitt som 10 % av de ansatte; eksakt antall er ikke oppgitt (ca. 16 av ca. 158 ansatte ifølge Brreg), derfor ikke tallfestet.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Sticos%20AS"
+    },
+    {
+      "id": "sparebank1-kundesenter-2026-10",
+      "selskap": "SpareBank 1 Kundesenter AS (Stavanger)",
+      "sok": "SPAREBANK 1 KUNDESENTER AS",
+      "antall": 113,
+      "enhet": "ansatte",
+      "omfang": "Norge: hele det felles kundesenteret for SpareBank 1-bankene i Stavanger avvikles",
+      "status": "vedtatt",
+      "dato": "2026-10-28",
+      "sektor": "Bank / finans",
+      "oppsummering": "Styret i SpareBank 1 Utvikling har besluttet å avvikle datterselskapet SpareBank 1 Kundesenter AS, det felles kundesenteret for SpareBank 1-bankene i Stavanger. Begrunnelsen er at stadig flere henvendelser løses digitalt og at trafikken til kundesenteret har falt over tid; de lokale bankenes egne kundesentre skal overta alle henvendelser. Alle de 113 fast ansatte mister jobben, ifølge E24. Driften fortsetter som normalt til 1. januar 2027, og henvendelsene overføres gradvis til bankene fram til 1. mars 2027.",
+      "kilder": [
+        "https://www.nrk.no/rogaland/sparebank-1-legger-ned-selskap-med-113-ansatte-1.18067120",
+        "https://www.mynewsdesk.com/no/sparebank-1/pressreleases/faerre-kundehenvendelser-foerer-til-avvikling-av-felles-kundesenter-3474877",
+        "https://e24.no/naeringsliv/i/lKPJvA/sparebank-1-legger-ned-felles-kundesenter-113-ansatte-beroeres"
+      ],
+      "orgnr": "998830214",
+      "brreg_navn": "SPAREBANK 1 KUNDESENTER AS",
+      "kommentar": "113 fast ansatte; hele selskapet avvikles. Drift til 1.1.2027, overgangsperiode til 1.3.2027. Formelle prosesser gjennomføres med tillitsvalgte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SpareBank%201%20Kundesenter%20AS"
+    },
+    {
+      "id": "ramboll-2026-10",
+      "selskap": "Rambøll Norge AS",
+      "sok": "RAMBØLL NORGE AS",
+      "antall": null,
+      "enhet": "stillinger",
+      "omfang": "Konsernet: 400 stillinger globalt, i hovedsak lederstillinger; Norge rammes, men antallet er ikke oppgitt (ca. 1 550 ansatte i Norge)",
+      "status": "varslet",
+      "dato": "2026-10-28",
+      "sektor": "Rådgivning / ingeniørtjenester",
+      "oppsummering": "Det danske ingeniør- og rådgivningskonsernet Rambøll skal kutte 400 stillinger globalt, flest lederstillinger, og nedbemanningen skal etter planen være gjennomført innen utgangen av november. Selskapet bekrefter overfor ABC Nyheter at også den norske virksomheten rammes, men vil ikke oppgi hvor mange norske ansatte som berøres. Bakgrunnen er svak lønnsomhet og et ønske om en enklere organisasjon; flere endringer, blant annet i støttefunksjonene, kan komme.",
+      "kilder": [
+        "https://www.abcnyheter.no/nyheter/ingeniorgigant-kutter-400-stillinger-bekrefter-at-norge-rammes/1713702"
+      ],
+      "orgnr": "915251293",
+      "brreg_navn": "RAMBØLL NORGE AS",
+      "kommentar": "400 stillinger gjelder konsernet globalt (ca. 18 000 ansatte). Antallet i Norge er ikke oppgitt, derfor ikke tallfestet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ramb%C3%B8ll%20Norge%20AS"
+    },
+    {
+      "id": "gjensidige-2026-10",
+      "selskap": "Gjensidige Forsikring ASA (Teknologi og Innsikt)",
+      "sok": "GJENSIDIGE FORSIKRING ASA",
+      "antall": 40,
+      "enhet": "årsverk",
+      "omfang": "Konsernet: avdelingen Teknologi og Innsikt; sluttpakker tilbys teknologiansatte",
+      "status": "varslet",
+      "dato": "2026-10-28",
+      "sektor": "Finans / forsikring",
+      "oppsummering": "Forsikringsselskapet Gjensidige skal redusere bemanningen i teknologiavdelingen Teknologi og Innsikt med rundt 40 årsverk, og tilbyr sluttpakker til teknologiansatte i konsernet. Selskapet bekrefter nedbemanningen overfor Nettavisen og sier prosessen pågår og skal være ferdig i løpet av kort tid, men gir ikke flere detaljer.",
+      "kilder": [
+        "https://www.nettavisen.no/okonomi/gjensidige-kutter-rundt-40-arsverk/s/80-95-198695"
+      ],
+      "orgnr": "995568217",
+      "brreg_navn": "GJENSIDIGE FORSIKRING ASA",
+      "kommentar": "«rundt 40 årsverk». Gjelder teknologiansatte i konsernet; det er ikke oppgitt hvor mange som er i Norge. Prosessen pågår.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Gjensidige%20Forsikring%20ASA"
     },
     {
       "id": "mesta-bane-2026-09",
@@ -1756,6 +1794,26 @@
       "kommentar": "Ikke tallfestet av selskapet: «cirka en tredjedel av våre ansatte». Tips til Haugesunds Avis om 50 årsverk er ikke bekreftet og er ikke regnet med i antallet."
     },
     {
+      "id": "veidekke-bane-2026-10",
+      "selskap": "Veidekke Bane (Veidekke ASA)",
+      "sok": "VEIDEKKE INDUSTRI AS",
+      "antall": null,
+      "enhet": "ansatte",
+      "omfang": "Veidekke Bane (jernbanefornyelse og -vedlikehold)",
+      "status": "permittering",
+      "dato": "2026-10-22",
+      "sektor": "Bygg og anlegg (jernbane)",
+      "oppsummering": "Veidekke Bane varsler permitteringer på grunn av mangel på oppdrag fra Bane Nor og lavere bevilgninger til jernbanefornyelse. Ifølge tillitsvalgt er om lag 10 prosent av de ansatte i Veidekke Bane permittert (Arbeidsmanden, 4. nov.).",
+      "kilder": [
+        "https://anlegg.bygg.no/jernbane-statsbudsjettet-veidekke/veidekke-bane-varsler-permitteringer-lover-kamp-pa-stortinget/2966295",
+        "https://www.frifagbevegelse.no/arbeidsmanden/krise-pa-jernbanen-250-permittert/2730118"
+      ],
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Veidekke%20Bane",
+      "kommentar": "Antall ikke oppgitt; ca. 10 prosent av de ansatte er permittert ifølge tillitsvalgt. Ca. 250 ansatte hos jernbaneentreprenører samlet er permittert ifølge EBA (Arbeidsmanden).",
+      "orgnr": "913536770",
+      "brreg_navn": "VEIDEKKE INDUSTRI AS"
+    },
+    {
       "id": "danske-bank-2026-10",
       "selskap": "Danske Bank A/S NUF (Danske Bank Norge)",
       "sok": "DANSKE BANK A/S NUF",
@@ -1776,26 +1834,6 @@
       "brreg_navn": "DANSKE BANK A/S NUF",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Danske%20Bank%20A/S%20NUF",
       "kommentar": "106 stillinger totalt i konsernet, 6 av dem i Norge. Norgestallet er oppgitt av Danske Bank Norge til E24; pressemeldingen og NTB oppgir ikke fordeling per land."
-    },
-    {
-      "id": "veidekke-bane-2026-10",
-      "selskap": "Veidekke Bane (Veidekke ASA)",
-      "sok": "VEIDEKKE INDUSTRI AS",
-      "antall": null,
-      "enhet": "ansatte",
-      "omfang": "Veidekke Bane (jernbanefornyelse og -vedlikehold)",
-      "status": "permittering",
-      "dato": "2026-10-22",
-      "sektor": "Bygg og anlegg (jernbane)",
-      "oppsummering": "Veidekke Bane varsler permitteringer på grunn av mangel på oppdrag fra Bane Nor og lavere bevilgninger til jernbanefornyelse. Ifølge tillitsvalgt er om lag 10 prosent av de ansatte i Veidekke Bane permittert (Arbeidsmanden, 4. nov.).",
-      "kilder": [
-        "https://anlegg.bygg.no/jernbane-statsbudsjettet-veidekke/veidekke-bane-varsler-permitteringer-lover-kamp-pa-stortinget/2966295",
-        "https://www.frifagbevegelse.no/arbeidsmanden/krise-pa-jernbanen-250-permittert/2730118"
-      ],
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Veidekke%20Bane",
-      "kommentar": "Antall ikke oppgitt; ca. 10 prosent av de ansatte er permittert ifølge tillitsvalgt. Ca. 250 ansatte hos jernbaneentreprenører samlet er permittert ifølge EBA (Arbeidsmanden).",
-      "orgnr": "913536770",
-      "brreg_navn": "VEIDEKKE INDUSTRI AS"
     },
     {
       "id": "roa-fotball-elite-2026-10",
@@ -1985,26 +2023,6 @@
       "kommentar": "Permittert pga. togstreiken (lokførerstreiken). Kilde: Norsk Jernbaneforbund (NJF-Magasinet, 9.–10. oktober); NRK bekrefter at Vy har permittert konduktører. Streiken ble avsluttet 17. oktober – permitteringene ventes avviklet, men dette er ikke bekreftet."
     },
     {
-      "id": "berry-alloc-2026-10",
-      "selskap": "Berry Alloc (Alloc AS, Lyngdal)",
-      "sok": "ALLOC AS",
-      "antall": 17,
-      "enhet": "stillinger",
-      "omfang": "Norge (fabrikken på Rom i Lyngdal)",
-      "status": "varslet",
-      "dato": "2026-10-09",
-      "sektor": "Industri (bygningsplater/gulv)",
-      "oppsummering": "Hjørnesteinsbedriften Berry Alloc i Lyngdal må kutte inntil 17 stillinger på grunn av krevende markedsforhold og svakt salg, ifølge Lyngdals Avis og Lister24. Fabrikksjefen bekrefter nedbemanningen.",
-      "kilder": [
-        "https://www.lyngdalsavis.no/berry-alloc-ma-nedbemanne-med-inntil-17-ansatte/s/80-104-7017",
-        "https://www.lister24.no/nyheter/n/3111av/skal-nedbemanne-med-inntil-17-stillinger"
-      ],
-      "orgnr": "937655894",
-      "brreg_navn": "ALLOC AS",
-      "kommentar": "Inntil 17 stillinger.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Berry%20Alloc"
-    },
-    {
       "id": "innovasjon-norge-2026",
       "selskap": "Innovasjon Norge",
       "sok": "INNOVASJON NORGE",
@@ -2025,6 +2043,26 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Innovasjon%20Norge"
     },
     {
+      "id": "berry-alloc-2026-10",
+      "selskap": "Berry Alloc (Alloc AS, Lyngdal)",
+      "sok": "ALLOC AS",
+      "antall": 17,
+      "enhet": "stillinger",
+      "omfang": "Norge (fabrikken på Rom i Lyngdal)",
+      "status": "varslet",
+      "dato": "2026-10-09",
+      "sektor": "Industri (bygningsplater/gulv)",
+      "oppsummering": "Hjørnesteinsbedriften Berry Alloc i Lyngdal må kutte inntil 17 stillinger på grunn av krevende markedsforhold og svakt salg, ifølge Lyngdals Avis og Lister24. Fabrikksjefen bekrefter nedbemanningen.",
+      "kilder": [
+        "https://www.lyngdalsavis.no/berry-alloc-ma-nedbemanne-med-inntil-17-ansatte/s/80-104-7017",
+        "https://www.lister24.no/nyheter/n/3111av/skal-nedbemanne-med-inntil-17-stillinger"
+      ],
+      "orgnr": "937655894",
+      "brreg_navn": "ALLOC AS",
+      "kommentar": "Inntil 17 stillinger.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Berry%20Alloc"
+    },
+    {
       "id": "rossignol-norge-2026-10",
       "selskap": "Rossignol Norway AS",
       "sok": "ROSSIGNOL NORWAY AS",
@@ -2042,6 +2080,26 @@
       "brreg_navn": "ROSSIGNOL NORWAY AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Rossignol%20Norway%20AS",
       "kommentar": "Hele det norske selskapet (7 ansatte) legges ned; distribusjonen overtas av Ashe."
+    },
+    {
+      "id": "sotra-link-2026-10",
+      "selskap": "Sotra Link Construction JV ANS",
+      "sok": "SOTRA LINK CONSTRUCTION JV ANS",
+      "antall": 100,
+      "enhet": "ansatte",
+      "omfang": "Sotrasambandet (Bergen/Øygarden): bemanningen reduseres fra rundt 500 til rundt 400",
+      "status": "varslet",
+      "dato": "2026-10-06",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Entreprenøren som bygger den nye Sotrabroen og veiene på Sotrasambandet skal redusere bemanningen med rundt 100 personer, fra om lag 500 til 400, fordi enkelte aktiviteter i prosjektet avsluttes. Selskapet sier nedbemanningen ikke skyldes konflikten med Statens vegvesen, som har forsinket prosjektet til etter 2027. Underleverandører melder samtidig om færre oppdrag på prosjektet.",
+      "kilder": [
+        "https://www.nrk.no/vestland/bt_-sotra-link-vil-si-opp-100-personer--1.18046936",
+        "https://www.ba.no/bt-sotra-link-vil-si-opp-100/s/80-8-59398"
+      ],
+      "orgnr": "928890961",
+      "brreg_navn": "SOTRA LINK CONSTRUCTION JV ANS",
+      "kommentar": "Rundt 100 personer (fra ca. 500 til ca. 400), ifølge selskapet til BT. Endelig antall ikke bekreftet; berørte hos underentreprenører kommer i tillegg.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Sotra%20Link%20Construction%20JV%20ANS"
     },
     {
       "id": "mm-follacell-2026-10",
@@ -2086,26 +2144,6 @@
       "brreg_navn": "DNB BANK ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DNB%20Bank%20ASA",
       "kommentar": "Norge og Riga (Latvia)."
-    },
-    {
-      "id": "sotra-link-2026-10",
-      "selskap": "Sotra Link Construction JV ANS",
-      "sok": "SOTRA LINK CONSTRUCTION JV ANS",
-      "antall": 100,
-      "enhet": "ansatte",
-      "omfang": "Sotrasambandet (Bergen/Øygarden): bemanningen reduseres fra rundt 500 til rundt 400",
-      "status": "varslet",
-      "dato": "2026-10-06",
-      "sektor": "Bygg og anlegg",
-      "oppsummering": "Entreprenøren som bygger den nye Sotrabroen og veiene på Sotrasambandet skal redusere bemanningen med rundt 100 personer, fra om lag 500 til 400, fordi enkelte aktiviteter i prosjektet avsluttes. Selskapet sier nedbemanningen ikke skyldes konflikten med Statens vegvesen, som har forsinket prosjektet til etter 2027. Underleverandører melder samtidig om færre oppdrag på prosjektet.",
-      "kilder": [
-        "https://www.nrk.no/vestland/bt_-sotra-link-vil-si-opp-100-personer--1.18046936",
-        "https://www.ba.no/bt-sotra-link-vil-si-opp-100/s/80-8-59398"
-      ],
-      "orgnr": "928890961",
-      "brreg_navn": "SOTRA LINK CONSTRUCTION JV ANS",
-      "kommentar": "Rundt 100 personer (fra ca. 500 til ca. 400), ifølge selskapet til BT. Endelig antall ikke bekreftet; berørte hos underentreprenører kommer i tillegg.",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Sotra%20Link%20Construction%20JV%20ANS"
     },
     {
       "id": "akerbp-2026-10",
@@ -2206,6 +2244,87 @@
       "kommentar": "Ulefoss, Nome; avvikles innen tre år, 30 nye jobber på Stange."
     },
     {
+      "id": "nte-steinkjer-2026-09",
+      "selskap": "Nord-Trøndelag Elektrisitetsverk AS (NTE, Steinkjer)",
+      "sok": "NORD-TRØNDELAG ELEKTRISITETSVERK AS",
+      "antall": 20,
+      "enhet": "stillinger",
+      "omfang": "Steinkjer / Trøndelag: forventer reduksjon på 20 stillinger når standard IT-drift settes ut",
+      "status": "vedtatt",
+      "dato": "2026-09-15",
+      "sektor": "Energi og telekom",
+      "oppsummering": "Kraft- og telekomselskapet NTE i Steinkjer varslet 15. september 2026 at standard IT-drift settes ut til eksterne leverandører som ledd i en ny konsernstrategi, melder NRK Trøndelag og FriFagbevegelse. Endringene berører 90 ansatte, og selskapet forventer en reduksjon på 20 stillinger.",
+      "kilder": [
+        "https://www.nrk.no/trondelag/nte-nedbemanner-1.18025124",
+        "https://www.frifagbevegelse.no/nettverk/mister-jobben-i-kraftselskap-sinne-og-mistillit/2740555"
+      ],
+      "orgnr": "992462841",
+      "brreg_navn": "NORD-TRØNDELAG ELEKTRISITETSVERK AS",
+      "kommentar": "NRK Trøndelag 15.09.26 oppgir en forventet reduksjon på 20 stillinger (90 berørte i omstillingen). FriFagbevegelse 02.12.26 bekreftet at et tjuetalls ansatte mister jobben før jul.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NTE"
+    },
+    {
+      "id": "baneservice-2026-09",
+      "selskap": "Baneservice AS",
+      "sok": "BANESERVICE AS",
+      "antall": 50,
+      "enhet": "ansatte",
+      "omfang": "Hele landet: rundt 50 av 640 ansatte berørt av oppsigelser eller endringsoppsigelser (ca. 30 årsverk)",
+      "status": "vedtatt",
+      "dato": "2026-09-15",
+      "sektor": "Bygg og anlegg / jernbane",
+      "oppsummering": "Jernbaneentreprenøren Baneservice AS gjennomfører nedbemanning etter mangel på oppdrag, utsatte prosjekter og at Bane Nor gjør mer arbeid selv, melder FriFagbevegelse. Rundt 50 av 640 ansatte blir berørt av oppsigelser eller endringsoppsigelser, tilsvarende omtrent 30 årsverk.",
+      "kilder": [
+        "https://www.frifagbevegelse.no/njf-magasinet/togtrobbel-50-ansatte-kan-miste-jobben/2709134",
+        "https://www.frifagbevegelse.no/nyheter/oliver-21-trodde-han-var-sikret-jobb-livet-ut/2739727"
+      ],
+      "orgnr": "986392912",
+      "brreg_navn": "BANESERVICE AS",
+      "kommentar": "FriFagbevegelse 15.09.26 og 28.11.26 oppgir «rundt 50 ansatte» berørt av oppsigelser eller endringsoppsigelser, tilsvarende omtrent 30 årsverk. Brreg viser 638 registrerte ansatte i BANESERVICE AS.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Baneservice"
+    },
+    {
+      "id": "coop-norge-regnskap-vaga-2026-09",
+      "selskap": "Coop Norge SA (regnskapskontoret i Vågå)",
+      "sok": "COOP NORGE SA",
+      "antall": 13,
+      "enhet": "ansatte",
+      "omfang": "Vågå: 13 ansatte mister jobben når regnskapskontoret legges ned og samles i Trondheim",
+      "status": "vedtatt",
+      "dato": "2026-09-11",
+      "sektor": "Dagligvare / handel",
+      "oppsummering": "Coop Norge SA legger ned regnskapskontoret i Vågå og samler regnskapsvirksomheten i Trondheim, melder Gudbrandsdølen Dagningen og Nationen. 13 ansatte i Vågå mister jobben etter gradvis redusert arbeidsomfang og sentralisering.",
+      "kilder": [
+        "https://www.gd.no/tenk-nytt-styrk-vaga/o/80-18-8290",
+        "https://www.nationen.no/coop-norge-regnskap-samler-virksomheten-i-trondheim/s/80-148-15931"
+      ],
+      "orgnr": "936560288",
+      "brreg_navn": "COOP NORGE SA",
+      "kommentar": "GD 11.09.26 oppgir 13 ansatte i Vågå. Egen lokasjonssak for Coop Norge SA (samme org.nr. som lagrene i Trondheim, Tromsø og Bergen).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Norge"
+    },
+    {
+      "id": "maxbo-varehus-2026-09",
+      "selskap": "Maxbo AS (fire varehus)",
+      "sok": "MAXBO AS",
+      "antall": 30,
+      "enhet": "ansatte",
+      "omfang": "Trondheim, Dokka, Nesbyen og Mandal: 30 ansatte berøres når fire varehus legges ned",
+      "status": "vedtatt",
+      "dato": "2026-09-10",
+      "sektor": "Varehandel / byggevarer",
+      "oppsummering": "Byggevarekjeden Maxbo AS besluttet i september 2026 å avvikle fire varehus — i Trondheim, Dokka, Nesbyen og Mandal — etter flere år med kraftig nedgang i nybyggmarkedet, melder E24, NRK Trøndelag og Byggeindustrien. Til sammen 30 ansatte ved de fire varehusene blir berørt.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/3pwlvv/maxbo-legger-ned-fire-varehus",
+        "https://www.nrk.no/trondelag/maxbo-legger-ned-fire-varehus-1.18021305",
+        "https://www.bygg.no/maxbo-legger-ned-fire-varehus-30-ansatte-berores/2953647"
+      ],
+      "orgnr": "980079872",
+      "brreg_navn": "MAXBO AS",
+      "kommentar": "E24 og Byggeindustrien 10.09.26 oppgir 30 ansatte ved de fire varehusene som legges ned. Brreg viser 1 178 registrerte ansatte i MAXBO AS totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Maxbo"
+    },
+    {
       "id": "framtre-industri-kodal-2026-09",
       "selskap": "FramTre Industri AS (fabrikken i Kodal)",
       "sok": "FRAMTRE INDUSTRI AS",
@@ -2265,25 +2384,6 @@
       "kommentar": "Rådgivning."
     },
     {
-      "id": "benteler-2026-09",
-      "selskap": "Benteler Automotive Raufoss AS",
-      "sok": "BENTELER AUTOMOTIVE RAUFOSS AS",
-      "antall": 15,
-      "enhet": "ansatte",
-      "omfang": "Raufoss (inntil 15 oppsigelser + inntil 15 permitteringer)",
-      "status": "varslet",
-      "dato": "2026-09-03",
-      "sektor": "Industri (bildeler)",
-      "oppsummering": "Benteler på Raufoss varsler mulige nedbemanninger og permitteringer: inntil 15 ansatte kan miste jobben, og like mange risikerer permittering.",
-      "kilder": [
-        "https://www.oa.no/benteler-pa-raufoss-varsler-permitteringer/s/80-35-14190"
-      ],
-      "orgnr": "994344552",
-      "brreg_navn": "BENTELER AUTOMOTIVE RAUFOSS AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Benteler%20Automotive%20Raufoss%20AS",
-      "kommentar": "Raufoss; inntil 15 oppsigelser + inntil 15 permitteringer."
-    },
-    {
       "id": "pharmaq-2026-09",
       "selskap": "Pharmaq AS",
       "sok": "PHARMAQ AS",
@@ -2301,6 +2401,25 @@
       "brreg_navn": "PHARMAQ AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Pharmaq%20AS",
       "kommentar": "Bl.a. Skogmo i Overhalla."
+    },
+    {
+      "id": "benteler-2026-09",
+      "selskap": "Benteler Automotive Raufoss AS",
+      "sok": "BENTELER AUTOMOTIVE RAUFOSS AS",
+      "antall": 15,
+      "enhet": "ansatte",
+      "omfang": "Raufoss (inntil 15 oppsigelser + inntil 15 permitteringer)",
+      "status": "varslet",
+      "dato": "2026-09-03",
+      "sektor": "Industri (bildeler)",
+      "oppsummering": "Benteler på Raufoss varsler mulige nedbemanninger og permitteringer: inntil 15 ansatte kan miste jobben, og like mange risikerer permittering.",
+      "kilder": [
+        "https://www.oa.no/benteler-pa-raufoss-varsler-permitteringer/s/80-35-14190"
+      ],
+      "orgnr": "994344552",
+      "brreg_navn": "BENTELER AUTOMOTIVE RAUFOSS AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Benteler%20Automotive%20Raufoss%20AS",
+      "kommentar": "Raufoss; inntil 15 oppsigelser + inntil 15 permitteringer."
     },
     {
       "id": "posten-2026-09",
@@ -2342,6 +2461,26 @@
       "kommentar": "Årsverk, ikke personer. Kilden oppgir ikke om kuttet tas gjennom oppsigelser eller via vikarbruk og ledige stillinger."
     },
     {
+      "id": "raufoss-tech-2026-08",
+      "selskap": "Raufoss Technology AS",
+      "sok": "RAUFOSS TECHNOLOGY AS",
+      "antall": 59,
+      "enhet": "ansatte",
+      "omfang": "Raufoss",
+      "status": "vedtatt",
+      "dato": "2026-08-25",
+      "sektor": "Industri (bildeler)",
+      "oppsummering": "Etter brannen i mars sies 59 av 128 ansatte opp. Fabrikken bygges inntil videre ikke opp igjen.",
+      "kilder": [
+        "https://www.nrk.no/innlandet/nesten-halvparten-av-de-ansatte-sies-opp-hos-raufoss-technology-etter-storbrannen-1.18001444",
+        "https://www.oa.no/59-ansatte-mister-jobben/s/80-35-8902"
+      ],
+      "orgnr": "971234288",
+      "brreg_navn": "RAUFOSS TECHNOLOGY AS",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Raufoss%20Technology%20AS",
+      "kommentar": "Raufoss."
+    },
+    {
       "id": "obos-2026-08",
       "selskap": "OBOS BBL",
       "sok": "OBOS BBL",
@@ -2364,24 +2503,24 @@
       "kommentar": "«Rundt 200» færre ansatte innen utgangen av 2027 (ca. 10 % av staben). Informert på allmøte 24. august 2026; varslet mål, gjennomføres løpende fram mot 2027."
     },
     {
-      "id": "raufoss-tech-2026-08",
-      "selskap": "Raufoss Technology AS",
-      "sok": "RAUFOSS TECHNOLOGY AS",
-      "antall": 59,
-      "enhet": "ansatte",
-      "omfang": "Raufoss",
-      "status": "vedtatt",
-      "dato": "2026-08-25",
-      "sektor": "Industri (bildeler)",
-      "oppsummering": "Etter brannen i mars sies 59 av 128 ansatte opp. Fabrikken bygges inntil videre ikke opp igjen.",
+      "id": "firi-as-2026-08",
+      "selskap": "Firi AS (Oslo)",
+      "sok": "FIRI AS",
+      "antall": 13,
+      "enhet": "årsverk",
+      "omfang": "Oslo: 13 av 58 årsverk permittert etter svakere handelsvolum i kryptomarkedet",
+      "status": "permittering",
+      "dato": "2026-08-20",
+      "sektor": "Finans / teknologi",
+      "oppsummering": "Kryptobørsen Firi AS i Oslo permitterte i august 2026 13 av selskapets 58 årsverk på grunn av lavere handelsvolum og arbeidsmengde, melder Shifter og Kaupr. Permitteringene ble senere forlenget innenfor regelverkets grense på 26 uker til utgangen av mars 2027.",
       "kilder": [
-        "https://www.nrk.no/innlandet/nesten-halvparten-av-de-ansatte-sies-opp-hos-raufoss-technology-etter-storbrannen-1.18001444",
-        "https://www.oa.no/59-ansatte-mister-jobben/s/80-35-8902"
+        "https://www.shifter.no/nyheter/firi-permitterer/473418",
+        "https://www.kaupr.io/nyheter/firi-permitterer-til-2027---og-henter-ny-produktdirektor"
       ],
-      "orgnr": "971234288",
-      "brreg_navn": "RAUFOSS TECHNOLOGY AS",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Raufoss%20Technology%20AS",
-      "kommentar": "Raufoss."
+      "orgnr": "919932465",
+      "brreg_navn": "FIRI AS",
+      "kommentar": "Shifter 20.08.26 oppgir 13 av 58 årsverk permittert. Kaupr meldte 03.11.26 at permitteringene varer inntil utgangen av mars 2027. Brreg viser 46 registrerte ansatte i FIRI AS.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Firi"
     },
     {
       "id": "bauhaus-2026-08",
@@ -2402,6 +2541,44 @@
       "brreg_navn": "BAUHAUS AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bauhaus%20Norge",
       "kommentar": "Hele virksomheten; antall ansatte registrert i Brreg."
+    },
+    {
+      "id": "f8-entreprenor-2026-08",
+      "selskap": "F8 Entreprenør AS (Oslo)",
+      "sok": "F8 ENTREPRENØR AS",
+      "antall": 40,
+      "enhet": "ansatte",
+      "omfang": "Oslo: 40 ansatte rammes etter at byggentreprenøren meldte oppbud",
+      "status": "gjennomført",
+      "dato": "2026-08-17",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Byggentreprenøren F8 Entreprenør AS i Oslo meldte oppbud og gikk konkurs i august 2026 med 37,6 millioner kroner i gjeld etter kraftig omsetningsfall og økt konkurranse, melder E24. 40 ansatte ble rammet av konkursen.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/QJajlx/entreprenoer-konkurs-rammer-40-ansatte"
+      ],
+      "orgnr": "922693471",
+      "brreg_navn": "F8 ENTREPRENØR AS",
+      "kommentar": "Konkurs åpnet i Brreg 04.08.26 og omtalt av E24 17.08.26. E24 oppgir 40 berørte ansatte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=F8%20Entrepren%C3%B8r"
+    },
+    {
+      "id": "synkron-media-birkeland-2026-08",
+      "selskap": "Synkron Media AS (avdelingen på Birkeland)",
+      "sok": "SYNKRON MEDIA AS",
+      "antall": 16,
+      "enhet": "ansatte",
+      "omfang": "Birkeland (Agder): kontoret og trykkeriet med omtrent 16 ansatte legges ned når produksjonen flyttes til Oslo",
+      "status": "vedtatt",
+      "dato": "2026-08-12",
+      "sektor": "Grafisk / trykkeri",
+      "oppsummering": "Synkron Media AS legger ned trykkeriet og kontoret på Birkeland og flytter produksjonen til Oslo, melder Sign & Print. Omtrent 16 ansatte har jobbet ved avdelingen på Birkeland, og ingen av produksjonsmedarbeiderne blir med til Oslo.",
+      "kilder": [
+        "https://signogprint.no/2026/08/12/synkron-media-flytter-fra-birkeland-til-oslo/"
+      ],
+      "orgnr": "911586053",
+      "brreg_navn": "SYNKRON MEDIA AS",
+      "kommentar": "Sign & Print 12.08.26 oppgir «omtrent 16 ansatte» på Birkeland. Brreg viser 24 registrerte ansatte i SYNKRON MEDIA AS totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Synkron%20Media"
     },
     {
       "id": "rohneselmer-2026-07",
@@ -2480,6 +2657,106 @@
       "kommentar": null
     },
     {
+      "id": "ag-tunnel-2026-07",
+      "selskap": "Agtunnel AS (Sogndal)",
+      "sok": "AGTUNNEL AS",
+      "antall": 80,
+      "enhet": "ansatte",
+      "omfang": "Sogndal: 80 ansatte rammes etter konkurs i tunnelentreprenøren",
+      "status": "gjennomført",
+      "dato": "2026-07-08",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Tunnelentreprenøren Agtunnel AS i Sogndal gikk konkurs i juli 2026 etter store tap, utestående krav i prosjekter og tap knyttet til Bertelsen & Garpestad-konkursen, melder E24, NRK Vestland og Byggeindustrien. 80 ansatte ble rammet av konkursen.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/3pPEzq/80-ansatte-rammes-tunnelkonkurs",
+        "https://www.nrk.no/vestland/ag-tunnel-konkurs-_-80-tilsette-ramma-1.17952335",
+        "https://anlegg.bygg.no/konkurs-tunnel-vestland/ag-tunnel-grunnleggeren-mener-underentreprenorer-far-slavevilkar-det-er-et-kynisk-spill-de-driver/2940037"
+      ],
+      "orgnr": "917454809",
+      "brreg_navn": "AGTUNNEL AS",
+      "kommentar": "Konkurs åpnet i Brreg 06.07.26 og omtalt av E24 og NRK 08.07.26. Begge kilder oppgir 80 berørte ansatte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Agtunnel"
+    },
+    {
+      "id": "volda-maskin-2026-07",
+      "selskap": "Volda Maskin AS (Volda)",
+      "sok": "VOLDA MASKIN AS",
+      "antall": 66,
+      "enhet": "ansatte",
+      "omfang": "Volda: 66 ansatte blir sagt opp etter konkurs med over 96 millioner kroner i gjeld",
+      "status": "gjennomført",
+      "dato": "2026-07-03",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Bygg- og anleggsentreprenøren Volda Maskin AS gikk konkurs 3. juli 2026 etter 36 års drift, med 96,3 millioner kroner i gjeld, melder E24. 66 ansatte blir oppsagt som følge av konkursen.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/pBro1V/volda-maskin-konkurs-etter-36-aar-66-ansatte-rammes"
+      ],
+      "orgnr": "958245424",
+      "brreg_navn": "VOLDA MASKIN AS",
+      "kommentar": "Konkurs åpnet i Brreg 03.07.26. E24 oppgir 66 ansatte. Saken fantes ikke i brreg.json fordi Brreg ikke lenger viser ansattall på det konkursrammede selskapet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Volda%20Maskin"
+    },
+    {
+      "id": "salt-oslo-2026-07",
+      "selskap": "SALT Art & Music (Havferd AS, Oslo)",
+      "sok": "HAVFERD AS",
+      "antall": 100,
+      "enhet": "ansatte",
+      "omfang": "Oslo (Langkaia): over 100 ansatte permittert etter umiddelbar stenging grunnet brannsikkerhet",
+      "status": "permittering",
+      "dato": "2026-07-02",
+      "sektor": "Kultur / servering og uteliv",
+      "oppsummering": "Kultur- og utestedet SALT på Langkaia i Oslo permitterte over 100 ansatte etter at stedet måtte stenge på dagen i slutten av juni 2026 på grunn av manglende brannsikkerhet og rømningsforhold, melder Blikk og Børsen Dagbladet. Oslo kommune ga senere tillatelse til videre drift.",
+      "kilder": [
+        "https://www.blikk.no/kultur-oslo-salt/utestedet-salt-om-veien-videre-permittert-over-100-ansatte/299973",
+        "https://borsen.dagbladet.no/nyheter/salt-stengt-pa-dagen-frykter-for-driften/84847876",
+        "https://aktuelt.oslo.kommune.no/plan-og-bygningsetaten-gir-tillatelse-til-videre-drift-av-salt"
+      ],
+      "orgnr": "998404398",
+      "brreg_navn": "HAVFERD AS",
+      "kommentar": "Kildene oppgir «over 100 ansatte» (inkluderer deltid/ekstrahjelper ved kulturarenaen); 100 er brukt i antall-feltet. Brreg viser 27 registrerte ansatte i driftsselskapet HAVFERD AS. Stedet fikk senere tillatelse fra Plan- og bygningsetaten til å gjenåpne.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SALT%20Oslo"
+    },
+    {
+      "id": "formfin-mobler-2026-07",
+      "selskap": "Formfin Møbler AS (Sykkylven)",
+      "sok": "FORMFIN MØBLER AS",
+      "antall": 25,
+      "enhet": "ansatte",
+      "omfang": "Hundeidvik i Sykkylven: 25 ansatte sagt opp etter konkurs i 80 år gammel møbelprodusent",
+      "status": "gjennomført",
+      "dato": "2026-07-01",
+      "sektor": "Industri / møbelproduksjon",
+      "oppsummering": "Møbelprodusenten Formfin Møbler AS i Hundeidvik i Sykkylven gikk konkurs 1. juli 2026 etter 80 års drift, melder E24. Alle 25 gjenværende ansatte ble sagt opp, etter at bedriften tidligere hadde redusert staben fra 37 til 25 i et forsøk på å kutte kostnader.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/q6mqBw/moebelprodusent-konkurs-etter-80-aar"
+      ],
+      "orgnr": "848876852",
+      "brreg_navn": "FORMFIN MØBLER AS",
+      "kommentar": "Konkurs åpnet i Brreg 01.07.26. E24 oppgir at 25 ansatte ble sagt opp ved konkursen (etter en tidligere reduksjon fra 37 til 25).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Formfin%20M%C3%B8bler"
+    },
+    {
+      "id": "ttn-trucking-2026-06",
+      "selskap": "TTN Trucking AS (Lillestrøm)",
+      "sok": "TTN TRUCKING AS",
+      "antall": 120,
+      "enhet": "ansatte",
+      "omfang": "Lillestrøm: 120 ansatte rammes etter konkurs i transportselskapet",
+      "status": "gjennomført",
+      "dato": "2026-06-26",
+      "sektor": "Transport og logistikk",
+      "oppsummering": "Transportselskapet TTN Trucking AS i Lillestrøm ble slått konkurs i Romerike og Glåmdal tingrett 26. juni 2026 etter ni måneder under rekonstruksjon og om lag 160 millioner kroner i gjeld, melder Logistikk Inside og Romerikes Blad. 120 ansatte ble rammet av konkursen.",
+      "kilder": [
+        "https://www.logistikkinside.no/konkurs-nils-holger-koefoed-thermo-transit/skatteetaten-stanset-redningsplanen-ttn-trucking-konkurs/1286119",
+        "https://www.rb.no/slatt-konkurs-120-ansatte-rammet/s/5-43-2787735"
+      ],
+      "orgnr": "997035933",
+      "brreg_navn": "TTN TRUCKING AS",
+      "kommentar": "Konkurs åpnet i Brreg 26.06.26. Romerikes Blad oppgir 120 berørte ansatte. Saken fantes ikke i brreg.json fordi Brreg ikke lenger viser ansattall på selskapet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=TTN%20Trucking"
+    },
+    {
       "id": "nmbu-2026-06",
       "selskap": "NMBU",
       "sok": "NORGES MILJØ- OG BIOVITENSKAPELIGE UNIVERSITET (NMBU)",
@@ -2498,6 +2775,47 @@
       "brreg_navn": "NORGES MILJØ- OG BIOVITENSKAPELIGE UNIVERSITET (NMBU)",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NMBU",
       "kommentar": "Administrasjonen på Ås, innen 2032."
+    },
+    {
+      "id": "merkur-grafisk-makegraphics-2026-06",
+      "selskap": "Merkur Grafisk AS og Make!Graphics AS (Nordre Follo m.fl.)",
+      "sok": "MERKUR GRAFISK AS",
+      "antall": 155,
+      "enhet": "ansatte",
+      "omfang": "Langhus (Nordre Follo) m.fl.: 155 ansatte mister jobben etter konkurs i de to sammenslåtte trykkeriselskapene",
+      "status": "gjennomført",
+      "dato": "2026-06-19",
+      "sektor": "Grafisk / trykkeri",
+      "oppsummering": "Trykkeriselskapene Merkur Grafisk AS og Make!Graphics AS begjærte oppbud og ble slått konkurs 19. juni 2026 med en samlet gjeld på 186 millioner kroner, få måneder etter fusjonen, melder Østlandets Blad, KRS og Sign & Print. 155 ansatte mistet jobben, mens deler av avdelingene senere ble kjøpt opp av nye eiere.",
+      "kilder": [
+        "https://www.oblad.no/155-mister-jobben-vi-beklager-dypt/s/5-68-1833234",
+        "https://www.krs.no/merkur-grafisk-og-make-graphics-begjart-konkurs-har-samlet-gjeld-pa-186-millioner-kroner/s/5-157-668725",
+        "https://signogprint.no/2026/06/24/etter-konkursen-det-finnes-flere-interessenter/"
+      ],
+      "orgnr": "827112372",
+      "brreg_navn": "MERKUR GRAFISK AS",
+      "kommentar": "Gjelder både Merkur Grafisk AS (org.nr. 827112372) og søsterselskapet Make!Graphics AS (org.nr. 920415326), begge slått konkurs 19.06.26. Østlandets Blad oppgir samlet 155 ansatte. Enkelte avdelinger (bl.a. Kristiansand og Sandnes) ble senere overtatt av nye aktører.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Merkur%20Grafisk"
+    },
+    {
+      "id": "fn-sambandet-2026-06",
+      "selskap": "FN-sambandet i Norge",
+      "sok": "FN-SAMBANDET I NORGE",
+      "antall": 10,
+      "enhet": "årsverk",
+      "omfang": "Hele landet: kutter 10 årsverk og legger ned regionskontorene i Kristiansand, Stavanger og Trondheim",
+      "status": "vedtatt",
+      "dato": "2026-06-18",
+      "sektor": "Organisasjon / ideell sektor",
+      "oppsummering": "FN-sambandet i Norge kutter 10 årsverk og legger ned regionskontorene i Kristiansand, Stavanger og Trondheim som følge av kraftige kutt i statsstøtten de siste årene, fremgår det av organisasjonens pressemelding og Folkebladet.",
+      "kilder": [
+        "https://kommunikasjon.ntb.no/pressemelding/18975565/kutt-tvinger-fn-sambandet-til-a-legge-ned-tre-kontorer-mange-tusen-elever-mister-undervisning-om-fn-og-demokrati?publisherId=8945636&lang=no",
+        "https://www.folkebladet.no/norgeogverden/n/wrnG41/fn-sambandet-kutter-ti-aarsverk-og-stenger-tre-kontorer"
+      ],
+      "orgnr": "971274859",
+      "brreg_navn": "FN-SAMBANDET I NORGE",
+      "kommentar": "Pressemeldingen oppgir kutt på 10 årsverk samt stenging av tre regionskontorer. Brreg viser 29 registrerte ansatte i FN-SAMBANDET I NORGE.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=FN-sambandet"
     },
     {
       "id": "sparebanken-norge-2026-06",
@@ -2537,6 +2855,65 @@
       "brreg_navn": "CONSTO AS",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Consto%20AS",
       "kommentar": "Ikke tallfestet; kilden oppgir kun «et betydelig antall». Nord-Norge (Troms, Finnmark, nordlige Nordland); Consto Nord har 271 ansatte, Rana ikke berørt."
+    },
+    {
+      "id": "hoyskolen-kristiania-2026-05",
+      "selskap": "Høyskolen Kristiania",
+      "sok": "HØYSKOLEN KRISTIANIA - ERNST G MORTENSENS STIFTELSE",
+      "antall": 30,
+      "enhet": "ansatte",
+      "omfang": "Oslo / Bergen: 30 ansatte har tatt frivillig sluttpakke i nedbemanningen",
+      "status": "gjennomført",
+      "dato": "2026-05-21",
+      "sektor": "Utdanning / privat høyskole",
+      "oppsummering": "Høyskolen Kristiania kom i mai 2026 i mål med sin varslede nedbemanning etter at 30 ansatte tok frivillig sluttpakke, melder Khrono og NRK. Dermed unngikk den private høyskolen oppsigelser.",
+      "kilder": [
+        "https://www.khrono.no/30-ansatte-har-tatt-sluttpakke-ved-kristiania/1060646",
+        "https://www.nrk.no/nyheter/hoyskolen-kristiania-kutter-opptil-30-stillinger-1.17748678"
+      ],
+      "orgnr": "954831604",
+      "brreg_navn": "HØYSKOLEN KRISTIANIA - ERNST G MORTENSENS STIFTELSE",
+      "kommentar": "Khrono 21.05.26 bekrefter at 30 ansatte tok sluttpakke og at det ikke blir oppsigelser. Brreg viser 1 165 registrerte ansatte i stiftelsen.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=H%C3%B8yskolen%20Kristiania"
+    },
+    {
+      "id": "mowi-hjelmeland-2026-05",
+      "selskap": "Mowi ASA (slakteriet på Hjelmeland)",
+      "sok": "MOWI ASA",
+      "antall": 70,
+      "enhet": "ansatte",
+      "omfang": "Hjelmeland: 70 av 92 ansatte ved slakteriet permittert midlertidig på grunn av lite fisk",
+      "status": "permittering",
+      "dato": "2026-05-19",
+      "sektor": "Sjømat / havbruk",
+      "oppsummering": "Mowi ASA sendte 11. mai 2026 permitteringsvarsel til 70 av 92 ansatte ved slakteriet på Hjelmeland etter at det ble lite fisk å slakte i mai, melder iLaks (etter Strandbuen).",
+      "kilder": [
+        "https://ilaks.no/mowi-har-permittert-70-ansatte-ved-slakteriet-pa-hjelmeland/"
+      ],
+      "orgnr": "964118191",
+      "brreg_navn": "MOWI ASA",
+      "kommentar": "iLaks 19.05.26 oppgir 70 av 92 ansatte ved slakteriet på Hjelmeland. Permitteringen var midlertidig (varslet i første omgang for tre uker). Brreg viser 2 868 ansatte i MOWI ASA totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Mowi"
+    },
+    {
+      "id": "santander-stavanger-2026-05",
+      "selskap": "Santander Consumer Bank AS (kontoret i Stavanger)",
+      "sok": "SANTANDER CONSUMER BANK AS",
+      "antall": 84,
+      "enhet": "ansatte",
+      "omfang": "Stavanger: 84 ansatte mister jobben når bankkontoret legges ned fra 1. mai 2027",
+      "status": "vedtatt",
+      "dato": "2026-05-13",
+      "sektor": "Bank og finans",
+      "oppsummering": "Santander Consumer Bank AS besluttet i mai 2026 å legge ned kontoret i Stavanger, og 84 ansatte mister jobben, melder Stavanger Aftenblad og FinansWatch. Banken viser til teknologiendringer og økonomi som bakgrunn for avviklingen.",
+      "kilder": [
+        "https://www.aftenbladet.no/okonomi/i/3pq7me/bank-legger-ned-i-stavanger-84-mister-jobben",
+        "https://finanswatch.no/nyheter/bank/article19296390.ece"
+      ],
+      "orgnr": "983521592",
+      "brreg_navn": "SANTANDER CONSUMER BANK AS",
+      "kommentar": "Stavanger Aftenblad og FinansWatch 13.05.26 oppgir at 84 ansatte mister jobben ved nedleggelsen i Stavanger. Brreg viser 521 registrerte ansatte i SANTANDER CONSUMER BANK AS totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Santander%20Consumer%20Bank"
     },
     {
       "id": "moelven-limtre-2026-05",
@@ -2653,6 +3030,87 @@
       "kommentar": "Stavanger."
     },
     {
+      "id": "heff-bygg-2026-04",
+      "selskap": "Heff Bygg AS (Nordre Follo)",
+      "sok": "HEFF BYGG AS",
+      "antall": 40,
+      "enhet": "ansatte",
+      "omfang": "Follo: 40 ansatte mister jobben etter at entreprenørselskapet gikk konkurs",
+      "status": "gjennomført",
+      "dato": "2026-04-29",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Entreprenørselskapet Heff Bygg AS i Nordre Follo gikk konkurs i slutten av april 2026 med 17 millioner kroner i gjeld, og 40 ansatte mister jobben, melder E24. Konkursen skyldtes et krav fra Skatteetaten og kunder som ikke betalte for utført arbeid.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/43ERMV/entreprenoer-konkurs-40-ansatte-rammes"
+      ],
+      "orgnr": "922772142",
+      "brreg_navn": "HEFF BYGG AS",
+      "kommentar": "Konkurs åpnet i Brreg 24.04.26 og omtalt av E24 29.04.26 (før Jobbkutts Brreg-sporing startet 18.06.26). E24 oppgir 40 ansatte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Heff%20Bygg"
+    },
+    {
+      "id": "munchmuseet-oslo-2026-04",
+      "selskap": "Munchmuseet (Oslo kommune)",
+      "sok": "OSLO KOMMUNE MUNCHMUSEET",
+      "antall": 20,
+      "enhet": "årsverk",
+      "omfang": "Oslo: kutter rundt 20 årsverk (ca. 10 prosent av staben) etter innsparingskrav",
+      "status": "vedtatt",
+      "dato": "2026-04-27",
+      "sektor": "Offentlig / kultur",
+      "oppsummering": "Ledelsen ved Munchmuseet besluttet våren 2026 å kutte rundt 20 årsverk, tilsvarende om lag 10 prosent av staben, for å møte økte innsparingskrav i kommunebudsjettet, melder Kunstavisen, Fagbladet og Forskerforum.",
+      "kilder": [
+        "https://kunstavisen.no/nyheter/kutt-ved-munchmuseet-utloser-debatt-om-museets-retning",
+        "https://www.fagbladet.no/nyheter/kuttar-20-stillingar-ved-munch-museet/744158",
+        "https://www.forskerforum.no/det-er-en-uheldig-signaleffekt-dersom-det-virker-som-ikke-absolutt-alt-annet-er-provd/"
+      ],
+      "orgnr": "995138670",
+      "brreg_navn": "OSLO KOMMUNE MUNCHMUSEET",
+      "kommentar": "Kunstavisen oppgir «rundt 20 årsverk» (av 193,3 årsverk per 1. januar 2026); Fagbladet omtaler kuttet som 20 stillinger. Samtiden har i en senere kommentar omtalt 15 årsverk.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Munchmuseet"
+    },
+    {
+      "id": "kredittbanken-gjovik-2026-04",
+      "selskap": "Kredittbanken ASA (kontoret på Gjøvik)",
+      "sok": "KREDITTBANKEN ASA",
+      "antall": 14,
+      "enhet": "ansatte",
+      "omfang": "Gjøvik: 14 ansatte berøres når banken legger ned avdelingen på Gjøvik",
+      "status": "vedtatt",
+      "dato": "2026-04-20",
+      "sektor": "Bank og finans",
+      "oppsummering": "Kredittbanken ASA besluttet i april 2026 å legge ned avdelingen på Gjøvik fra 12. juni som ledd i en intern omstrukturering og lokasjonsendring, melder NRK Innlandet (etter Oppland Arbeiderblad) og Kredittbanken. 14 ansatte mister jobben på Gjøvik, men har fått tilbud om å fortsette ved andre lokasjoner.",
+      "kilder": [
+        "https://www.nrk.no/innlandet/kredittbanken-legger-ned-pa-gjovik-1.17854207",
+        "https://kredittbanken.no/aktuelt"
+      ],
+      "orgnr": "975966453",
+      "brreg_navn": "KREDITTBANKEN ASA",
+      "kommentar": "NRK Innlandet 20.04.26 oppgir 14 ansatte ved Gjøvik-kontoret. Brreg viser 110 registrerte ansatte i KREDITTBANKEN ASA totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kredittbanken"
+    },
+    {
+      "id": "norsk-bibliotektransport-2026-04",
+      "selskap": "Norsk Bibliotektransport AS (Ullensaker)",
+      "sok": "NORSK BIBLIOTEKTRANSPORT AS",
+      "antall": 120,
+      "enhet": "ansatte",
+      "omfang": "Ullensaker / hele landet: 120 ansatte mister jobben etter oppbud og konkurs",
+      "status": "gjennomført",
+      "dato": "2026-04-15",
+      "sektor": "Transport og logistikk",
+      "oppsummering": "Norsk Bibliotektransport AS (NBT), eid av Biblioteksentralen SA, ble slått konkurs i Romerike og Glåmdal tingrett 15. april 2026 etter en mislykket rekonstruksjon, melder AT.no, Logistikk Inside og selskapets pressemelding. 120 ansatte mister jobben som følge av konkursen, etter sviktende marked i tredjepartslogistikk og høye investeringskostnader.",
+      "kilder": [
+        "https://www.at.no/transport/transportbedrift-med-120-ansatte-konkurs/1246231",
+        "https://www.logistikkinside.no/3pl-konkurs-nbt/skulle-bli-et-offentlig-logistikkeventyr-endte-i-kollaps/1246394",
+        "https://www.bibliotekenes.no/artikkel/nbt-ber-om-at-det-%C3%A5pnes-konkurs-"
+      ],
+      "orgnr": "984704828",
+      "brreg_navn": "NORSK BIBLIOTEKTRANSPORT AS",
+      "kommentar": "Konkurs åpnet i Brreg 15.04.26 (før Jobbkutts Brreg-sporing startet 18.06.26). AT.no oppgir 120 ansatte.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Norsk%20Bibliotektransport"
+    },
+    {
       "id": "tinde-2026-04",
       "selskap": "Tinde Hytter AS",
       "sok": "TINDE HYTTER AS",
@@ -2691,6 +3149,65 @@
       "kommentar": "Vestland; spenn på 80–90 av ca. 570 ansatte, vi bruker øvre tall."
     },
     {
+      "id": "topaas-og-haug-2026-03",
+      "selskap": "Topaas og Haug AS Entreprenørforretning (Bærum)",
+      "sok": "TOPAAS OG HAUG AS ENTREPRENØRFORRETNING",
+      "antall": 29,
+      "enhet": "ansatte",
+      "omfang": "Bærum / Østlandet: 29 ansatte rammes etter konkurs i over 70 år gammel anleggsentreprenør",
+      "status": "gjennomført",
+      "dato": "2026-03-19",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Anleggsentreprenøren Topaas og Haug AS Entreprenørforretning i Bærum gikk konkurs 19. mars 2026 etter over 70 års drift, med 24,3 millioner kroner i gjeld, melder E24 og AT.no. Bostyrer oppga at selskapet hadde 29 ansatte på oppbudstidspunktet, etter lav aktivitet og høye utgifter.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/M7n0LE/anleggsentreprenoer-konkurs-etter-over-70-aar",
+        "https://www.at.no/anlegg/konkurs-etter-70-ars-drift/1234610"
+      ],
+      "orgnr": "916808178",
+      "brreg_navn": "TOPAAS OG HAUG AS ENTREPRENØRFORRETNING",
+      "kommentar": "Konkurs åpnet i Brreg 19.03.26 (før Brreg-sporingen startet 18.06.26). Ifølge Budstikka ble deler av virksomheten senere solgt og minst 12 arbeidsplasser sikret i et nytt selskap (Topaas og Haug Entreprenør AS).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Topaas%20og%20Haug"
+    },
+    {
+      "id": "norce-research-2026-03",
+      "selskap": "NORCE Research AS",
+      "sok": "NORCE RESEARCH AS",
+      "antall": 78,
+      "enhet": "ansatte",
+      "omfang": "Hele landet: 63 har tatt sluttpakke og ytterligere 15–20 ansatte må gå i løpet av 2026",
+      "status": "vedtatt",
+      "dato": "2026-03-17",
+      "sektor": "Forskning",
+      "oppsummering": "Forskningskonsernet NORCE Research AS gjennomfører en omfattende nedbemanning etter at kostnadene har vokst raskere enn inntektene, melder Forskerforum og Bergensavisen. I mars 2026 ble det kjent at ytterligere 15–20 ansatte må gå i løpet av året, på toppen av 63 ansatte som allerede har tatt sluttpakke.",
+      "kilder": [
+        "https://www.forskerforum.no/15-20-nye-ma-ga-i-norce/",
+        "https://www.ba.no/ytterligere-15-20-nye-ma-ga-i-norce/s/5-8-3344458"
+      ],
+      "orgnr": "919408049",
+      "brreg_navn": "NORCE RESEARCH AS",
+      "kommentar": "Totalt 78–83 ansatte (63 allerede tatt sluttpakke + 15–20 nye i løpet av 2026); laveste samlede tall (78) er brukt i antall-feltet. Brreg viser 734 registrerte ansatte i NORCE RESEARCH AS.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=NORCE"
+    },
+    {
+      "id": "hr-ror-oslo-2026-03",
+      "selskap": "HR Rør AS (Oslo)",
+      "sok": "HR RØR AS",
+      "antall": 40,
+      "enhet": "ansatte",
+      "omfang": "Oslo: 40 ansatte mister jobben etter konkurs i VVS-entreprenøren",
+      "status": "gjennomført",
+      "dato": "2026-03-13",
+      "sektor": "Bygg og anlegg / VVS",
+      "oppsummering": "VVS-selskapet HR Rør AS i Oslo gikk konkurs i mars 2026 med rundt 31 millioner kroner i gjeld etter kraftige tap året før, melder E24. 40 ansatte mistet jobben i konkursen.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/V6z61p/vvs-aktoer-konkurs-etter-stortap"
+      ],
+      "orgnr": "912666344",
+      "brreg_navn": "HR RØR AS",
+      "kommentar": "Konkurs åpnet i Brreg 10.03.26, omtalt av E24 13.03.26 (før Jobbkutts Brreg-sporing startet 18.06.26). E24 oppgir 40 ansatte ved oppbudet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=HR%20R%C3%B8r"
+    },
+    {
       "id": "vend-2026-03",
       "selskap": "Vend Marketplaces",
       "sok": "VEND MARKETPLACES AS",
@@ -2727,6 +3244,44 @@
       "brreg_navn": "ELKEM ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Elkem%20ASA",
       "kommentar": "Gjelder hele konsernet globalt (ca. 10 % av arbeidsstyrken), ikke bare Norge."
+    },
+    {
+      "id": "aarbakke-bryne-2026-03",
+      "selskap": "Aarbakke AS (Bryne, Time)",
+      "sok": "AARBAKKE AS",
+      "antall": 12,
+      "enhet": "ansatte",
+      "omfang": "Bryne: 12 ansatte permittert på grunn av for lav aktivitet i deler av virksomheten",
+      "status": "permittering",
+      "dato": "2026-03-11",
+      "sektor": "Industri / mekanisk",
+      "oppsummering": "Industribedriften Aarbakke AS på Bryne ga i mars 2026 beskjed til 12 ansatte om permittering på grunn av for lav aktivitet og ordreinngang i deler av virksomheten, melder Jærbladet.",
+      "kilder": [
+        "https://www.jbl.no/aarbakke-permitterer-ikke-nok-aktivitet-i-hele-virksomheten/s/5-103-1259151"
+      ],
+      "orgnr": "981649230",
+      "brreg_navn": "AARBAKKE AS",
+      "kommentar": "Jærbladet 11.03.26 oppgir 12 permitterte ansatte. Brreg viser 348 registrerte ansatte i AARBAKKE AS totalt.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aarbakke"
+    },
+    {
+      "id": "vesteralen-havbruk-bo-2026-03",
+      "selskap": "Vesterålen Havbruk Bø AS (Bø i Vesterålen)",
+      "sok": "VESTERÅLEN HAVBRUK BØ AS",
+      "antall": 44,
+      "enhet": "ansatte",
+      "omfang": "Bø i Vesterålen: 44 ansatte permittert når slakteriet stenges midlertidig i over to måneder",
+      "status": "permittering",
+      "dato": "2026-03-10",
+      "sektor": "Sjømat / havbruk",
+      "oppsummering": "Vesterålen Havbruk Bø AS permitterte 44 ansatte i mars 2026 etter at mangel på oppdrettslokaliteter og for lite råstoff tvang frem midlertidig stenging av slakteriet i Bø i over to måneder, melder NRK Nordland.",
+      "kilder": [
+        "https://www.nrk.no/nordland/permitterer-44-ansatte-1.17803619"
+      ],
+      "orgnr": "929699637",
+      "brreg_navn": "VESTERÅLEN HAVBRUK BØ AS",
+      "kommentar": "NRK Nordland 10.03.26 oppgir 44 permitterte ansatte. Brreg viser 42 registrerte ansatte i VESTERÅLEN HAVBRUK BØ AS.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Vester%C3%A5len%20Havbruk"
     },
     {
       "id": "google-2026-03",
@@ -2768,25 +3323,24 @@
       "kommentar": "Drammen; foreløpig anslag."
     },
     {
-      "id": "nordlandssykehuset-2026-02",
-      "selskap": "Nordlandssykehuset HF",
-      "sok": "NORDLANDSSYKEHUSET HF",
-      "antall": 103,
-      "enhet": "månedsverk",
-      "omfang": "Nordland (Salten, Vesterålen og Lofoten)",
-      "status": "vedtatt",
-      "dato": "2026-02-25",
-      "sektor": "Offentlig forvaltning / helse",
-      "oppsummering": "Nordlandssykehuset må spare 173 millioner kroner i 2026 som sin del av Helse Nords innsparingskrav, og tiltaksplanen innebærer en bemanningsreduksjon tilsvarende 103 månedsverk innen utgangen av året. Kuttet skal i hovedsak tas gjennom mindre bruk av vikarer og innleie og strengere vurdering før ledige stillinger lyses ut. Tillitsvalgte frykter økt arbeidsbelastning og høyere sykefravær. Styret har vedtatt tiltaksplanen, men i mars lå gjennomføringen bak planen.",
+      "id": "bertelsen-garpestad-2026-03",
+      "selskap": "Bertelsen & Garpestad AS (Egersund)",
+      "sok": "BERTELSEN & GARPESTAD AS",
+      "antall": 435,
+      "enhet": "ansatte",
+      "omfang": "Egersund / hele landet: en av norgeshistoriens største entreprenørkonkurser rammer 435 ansatte",
+      "status": "gjennomført",
+      "dato": "2026-03-04",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Entreprenørselskapet Bertelsen & Garpestad AS i Egersund meldte oppbud og ble slått konkurs i Sør-Rogaland tingrett 4. mars 2026 med nær 2 milliarder kroner i gjeld, melder NRK Rogaland og Norsk Arbeidsmandsforbund. Rundt 435 ansatte mistet jobben, og 21 pågående veg- og anleggsprosjekter over hele landet ble berørt.",
       "kilder": [
-        "https://www.nrk.no/nordland/skal-kutte-over-100-manedsverk-ved-nordlandssykehuset-1.17784306",
-        "https://www.vol.no/nyheter/n/4371vg/maa-kutte-173-millioner-i-2026",
-        "https://www.nordlandssykehuset.no/499331/siteassets/documents/styret-i-nordlandssykehuset/styremoter-2026/25.-mars/protokoll-styremote-nlsh-25.03.2026.pdf"
+        "https://www.nrk.no/rogaland/bertelsen-_-garpestad_-en-av-norgeshistoriens-storste-konkurser-_-na-snakker-styreleder-ut-1.17807583",
+        "https://kommunikasjon.ntb.no/pressemelding/18824552/konkurs-hos-bertelsen-and-garpestad-b-and-g-rammer-medlemmer?publisherId=6845386&lang=no"
       ],
-      "orgnr": "983974910",
-      "brreg_navn": "NORDLANDSSYKEHUSET HF",
-      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Nordlandssykehuset%20HF",
-      "kommentar": "«Over 100 månedsverk»: 103 månedsverk i helårseffekt innen utgangen av 2026 (tiltaksplan 2026, styresak 007-2026, omtalt som vedtatt i styreprotokollen 25. mars 2026). Månedsverk er ikke det samme som ansatte; reduksjonen skal i stor grad skje via vikarbruk og ledige stillinger, ikke nødvendigvis oppsigelser. Status mars 2026: ikke i rute."
+      "orgnr": "939015159",
+      "brreg_navn": "BERTELSEN & GARPESTAD AS",
+      "kommentar": "NRK Rogaland oppgir 435 ansatte i Bertelsen & Garpestad (inkluderer man datterselskaper i konsernet har andre omtaler nevnt enda flere berørte). Konkursen ble åpnet 04.03.26, før Jobbkutts Brreg-sporing startet 18.06.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bertelsen%20Garpestad"
     },
     {
       "id": "nymo-2026-02",
@@ -2808,6 +3362,87 @@
       "kommentar": "Arendal og Grimstad; spenn på 20–30 stillinger, vi bruker øvre tall."
     },
     {
+      "id": "nordlandssykehuset-2026-02",
+      "selskap": "Nordlandssykehuset HF",
+      "sok": "NORDLANDSSYKEHUSET HF",
+      "antall": 103,
+      "enhet": "månedsverk",
+      "omfang": "Nordland (Salten, Vesterålen og Lofoten)",
+      "status": "vedtatt",
+      "dato": "2026-02-25",
+      "sektor": "Offentlig forvaltning / helse",
+      "oppsummering": "Nordlandssykehuset må spare 173 millioner kroner i 2026 som sin del av Helse Nords innsparingskrav, og tiltaksplanen innebærer en bemanningsreduksjon tilsvarende 103 månedsverk innen utgangen av året. Kuttet skal i hovedsak tas gjennom mindre bruk av vikarer og innleie og strengere vurdering før ledige stillinger lyses ut. Tillitsvalgte frykter økt arbeidsbelastning og høyere sykefravær. Styret har vedtatt tiltaksplanen, men i mars lå gjennomføringen bak planen.",
+      "kilder": [
+        "https://www.nrk.no/nordland/skal-kutte-over-100-manedsverk-ved-nordlandssykehuset-1.17784306",
+        "https://www.vol.no/nyheter/n/4371vg/maa-kutte-173-millioner-i-2026",
+        "https://www.nordlandssykehuset.no/499331/siteassets/documents/styret-i-nordlandssykehuset/styremoter-2026/25.-mars/protokoll-styremote-nlsh-25.03.2026.pdf"
+      ],
+      "orgnr": "983974910",
+      "brreg_navn": "NORDLANDSSYKEHUSET HF",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Nordlandssykehuset%20HF",
+      "kommentar": "«Over 100 månedsverk»: 103 månedsverk i helårseffekt innen utgangen av 2026 (tiltaksplan 2026, styresak 007-2026, omtalt som vedtatt i styreprotokollen 25. mars 2026). Månedsverk er ikke det samme som ansatte; reduksjonen skal i stor grad skje via vikarbruk og ledige stillinger, ikke nødvendigvis oppsigelser. Status mars 2026: ikke i rute."
+    },
+    {
+      "id": "sparebank-1-ostlandet-2026-02",
+      "selskap": "SpareBank 1 Østlandet (Hamar)",
+      "sok": "SPAREBANK 1 ØSTLANDET",
+      "antall": 70,
+      "enhet": "årsverk",
+      "omfang": "Hovedkontor Hamar / konsern: mål om å kutte 70 årsverk for å redusere kostnadsprosenten",
+      "status": "vedtatt",
+      "dato": "2026-02-19",
+      "sektor": "Bank og finans",
+      "oppsummering": "SpareBank 1 Østlandet varslet i februar 2026 at banken skal kutte 70 årsverk for å få kostnadsprosenten under 40 prosent, til tross for rekordutbytte, melder NRK Innlandet og BankShift. Banken legger opp til frivillige løsninger og sluttpakker så langt det er mulig.",
+      "kilder": [
+        "https://www.nrk.no/innlandet/rekordutbytte-fra-sparebank-1-ostlandet-_-ma-likevel-nedbemanne-1.17767883",
+        "https://www.bankshift.no/nyheter/tillitsvalgt-fornoyd-med-nedbemanningsprosessen-et-realistisk-tall/454302"
+      ],
+      "orgnr": "920426530",
+      "brreg_navn": "SPAREBANK 1 ØSTLANDET",
+      "kommentar": "BankShift 19.02.26 oppgir et mål om å kutte 70 årsverk. Brreg viser 925 registrerte ansatte i SPAREBANK 1 ØSTLANDET.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SpareBank%201%20%C3%98stlandet"
+    },
+    {
+      "id": "sparebank-1-helgeland-2026-02",
+      "selskap": "SpareBank 1 Helgeland",
+      "sok": "SPAREBANK 1 HELGELAND",
+      "antall": 16,
+      "enhet": "ansatte",
+      "omfang": "Helgeland: kutter 10 prosent av staben (rundt 16–17 personer) i løpet av 2026",
+      "status": "varslet",
+      "dato": "2026-02-16",
+      "sektor": "Bank og finans",
+      "oppsummering": "SpareBank 1 Helgeland varslet 16. februar 2026 at banken skal kutte 10 prosent av bemanningen i løpet av året, tilsvarende rundt 16–17 personer, melder Helgelendingen og BankShift. Banken tilbyr frivillige sluttpakker og viser til kostnadskutt, effektivisering og økt bruk av kunstig intelligens.",
+      "kilder": [
+        "https://www.helg.no/sparebank-1-helgeland-nedbemanner-tilbyr-sluttpakker-til-ansatte/s/5-24-1139869",
+        "https://www.bankshift.no/nyheter/sparebank-1-helgeland-kutter-10-prosent-av-staben-det-er-ikke-lenger-valgfag-a-bruke-kunstig-intelligens/453501"
+      ],
+      "orgnr": "937904029",
+      "brreg_navn": "SPAREBANK 1 HELGELAND",
+      "kommentar": "Kilden oppgir «rundt 16–17 personer» (håper på 15 på sluttpakke og resten via naturlig avgang); laveste tall (16) er brukt i antall-feltet. Bankledelsen uttalte til BankShift at kunstig intelligens ikke lenger er valgfag, samtidig som hovedbegrunnelsen er kostnadskontroll og flatere organisering.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SpareBank%201%20Helgeland"
+    },
+    {
+      "id": "infomedia-norge-2026-02",
+      "selskap": "Infomedia Norge AS (Oslo)",
+      "sok": "INFOMEDIA NORGE AS",
+      "antall": 20,
+      "enhet": "ansatte",
+      "omfang": "Oslo: rundt 20 ansatte rammes etter at medieovervåkningsselskapet meldte oppbud",
+      "status": "gjennomført",
+      "dato": "2026-02-16",
+      "sektor": "Media og kommunikasjon",
+      "oppsummering": "Medieovervåkningsselskapet Infomedia Norge AS begjærte oppbud i februar 2026 etter at det ble avdekket kontraktsbrudd og underbetaling til mediehus, melder E24 og Medier24. Rundt 20 ansatte ble rammet av konkursen og oppsigelsene før deler av virksomheten senere ble solgt til Hypefactors.",
+      "kilder": [
+        "https://e24.no/boers-og-finans/i/zO739r/infomedia-norge-konkurs-etter-funn-av-alvorlige-forhold",
+        "https://www.m24.no/infomedia-infomedia-norge-konkurs/kom24-alle-ansatte-sagt-opp-ingen-bud-pa-infomedia-norge-innen-fristen/894135"
+      ],
+      "orgnr": "977349850",
+      "brreg_navn": "INFOMEDIA NORGE AS",
+      "kommentar": "E24 oppgir «rundt 20 ansatte». Konkurs åpnet i Brreg 16.02.26 (før Jobbkutts Brreg-sporing startet 18.06.26). Hypefactors kjøpte senere virksomheten ut av konkursboet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Infomedia%20Norge"
+    },
+    {
       "id": "tomra-2026-02",
       "selskap": "Tomra Systems ASA (Tomra Recycling)",
       "sok": "TOMRA SYSTEMS ASA",
@@ -2825,6 +3460,26 @@
       "brreg_navn": "TOMRA SYSTEMS ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tomra%20Systems%20ASA",
       "kommentar": "Gjelder hele konsernet (Tomra Recycling), ikke spesifisert for Norge."
+    },
+    {
+      "id": "sparebank-1-sor-norge-2026-02",
+      "selskap": "SpareBank 1 Sør-Norge ASA",
+      "sok": "SPAREBANK 1 SØR-NORGE ASA",
+      "antall": 150,
+      "enhet": "årsverk",
+      "omfang": "Konsernet: økte nedbemanningsmålet fra 100 til 150 årsverk innen utgangen av 2026",
+      "status": "vedtatt",
+      "dato": "2026-02-10",
+      "sektor": "Bank og finans",
+      "oppsummering": "SpareBank 1 Sør-Norge ASA økte våren 2026 sitt nedbemanningsmål med 50 årsverk, slik at banken totalt skal redusere med 150 årsverk innen utgangen av 2026 som ledd i kostnadskontroll og organisasjonsendringer, fremgår det av bankens børsmelding/pressemelding og Sandnesposten. Etter andre kvartal 2026 var 121 av årsverkene tatt ut.",
+      "kilder": [
+        "https://kommunikasjon.ntb.no/pressemelding/19021949/q2-sterk-utlansvekst-og-god-kostnadskontroll?publisherId=17848859&lang=no",
+        "https://www.sandnesposten.no/sparebank-1-sor-norge-kutter-150-arsverk/s/5-105-1311441"
+      ],
+      "orgnr": "937895321",
+      "brreg_navn": "SPAREBANK 1 SØR-NORGE ASA",
+      "kommentar": "Det opprinnelige målet på 100 årsverk ble satt i oktober 2024 og økt med 50 til totalt 150 årsverk våren 2026; 121 årsverk var tatt ut etter Q2 2026. Merk at deler av uttaket skjedde gjennom naturlig avgang og i 2025.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SpareBank%201%20S%C3%B8r-Norge"
     },
     {
       "id": "ikea-hk-2026-02",
@@ -2847,6 +3502,106 @@
       "kommentar": "Hovedkontoret i Asker; spenn på 50–60 årsverk av ca. 220, vi bruker øvre tall."
     },
     {
+      "id": "otta-skifer-2026-02",
+      "selskap": "Otta Skifer AS (Sel)",
+      "sok": "OTTA SKIFER AS",
+      "antall": 17,
+      "enhet": "ansatte",
+      "omfang": "Otta i Sel: hjørnesteinsbedriften meldte oppbud etter over 150 års drift",
+      "status": "gjennomført",
+      "dato": "2026-02-06",
+      "sektor": "Industri / bergverk",
+      "oppsummering": "Skiferbedriften Otta Skifer AS i Sel kommune meldte oppbud og gikk konkurs etter over 150 års drift, melder E24 og NRK Innlandet. Virksomheten ble senere kjøpt opp av nye eiere i Nye Otta Skifer AS, som sikret videre drift og arbeidsplasser.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/Rjydqx/feiret-150-aar-i-fjor-naa-er-hjoernesteinsbedriften-konkurs",
+        "https://www.nrk.no/innlandet/bedrift-konkurs-etter-over-150-ar-1.17749860",
+        "https://www.norskkleber.no/kjoper-otta-skifer-og-sikrer-videre-drift/"
+      ],
+      "orgnr": "980255948",
+      "brreg_navn": "OTTA SKIFER AS",
+      "kommentar": "Konkurs åpnet i Brreg 30.01.26 og bredt omtalt i begynnelsen av februar 2026. Rundt 17 ansatte ble berørt av konkursen, men Granit 1893 / Norsk Kleber kjøpte senere virksomheten og videreførte driften i Nye Otta Skifer AS (19 registrerte ansatte i Brreg).",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Otta%20Skifer"
+    },
+    {
+      "id": "sesol-norge-2026-01",
+      "selskap": "Sesol AS (Ås / Ski)",
+      "sok": "SESOL AS",
+      "antall": 28,
+      "enhet": "ansatte",
+      "omfang": "Ski / Ås: 28 ansatte rammes etter at solcelleselskapet gikk konkurs",
+      "status": "gjennomført",
+      "dato": "2026-01-28",
+      "sektor": "Energi / solkraft",
+      "oppsummering": "Solcelleselskapet Sesol AS med base i Ski gikk konkurs i slutten av januar 2026 etter svak etterspørsel i solcellemarkedet og kraftige underskudd, melder E24. 28 ansatte ble berørt av konkursen.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/2p3BjG/nok-et-solcelleselskap-konkurs"
+      ],
+      "orgnr": "931057987",
+      "brreg_navn": "SESOL AS",
+      "kommentar": "Konkurs registrert i Brreg 26.01.26, omtalt av E24 28.01.26 (før Brreg-sporingen startet 18.06.26). E24 opplyste at 28 ansatte mest sannsynlig ville bli sagt opp.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Sesol"
+    },
+    {
+      "id": "risa-as-2026-01",
+      "selskap": "Risa AS (Nærbø, Hå)",
+      "sok": "RISA AS",
+      "antall": 40,
+      "enhet": "ansatte",
+      "omfang": "Rogaland: 40 fagarbeidere og flere lærlinger («nesten 50 ansatte») permittert på grunn av oppdragstørke",
+      "status": "permittering",
+      "dato": "2026-01-28",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Anleggsbedriften Risa AS permitterte 40 fagarbeidere samt flere lærlinger i januar 2026 etter avlyste kontrakter, utsettelser og lav ordretilgang i Rogaland, melder FriFagbevegelse (Arbeidsmanden). Selskapet snudde senere i 2026 tilbake til vekst etter at oppdragsmengden tok seg opp, ifølge AT.no.",
+      "kilder": [
+        "https://www.frifagbevegelse.no/arbeidsmanden/permitterer-nesten-50-ansatte-vi-har-ikke-arbeid/417303",
+        "https://www.at.no/anlegg/fra-permitteringer-til-julebad/1385459"
+      ],
+      "orgnr": "980404129",
+      "brreg_navn": "RISA AS",
+      "kommentar": "Overskriften hos FriFagbevegelse sier «nesten 50 ansatte», mens teksten spesifiserer 40 fagarbeidere pluss lærlinger; det eksakt oppgitte tallet 40 er brukt i antall-feltet. Risa AS opplyste i desember 2026 at aktiviteten tok seg opp igjen etter første kvartal.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Risa%20AS"
+    },
+    {
+      "id": "anlegg-vest-2026-01",
+      "selskap": "Anlegg Vest AS (Askøy)",
+      "sok": "ANLEGG VEST AS",
+      "antall": 30,
+      "enhet": "ansatte",
+      "omfang": "Vestlandet (Askøy): 30 ansatte rammes etter at anleggsbedriften meldte oppbud",
+      "status": "gjennomført",
+      "dato": "2026-01-12",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Anlegg Vest AS meldte oppbud 12. januar 2026 etter en akutt likviditetskrise og mislykket rekonstruksjon, og 30 ansatte mistet jobben, melder FriFagbevegelse og AT.no. Daglig leder pekte på tap etter andre konkurser i bransjen og et ulønnsomt veiprosjekt på Sotra.",
+      "kilder": [
+        "https://www.frifagbevegelse.no/arbeidsmanden/30-ansatte-mister-jobben-en-jaevlig-nyhet-a-fa/574723",
+        "https://www.at.no/anlegg/anlegg-vest-begjaerer-oppbud/1197035"
+      ],
+      "orgnr": "917680272",
+      "brreg_navn": "ANLEGG VEST AS",
+      "kommentar": "Konkurs åpnet 12.01.26, før Jobbkutts Brreg-sporing startet 18.06.26. FriFagbevegelse meldte senere (16.02.26) at ledelsen forsøkte å ta med deler av de ansatte over i et nytt selskap.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Anlegg%20Vest"
+    },
+    {
+      "id": "1814-salmon-2026-01",
+      "selskap": "1814salmon AS (Dal, Eidsvoll)",
+      "sok": "1814SALMON AS",
+      "antall": 40,
+      "enhet": "ansatte",
+      "omfang": "Dal i Eidsvoll: alle ansatte (mellom 40 og 60 personer) permittert ved lakseforedlingsfabrikken",
+      "status": "permittering",
+      "dato": "2026-01-09",
+      "sektor": "Sjømat / næringsmiddel",
+      "oppsummering": "Lakseforedlingsbedriften 1814salmon AS på Dal i Eidsvoll permitterte alle ansatte i januar 2026 som følge av kraftig redusert råstofftilgang, melder iLaks. Nettavisen omtalte tidligere at mellom 40 og 60 personer ble berørt av permitteringene.",
+      "kilder": [
+        "https://ilaks.no/1814-salmon-har-permitert-alle-ansatte/",
+        "https://www.nettavisen.no/permitteringer/permitterer-alle-ansatte-mellom-40-og-60-personer/s/5-95-2790618"
+      ],
+      "orgnr": "929369661",
+      "brreg_navn": "1814SALMON AS",
+      "kommentar": "Kildene oppgir et spenn på «mellom 40 og 60 personer»; laveste tall (40) er brukt i antall-feltet. Brreg viser 79 registrerte ansatte i 1814SALMON AS per desember 2026.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=1814salmon"
+    },
+    {
       "id": "aker-solutions-2026-01",
       "selskap": "Aker Solutions ASA",
       "sok": "AKER SOLUTIONS ASA",
@@ -2864,6 +3619,26 @@
       "brreg_navn": "AKER SOLUTIONS ASA",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aker%20Solutions%20ASA",
       "kommentar": "Norge og internasjonalt; ca. 300 ved verftet i Verdal."
+    },
+    {
+      "id": "byggmester-markhus-2026-01",
+      "selskap": "Byggmester Markhus AS (Bergen)",
+      "sok": "BYGGMESTER MARKHUS AS",
+      "antall": 100,
+      "enhet": "ansatte",
+      "omfang": "Bergen: byggefirmaet begjærte oppbud etter nær 40 års drift og rundt 100 ansatte mister jobben",
+      "status": "gjennomført",
+      "dato": "2026-01-05",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Byggmester Markhus AS i Bergen meldte oppbud 5. januar 2026 etter nær 40 års drift, og rundt 100 ansatte mister jobben, melder E24 og NRK Vestland. Selskapet hadde nylig vært gjennom en rekonstruksjon, men et større momskrav fra Skatteetaten gjorde videre drift umulig.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/zOGB9w/byggefirma-konkurs-100-ansatte-mister-jobben",
+        "https://www.nrk.no/vestland/konkursras-i-byggebransjen-__40-ar-gammel-familiebedrift-matte-gi-opp-1.17725315"
+      ],
+      "orgnr": "937973772",
+      "brreg_navn": "BYGGMESTER MARKHUS AS",
+      "kommentar": "E24 oppgir «rundt 100 ansatte». Konkursen ble åpnet 05.01.26, før Jobbkutts automatiske Brreg-sporing startet 18.06.26. Brreg har ikke lenger registrert ansattall på det konkursrammede selskapet.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Byggmester%20Markhus"
     }
   ]
 }
