@@ -5,8 +5,19 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:14:32 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:03:35 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bergen Brunsj AS (Bergen) – 4 ansatte (gjennomført)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-bergen-brunsj-2026-12</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Restauranten Bergen Brunsj i Bergen har sagt opp fire deltidsansatte etter at de ansatte fikk tariffavtale, melder Bergens Tidende 27. desember. Flere andre ansatte fikk redusert stillingsprosent. Ansatte mener arbeidsgiveren kunne ha forsøkt permittering først, mens ledelsen mener den har fått på plass en avtale og en drift som er bærekraftig.
+
+Tallet 4 gjelder deltidsansatte som ble helt sagt opp, ifølge ingressen i Bergens Tidende 27.12.26. Flere andre fikk nedjustert stillingene sine, men antallet er ikke oppgitt og er ikke med i antall-feltet. Saken er bak betalingsmur; innholdet er hentet fra overskrift, ingress og søkeforhåndsvisning. Det er ikke opplyst når oppsigelsene ble gitt, så datoen er satt til publiseringsdatoen 27.12.26. Brreg oppgir 25 ansatte i BERGEN BRUNSJ AS totalt, ikke antall berørte.
+
+Kilder: https://www.bt.no/byliv/i/lMz149/bergen-brunsj-mener-de-har-faatt-paa-plass-en-avtale-og-drift-som-er-baerekraftig</description>
+    </item>
     <item>
       <title>Rogaland fylkeskommune (videregående skoler) – 100 stillinger (varslet)</title>
       <link>https://jobbkutt.no/#saker</link>
@@ -325,17 +336,6 @@ Kilder: https://www.dagbladet.no/nyheter/oslo-universitetssykehus-ma-spare-vil-k
 Antall 70 fra Laagendalsposten 10.12.26. Brreg oppgir 3 671 ansatte totalt, ikke antall berørte. Programmet ble varslet i juni 2026; nyheten om 70 i Norge kom 10.12.26.
 
 Kilder: https://www.laagendalsposten.no/kongsberg-maritime-i-norge-reduserer-med-70-ansatte/s/80-64-20718, https://www.nettavisen.no/nyheter/kongsberg-maritime-kutter-70-ansatte-i-norge/s/80-95-328070, https://www.metalsupply.no/article/view/1261554/kongsberg_maritime_kutter_70_ansatte_sunnmore_rammes_hardest</description>
-    </item>
-    <item>
-      <title>Boligbyggelaget Usbl (Tranby) – 8 ansatte (vedtatt)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-usbl-tranby-2026-12</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Boligbyggelaget Usbl legger ned en avdeling på Tranby i Lier, og åtte ansatte mister jobben, ifølge Lierposten. Avisen skriver at dette skjer til tross for millionoverskudd året før, og at nedbemanningen ved kontoret ikke får betydning for selskapets pågående prosjekter.
-
-Antall 8 ansatte som mister jobben fra overskriften i Lierposten 10.12.26 (betalingsmur). Ingressen sier at boligbyggelaget Usbl legger ned en avdeling på Tranby, og bildeteksten omtaler nedbemanningen av Usbl-kontoret på Tranby. Brreg oppgir 363 ansatte i Boligbyggelaget Usbl totalt, ikke antall berørte.
-
-Kilder: https://www.lierposten.no/atte-ansatte-mister-jobben-pa-tranby-det-er-klart-dette-preger-oss/s/80-65-9859</description>
     </item>
   </channel>
 </rss>
