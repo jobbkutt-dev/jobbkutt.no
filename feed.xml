@@ -5,8 +5,19 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:03:35 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:00:18 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New Asia AS (Farsund) – 9 ansatte (vedtatt)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-new-asia-farsund-2026-12</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Kinarestauranten New Asia AS i Farsund er slått konkurs, og seks ansatte mistet jobben, melder Fædrelandsvennen 28. desember. Selskapet hadde en samlet gjeld på 1,85 millioner kroner. Lister24 meldte 23. desember at restauranten stenger etter over 30 års drift. Brønnøysundregistrene har registrert konkurs i selskapet 23. desember.
+
+Uenighet i kildene: Brreg viser 9 sist registrerte ansatte i Enhetsregisteret, mens overskriften i Fædrelandsvennen 28.12.26 sier at seks ansatte mistet jobben. Brreg-tallet er brukt i antall-feltet; avviket kan skyldes at Brreg-tallet er sist registrerte antall og ikke nødvendigvis antall ansatte på konkurstidspunktet, men dette er ikke bekreftet. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Konkurs registrert i Brreg 23.12.26 (lille julaften); konkursboet NEW ASIA AS KONKURSBO har orgnr 939161570. Dato er satt til publiseringsdatoen 28.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.
+
+Kilder: https://www.fvn.no/nyheter/lokalt/n/6PkGAW/har-en-samlet-gjeld-paa-1-85-millioner, https://www.lister24.no/nyheter/n/GPQEJx/har-en-samlet-gjeld-paa-1-85-millioner, https://www.lister24.no/nyheter/n/AR3gxj/konkurs-etter-34-aar-jeg-er-veldig-skuffet, https://virksomhet.brreg.no/nb/oppslag/enheter/963876939</description>
+    </item>
     <item>
       <title>Bergen Brunsj AS (Bergen) – 4 ansatte (gjennomført)</title>
       <link>https://jobbkutt.no/#saker</link>
@@ -325,17 +336,6 @@ Kilder: https://www.lister24.no/nyheter/n/r8gk4m/maa-permittere-etter-omsetnings
 Antall 600 årsverk fra Dagbladet 10.12.26. Brreg oppgir 26 474 ansatte totalt, ikke antall berørte. Plan i ledelsens budsjettforslag; styret skal behandle budsjettet neste uke.
 
 Kilder: https://www.dagbladet.no/nyheter/oslo-universitetssykehus-ma-spare-vil-kutte-600-arsverk/85530066</description>
-    </item>
-    <item>
-      <title>Kongsberg Maritime AS – 70 ansatte (vedtatt)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-kongsberg-maritime-2026-12</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Kongsberg Maritime reduserer bemanningen med 70 av totalt 3 700 ansatte i Norge, ifølge kommunikasjonsdirektøren til Laagendalsposten. Kuttene rammer i hovedsak service- og ettermarkedet, der mesteparten av aktiviteten ligger på Sunnmøre. Selskapet viser til lavere behov for service i internasjonal skipsfart. Nedbemanningen er del av et forbedringsprogram på 600 millioner kroner som ble varslet i juni, og de berørte har fått tilbud om blant annet pensjonsløsninger og sluttpakker.
-
-Antall 70 fra Laagendalsposten 10.12.26. Brreg oppgir 3 671 ansatte totalt, ikke antall berørte. Programmet ble varslet i juni 2026; nyheten om 70 i Norge kom 10.12.26.
-
-Kilder: https://www.laagendalsposten.no/kongsberg-maritime-i-norge-reduserer-med-70-ansatte/s/80-64-20718, https://www.nettavisen.no/nyheter/kongsberg-maritime-kutter-70-ansatte-i-norge/s/80-95-328070, https://www.metalsupply.no/article/view/1261554/kongsberg_maritime_kutter_70_ansatte_sunnmore_rammes_hardest</description>
     </item>
   </channel>
 </rss>
