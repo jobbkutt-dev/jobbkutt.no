@@ -5,7 +5,7 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:54:19 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:55:23 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>New Asia AS (Farsund) – 9 ansatte (vedtatt)</title>
@@ -94,6 +94,17 @@ Kilder: https://www.sb.no/varsler-permitteringer-rett-for-jul-snakk-om-a-redde-a
 Antall 8 av 50 ansatte fra 4. januar fra AT.no (gjengir GD) 23.12.26. Brreg oppgir 50 ansatte i ÅGE HAVERSTAD AS. GD-saken er bak betalingsmur; innholdet er kontrollert via AT.no, som gjengir GD-saken.
 
 Kilder: https://www.at.no/anlegg/oppdragstorke-alle-ansatte-har-fatt-permitteringsvarsel/1386032, https://www.gd.no/permitterer-halvparten-av-de-ansatte-til-jul-mitt-verste-mareritt/s/80-18-96154</description>
+    </item>
+    <item>
+      <title>Trøndergranitt AS (Støren, Midtre Gauldal) – 1 ansatte (gjennomført)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-trondergranitt-storen-2026-12</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Trøndelag tingrett åpnet konkurs i Trøndergranitt AS 22. desember, etter at selskapet hadde meldt oppbud. Anleggsmaskinen skrev samme dag at driften ved Folstadbruddet på Støren er innstilt og at selskapets ene gjenværende ansatte er sagt opp. Selskapet hadde drøyt 7 millioner kroner i gjeld.
+
+Antallet gjelder den ene gjenværende ansatte som ble sagt opp i forbindelse med konkursen. Enhetsregisteret oppga ikke antall ansatte ved kontroll 29.12.26. Konkurs registrert i Brreg 22.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er satt til publiseringsdatoen 22.12.26.
+
+Kilder: https://www.at.no/anlegg/steinbrudd-med-naer-175-ars-historie-rammet-av-konkurs/1385383, https://www.bygg.no/byggevarer-konkurs-naturstein/startet-driften-i-1852-na-er-de-konkurs/2985324, https://virksomhet.brreg.no/nb/oppslag/enheter/965028684</description>
     </item>
     <item>
       <title>Løype Anleggsdrift AS (Gausdal) – 14 ansatte (permittering)</title>
@@ -325,17 +336,6 @@ Kilder: https://www.t-a.no/politiet-ma-kutte-30-stillinger-neste-ar-star-i-en-sk
 Antall 13 ansatte da styret meldte oppbud, ifølge AT.no 14.12.26 og E24 17.12.26. E24s overskrift sier at 23 personer rammes; bostyrer oppgir overfor E24 oversikt over 14 ansatte samt 9 tidligere ansatte med mulige krav mot lønnsgarantien. Brreg oppgir 14 ansatte i TBM &amp; ANLEGG AS. Konkurs registrert i Brreg 14.12.26. Selskapet står også i konkurslisten fra Brreg.
 
 Kilder: https://e24.no/naeringsliv/i/Vx1zXr/tunnelentreprenoer-konkurs-23-personer-rammes, https://www.at.no/anlegg/tunnelentreprenor-konkurs-med-over-21-millioner-i-gjeld/1379553, https://virksomhet.brreg.no/nb/oppslag/enheter/833331752</description>
-    </item>
-    <item>
-      <title>OEM Akva AS (Oksvoll, Ørland) – 10 ansatte (vedtatt)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-oem-akva-2026-12</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Det er åpnet konkurs i OEM Akva AS etter at selskapet meldte oppbud, melder iLaks 14. desember 2026. Ifølge bostyreren var åtte ansatte allerede sagt opp da oppbudet ble meldt, og ytterligere åtte skal sies opp. Flere ansatte er i tillegg permittert. Selskapet begrunner oppbudet med endringer i markedet og tapet av en større kunde. Gjelden er rundt 15 millioner kroner.
-
-Uenighet i kildene: Brreg viser 10 registrerte ansatte, mens iLaks oppgir minst 16 ansatte som mister jobben (8 tidligere oppsagt og 8 som skal sies opp). Brreg-tallet er brukt i antall-feltet. Årsaken til avviket er ikke oppgitt; en mulig forklaring er at nyhetstallet også omfatter ansatte som allerede var sagt opp, eller at registertallene ikke fanget opp alle i et bemanningsselskap, men dette er ikke bekreftet. Dato er satt til publiseringsdatoen 14.12.26; konkurs registrert i Brreg 11.12.26.
-
-Kilder: https://ilaks.no/oem-akva-har-meldt-oppbud/, https://virksomhet.brreg.no/nb/oppslag/enheter/911674823</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-29T11:54:19+01:00",
+  "oppdatert": "2026-12-29T14:55:23+01:00",
   "saker": [
     {
       "id": "new-asia-farsund-2026-12",
@@ -140,6 +140,27 @@
       "brreg_navn": "DSV ROAD AS",
       "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
+    },
+    {
+      "id": "trondergranitt-storen-2026-12",
+      "selskap": "Trøndergranitt AS (Støren, Midtre Gauldal)",
+      "sok": "TRØNDERGRANITT AS",
+      "antall": 1,
+      "enhet": "ansatte",
+      "omfang": "Støren (Midtre Gauldal): konkurs; driften ved Folstadbruddet er innstilt og selskapets ene gjenværende ansatte er sagt opp",
+      "status": "gjennomført",
+      "dato": "2026-12-22",
+      "sektor": "Industri / bergverk",
+      "oppsummering": "Trøndelag tingrett åpnet konkurs i Trøndergranitt AS 22. desember, etter at selskapet hadde meldt oppbud. Anleggsmaskinen skrev samme dag at driften ved Folstadbruddet på Støren er innstilt og at selskapets ene gjenværende ansatte er sagt opp. Selskapet hadde drøyt 7 millioner kroner i gjeld.",
+      "kilder": [
+        "https://www.at.no/anlegg/steinbrudd-med-naer-175-ars-historie-rammet-av-konkurs/1385383",
+        "https://www.bygg.no/byggevarer-konkurs-naturstein/startet-driften-i-1852-na-er-de-konkurs/2985324",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/965028684"
+      ],
+      "orgnr": "965028684",
+      "brreg_navn": "TRØNDERGRANITT AS",
+      "kommentar": "Antallet gjelder den ene gjenværende ansatte som ble sagt opp i forbindelse med konkursen. Enhetsregisteret oppga ikke antall ansatte ved kontroll 29.12.26. Konkurs registrert i Brreg 22.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Dato er satt til publiseringsdatoen 22.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tr%C3%B8ndergranitt%20AS"
     },
     {
       "id": "age-haverstad-vinstra-2026-12",
