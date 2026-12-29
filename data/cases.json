@@ -90,17 +90,18 @@
       "antall": 15,
       "enhet": "ansatte",
       "omfang": "Gulventreprenøren GHGulv AS i Stavanger; konkurs, 15 registrerte ansatte",
-      "status": "vedtatt",
+      "status": "gjennomført",
       "dato": "2026-12-23",
       "sektor": "Bygg og anlegg / gulvlegging",
-      "oppsummering": "Gulventreprenøren GHGulv AS i Stavanger er konkurs, melder Stavanger Aftenblad 23. desember. Avisen omtaler selskapet som en gulvbedrift med 14 ansatte. Brønnøysundregistrene har registrert konkurs i selskapet 22. desember.",
+      "oppsummering": "Gulventreprenøren GHGulv AS i Stavanger er konkurs, melder Stavanger Aftenblad 23. desember. Brønnøysundregistrene har registrert konkurs i selskapet 22. desember. Ifølge bostyrer, sitert av E24 29. desember, hadde selskapet 14 ansatte ved konkursåpningen, og alle ble sagt opp 22. desember.",
       "kilder": [
         "https://www.aftenbladet.no/lokalt/i/bkzByl/gulventreprenoeren-ghgulv-as-i-stavanger-er-konkurs",
+        "https://e24.no/naeringsliv/i/8PBdxE/oppsagt-to-dager-foer-jul-krevende-marked",
         "https://virksomhet.brreg.no/nb/oppslag/enheter/911978865"
       ],
       "orgnr": "911978865",
       "brreg_navn": "GHGULV AS",
-      "kommentar": "Uenighet i kildene: Brreg viser 15 sist registrerte ansatte i Enhetsregisteret, mens Stavanger Aftenblad 23.12.26 omtaler bedriften med 14 ansatte. Konkurs registrert i Brreg 22.12.26 (bo orgnr 839158572); står også i konkurslisten.",
+      "kommentar": "Uenighet i kildene: Brreg viser 15 sist registrerte ansatte i Enhetsregisteret, mens Stavanger Aftenblad 23.12.26 og E24 29.12.26 oppgir 14 ansatte ved konkursåpning. Alle ansatte ble sagt opp 22.12.26 ifølge E24. Konkurs registrert i Brreg 22.12.26 (bo orgnr 839158572); står også i konkurslisten.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=GHGulv%20AS"
     },
     {
