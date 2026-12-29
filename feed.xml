@@ -5,7 +5,7 @@
     <link>https://jobbkutt.no/</link>
     <description>Oversikt over varslede nedbemanninger, permitteringer og konkurser i Norge siden 1. januar 2026, kun basert på offentlige kilder.</description>
     <language>nb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:59:08 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:54:19 +0100</lastBuildDate>
     <atom:link href="https://jobbkutt.no/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>New Asia AS (Farsund) – 9 ansatte (vedtatt)</title>
@@ -17,6 +17,17 @@
 Uenighet i kildene: Brreg viser 9 sist registrerte ansatte i Enhetsregisteret, mens overskriften i Fædrelandsvennen 28.12.26 sier at seks ansatte mistet jobben. Brreg-tallet er brukt i antall-feltet; avviket kan skyldes at Brreg-tallet er sist registrerte antall og ikke nødvendigvis antall ansatte på konkurstidspunktet, men dette er ikke bekreftet. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Konkurs registrert i Brreg 23.12.26 (lille julaften); konkursboet NEW ASIA AS KONKURSBO har orgnr 939161570. Dato er satt til publiseringsdatoen 28.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.
 
 Kilder: https://www.fvn.no/nyheter/lokalt/n/6PkGAW/har-en-samlet-gjeld-paa-1-85-millioner, https://www.lister24.no/nyheter/n/GPQEJx/har-en-samlet-gjeld-paa-1-85-millioner, https://www.lister24.no/nyheter/n/AR3gxj/konkurs-etter-34-aar-jeg-er-veldig-skuffet, https://virksomhet.brreg.no/nb/oppslag/enheter/963876939</description>
+    </item>
+    <item>
+      <title>Faun Gruppen AS (hyttekonsern) – 10 ansatte (varslet)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-faun-gruppen-2026-12</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Hyttekonsernet Faun Gruppen varsler nedbemanning fordi markedet er krevende, ifølge Byggeindustrien 28. desember 2026. Avisen oppgir at 10–15 ansatte må sies opp. Gudbrandsdølen Dagningen meldte 27. desember at et tosifret antall medarbeidere må gå. Konsernsjefen sa til Gudbrandsdølen Dagningen at konsernet må forberede seg på flere tøffe år.
+
+Gjelder hele hyttekonsernet. Byggeindustrien oppgir et intervall på 10–15 ansatte; laveste tall (10) er brukt i antall-feltet. Saken er en varslet nedbemanning, ikke bekreftet gjennomført. Begge artiklene er bak betalingsmur; innholdet er hentet fra overskrifter og ingresser. Dato er satt til første publiseringsdato, 27.12.26.
+
+Kilder: https://www.bygg.no/hytte/ma-si-opp-10-15-ansatte-et-jag-etter-a-fa-de-neste-kontraktene/2986070, https://www.gd.no/sier-opp-flere-ansatte-vi-ma-tilpasse-oss/s/80-18-96411, https://virksomhet.brreg.no/nb/oppslag/enheter/920318479</description>
     </item>
     <item>
       <title>Bergen Brunsj AS (Bergen) – 4 ansatte (gjennomført)</title>
@@ -129,6 +140,17 @@ Uenighet i kildene: Brreg viser 18 ansatte i selve driftsselskapet Trondheim Spe
 Kilder: https://www.nrk.no/artikkel/varslar-permittering-av-tilsette-etter-brannen-i-trondheim-spektrum-1536673, https://www.vg.no/nyheter/i/qORXJ1/permitteringsvarsel-i-trondheim-spektrum, https://www.finansavisen.no/samfunn/2026/12/21/8405312/trondheim-spektrum-permitterer-33-ansatte</description>
     </item>
     <item>
+      <title>Soolo AS (Sandnes) – 14 ansatte (vedtatt)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-soolo-2026-12</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Teknologiselskapet Soolo AS i Sandnes er konkurs, melder Stavanger Aftenblad 21. desember 2026. Selskapet utviklet teknologi for trådløs fjernovervåking og måling. Ifølge avisen mente styret så sent som sommeren 2026 at det var grunnlag for videre drift. Sandnesposten oppga rundt 41 millioner kroner i gjeld.
+
+Antall er 14 sist registrerte ansatte i Brønnøysundregistrene; de åpne delene av nyhetskildene oppgir ikke hvor mange ansatte som er sagt opp. Stavanger Aftenblad er bak betalingsmur. Dato er satt til Stavanger Aftenblads publiseringsdato 21.12.26; konkurs registrert i Brreg 17.12.26.
+
+Kilder: https://www.aftenbladet.no/okonomi/i/R1yqeW/sandnes-selskap-konkurs-har-41-millioner-i-gjeld, https://www.sandnesposten.no/god-morgen-sandnes/sa/30-105-28171, https://virksomhet.brreg.no/nb/oppslag/enheter/922413045</description>
+    </item>
+    <item>
       <title>Varme &amp; Flis AS (Kongsberg) – 3 ansatte (vedtatt)</title>
       <link>https://jobbkutt.no/#saker</link>
       <guid isPermaLink="false">https://jobbkutt.no/#sak-varme-flis-kongsberg-2026-12</guid>
@@ -149,6 +171,17 @@ Kilder: https://www.laagendalsposten.no/konkurs-etter-18-ar-tre-ansatte-mister-j
 Kildene oppgir «over 300 årsverk» innen høsten 2027 (Journalisten/Nettavisen 18.12.26). Brreg oppgir 4149 ansatte totalt, ikke antall berørte.
 
 Kilder: https://www.journalisten.no/dramatisk-nrk-beskjed-skal-bli-300-faerre-innen-neste-host/692527, https://www.nettavisen.no/nyheter/nrk-skal-bli-300-farre-innen-hosten-2027/s/80-95-351220, https://www.kampanje.com/medier/setter-opp-tempo-pa-nedbemanning/1051609</description>
+    </item>
+    <item>
+      <title>Lødøen Bygg AS (Oslo) – 16 ansatte (vedtatt)</title>
+      <link>https://jobbkutt.no/#saker</link>
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-lodoen-bygg-2026-12</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Oslo-selskapet Lødøen Bygg AS er konkurs med en oppgitt gjeld på 7,3 millioner kroner, melder Estate Nyheter 18. desember 2026. Selskapet hadde tidligere sterk omsetningsvekst og leverte et overskudd på nærmere to millioner kroner året før. Brønnøysundregistrene har registrert konkurs 14. desember.
+
+Antall er 16 sist registrerte ansatte i Brønnøysundregistrene, ikke et bekreftet antall oppsigelser. Estate Nyheter er bak betalingsmur; innholdet er hentet fra overskrift, ingress og åpen begynnelse. Dato er satt til publiseringsdatoen 18.12.26.
+
+Kilder: https://www.estatenyheter.no/boligprosjekter-konkurs-oslo/rakettvekst-fra-en-til-48-millioner-pa-to-ar-na-er-selskapet-konkurs/527566, https://www.bygg.no/anlegg-konkurs/32-konkurser-i-uke-51/2984564, https://virksomhet.brreg.no/nb/oppslag/enheter/931638920</description>
     </item>
     <item>
       <title>Helse Stavanger HF (Stavanger universitetssjukehus) – 250 årsverk (vedtatt)</title>
@@ -294,48 +327,15 @@ Antall 13 ansatte da styret meldte oppbud, ifølge AT.no 14.12.26 og E24 17.12.2
 Kilder: https://e24.no/naeringsliv/i/Vx1zXr/tunnelentreprenoer-konkurs-23-personer-rammes, https://www.at.no/anlegg/tunnelentreprenor-konkurs-med-over-21-millioner-i-gjeld/1379553, https://virksomhet.brreg.no/nb/oppslag/enheter/833331752</description>
     </item>
     <item>
-      <title>Wood Group Norway AS (Sandefjord) – 200 stillinger (vedtatt)</title>
+      <title>OEM Akva AS (Oksvoll, Ørland) – 10 ansatte (vedtatt)</title>
       <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-wood-group-norway-2026-12</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Wood Group Norway, med hovedkontor i Sandefjord, skal kutte rundt 200 stillinger for godt, ifølge Sandefjords Blad 11. desember. Avisen skriver at om lag hver fjerde ansatt mister jobben. Selskapet har så langt permittert flere titalls ansatte, men opplyser ikke hvor mange ved hovedkontoret i Sandefjord som blir berørt av nedbemanningen. Den 2. desember meldte samme avis at minst 17 ansatte var permittert, og at selskapet gjennomgikk virksomheten i Norge for å tilpasse seg markedet.
+      <guid isPermaLink="false">https://jobbkutt.no/#sak-oem-akva-2026-12</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Det er åpnet konkurs i OEM Akva AS etter at selskapet meldte oppbud, melder iLaks 14. desember 2026. Ifølge bostyreren var åtte ansatte allerede sagt opp da oppbudet ble meldt, og ytterligere åtte skal sies opp. Flere ansatte er i tillegg permittert. Selskapet begrunner oppbudet med endringer i markedet og tapet av en større kunde. Gjelden er rundt 15 millioner kroner.
 
-Antall «rundt 200» stillinger fra Sandefjords Blad 11.12.26 (betalingsmur); bildeteksten sier «rundt 200 ansatte», og overskriften «cirka 200 roller». Oppdatert fra permittering (minst 17 permitterte, Sandefjords Blad 02.12.26). Brreg oppgir 809 ansatte i selskapet totalt, ikke antall berørte.
+Uenighet i kildene: Brreg viser 10 registrerte ansatte, mens iLaks oppgir minst 16 ansatte som mister jobben (8 tidligere oppsagt og 8 som skal sies opp). Brreg-tallet er brukt i antall-feltet. Årsaken til avviket er ikke oppgitt; en mulig forklaring er at nyhetstallet også omfatter ansatte som allerede var sagt opp, eller at registertallene ikke fanget opp alle i et bemanningsselskap, men dette er ikke bekreftet. Dato er satt til publiseringsdatoen 14.12.26; konkurs registrert i Brreg 11.12.26.
 
-Kilder: https://www.sb.no/kutt-i-storbedrift-med-hovedkontor-i-sandefjord-kan-fore-til-reduksjon-i-antall-ansatte/s/80-73-51338, https://www.sb.no/hver-fjerde-ansatt-mister-jobben-reduserer-arbeidsstyrken-med-cirka-200-roller/s/80-73-55034</description>
-    </item>
-    <item>
-      <title>ScaleAQ (Scale Aquaculture AS, Frøya) – – (permittering)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-scaleaq-2026-12</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Havbruksleverandøren ScaleAQ permitterer ansatte fordi ordreboken er mindre enn forventet, melder Hitra-Frøya 11. desember. Selskapet viser til usikkerhet rundt rammevilkår og investeringer. Hvor mange ansatte som blir permittert, går ikke fram av det som er offentlig tilgjengelig.
-
-Antall ikke oppgitt i åpne kilder (Hitra-Frøya 11.12.26, betalingsmur; kun overskrift «ScaleAQ permitterer etter svakere ordreinngang enn ventet» og ingress tilgjengelig). Brreg oppgir 365 ansatte i Scale Aquaculture AS totalt, ikke antall berørte. Ikke registrert ved forrige oppdatering; funnet ved gjennomgang av 11.–16.12.
-
-Kilder: https://www.hitra-froya.no/nyheter/n/3B9v3L/scaleaq-permitterer-etter-svakere-ordreinngang-enn-ventet</description>
-    </item>
-    <item>
-      <title>Aludyne Norway AS (Farsund) – 45 ansatte (permittering)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-aludyne-norway-2026-12</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Bildelfabrikken Aludyne i Farsund må permittere ansatte etter at omsetningen har sviktet, ifølge Lister24. Inntil 45 ansatte blir berørt av permitteringene.
-
-Antall «inntil 45» ansatte fra overskriften i Lister24 11.12.26 (betalingsmur); ingressen sier «rundt 45 personer». Brreg oppgir 243 ansatte i selskapet totalt, ikke antall berørte.
-
-Kilder: https://www.lister24.no/nyheter/n/r8gk4m/maa-permittere-etter-omsetningssvikt</description>
-    </item>
-    <item>
-      <title>Oslo universitetssykehus HF – 600 årsverk (varslet)</title>
-      <link>https://jobbkutt.no/#saker</link>
-      <guid isPermaLink="false">https://jobbkutt.no/#sak-oslo-universitetssykehus-2026-12</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Ledelsen ved Oslo universitetssykehus planlegger å nedbemanne med rundt 600 årsverk neste år, ifølge Dagbladet. Stabsdirektøren bekrefter planen. Ifølge budsjettforslaget skal 105 årsverk tas i klinikkene, 132 gjennom mer aktiv bemanningsstyring og 350–400 gjennom «strukturelle tiltak». Kuttene skal i hovedsak skje ved naturlig avgang, redusert innleie og begrenset erstatning ved fravær. Budsjettet behandles av styret neste uke, og de tillitsvalgte uttrykker bekymring.
-
-Antall 600 årsverk fra Dagbladet 10.12.26. Brreg oppgir 26 474 ansatte totalt, ikke antall berørte. Plan i ledelsens budsjettforslag; styret skal behandle budsjettet neste uke.
-
-Kilder: https://www.dagbladet.no/nyheter/oslo-universitetssykehus-ma-spare-vil-kutte-600-arsverk/85530066</description>
+Kilder: https://ilaks.no/oem-akva-har-meldt-oppbud/, https://virksomhet.brreg.no/nb/oppslag/enheter/911674823</description>
     </item>
   </channel>
 </rss>

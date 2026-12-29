@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-28T15:00:09+01:00",
+  "oppdatert": "2026-12-29T11:54:19+01:00",
   "saker": [
     {
       "id": "new-asia-farsund-2026-12",
@@ -22,6 +22,27 @@
       "brreg_navn": "NEW ASIA AS",
       "kommentar": "Uenighet i kildene: Brreg viser 9 sist registrerte ansatte i Enhetsregisteret, mens overskriften i Fædrelandsvennen 28.12.26 sier at seks ansatte mistet jobben. Brreg-tallet er brukt i antall-feltet; avviket kan skyldes at Brreg-tallet er sist registrerte antall og ikke nødvendigvis antall ansatte på konkurstidspunktet, men dette er ikke bekreftet. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Konkurs registrert i Brreg 23.12.26 (lille julaften); konkursboet NEW ASIA AS KONKURSBO har orgnr 939161570. Dato er satt til publiseringsdatoen 28.12.26. Under terskelen på 10 ansatte for konkurslisten fra Brreg.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=New%20Asia%20AS"
+    },
+    {
+      "id": "faun-gruppen-2026-12",
+      "selskap": "Faun Gruppen AS (hyttekonsern)",
+      "sok": "FAUN GRUPPEN AS",
+      "antall": 10,
+      "enhet": "ansatte",
+      "omfang": "Hyttekonsernet Faun Gruppen i Norge: varslet nedbemanning med oppsigelser",
+      "status": "varslet",
+      "dato": "2026-12-27",
+      "sektor": "Bygg / hytteprodusent",
+      "oppsummering": "Hyttekonsernet Faun Gruppen varsler nedbemanning fordi markedet er krevende, ifølge Byggeindustrien 28. desember 2026. Avisen oppgir at 10–15 ansatte må sies opp. Gudbrandsdølen Dagningen meldte 27. desember at et tosifret antall medarbeidere må gå. Konsernsjefen sa til Gudbrandsdølen Dagningen at konsernet må forberede seg på flere tøffe år.",
+      "kilder": [
+        "https://www.bygg.no/hytte/ma-si-opp-10-15-ansatte-et-jag-etter-a-fa-de-neste-kontraktene/2986070",
+        "https://www.gd.no/sier-opp-flere-ansatte-vi-ma-tilpasse-oss/s/80-18-96411",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/920318479"
+      ],
+      "orgnr": "920318479",
+      "brreg_navn": "FAUN GRUPPEN AS",
+      "kommentar": "Gjelder hele hyttekonsernet. Byggeindustrien oppgir et intervall på 10–15 ansatte; laveste tall (10) er brukt i antall-feltet. Saken er en varslet nedbemanning, ikke bekreftet gjennomført. Begge artiklene er bak betalingsmur; innholdet er hentet fra overskrifter og ingresser. Dato er satt til første publiseringsdato, 27.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Faun%20Gruppen%20AS"
     },
     {
       "id": "bergen-brunsj-2026-12",
@@ -201,6 +222,27 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bergen%20Byggmontering%20AS"
     },
     {
+      "id": "soolo-2026-12",
+      "selskap": "Soolo AS (Sandnes)",
+      "sok": "SOOLO AS",
+      "antall": 14,
+      "enhet": "ansatte",
+      "omfang": "Sandnes: teknologiselskapet Soolo er konkurs",
+      "status": "vedtatt",
+      "dato": "2026-12-21",
+      "sektor": "Teknologi",
+      "oppsummering": "Teknologiselskapet Soolo AS i Sandnes er konkurs, melder Stavanger Aftenblad 21. desember 2026. Selskapet utviklet teknologi for trådløs fjernovervåking og måling. Ifølge avisen mente styret så sent som sommeren 2026 at det var grunnlag for videre drift. Sandnesposten oppga rundt 41 millioner kroner i gjeld.",
+      "kilder": [
+        "https://www.aftenbladet.no/okonomi/i/R1yqeW/sandnes-selskap-konkurs-har-41-millioner-i-gjeld",
+        "https://www.sandnesposten.no/god-morgen-sandnes/sa/30-105-28171",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/922413045"
+      ],
+      "orgnr": "922413045",
+      "brreg_navn": "SOOLO AS",
+      "kommentar": "Antall er 14 sist registrerte ansatte i Brønnøysundregistrene; de åpne delene av nyhetskildene oppgir ikke hvor mange ansatte som er sagt opp. Stavanger Aftenblad er bak betalingsmur. Dato er satt til Stavanger Aftenblads publiseringsdato 21.12.26; konkurs registrert i Brreg 17.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Soolo%20AS"
+    },
+    {
       "id": "trondheim-spektrum-2026-12",
       "selskap": "Trondheim Spektrum AS",
       "sok": "TRONDHEIM SPEKTRUM AS",
@@ -219,6 +261,27 @@
       "orgnr": "961562767",
       "kommentar": "Uenighet i kildene: Brreg viser 18 ansatte i selve driftsselskapet Trondheim Spektrum AS, mens NRK, VG og Finansavisen oppgir 33 permitteringsvarslede fordi tallet også omfatter eiendomsselskapet og catering.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Trondheim%20Spektrum%20AS"
+    },
+    {
+      "id": "lodoen-bygg-2026-12",
+      "selskap": "Lødøen Bygg AS (Oslo)",
+      "sok": "LØDØEN BYGG AS",
+      "antall": 16,
+      "enhet": "ansatte",
+      "omfang": "Oslo: Lødøen Bygg er konkurs",
+      "status": "vedtatt",
+      "dato": "2026-12-18",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Oslo-selskapet Lødøen Bygg AS er konkurs med en oppgitt gjeld på 7,3 millioner kroner, melder Estate Nyheter 18. desember 2026. Selskapet hadde tidligere sterk omsetningsvekst og leverte et overskudd på nærmere to millioner kroner året før. Brønnøysundregistrene har registrert konkurs 14. desember.",
+      "kilder": [
+        "https://www.estatenyheter.no/boligprosjekter-konkurs-oslo/rakettvekst-fra-en-til-48-millioner-pa-to-ar-na-er-selskapet-konkurs/527566",
+        "https://www.bygg.no/anlegg-konkurs/32-konkurser-i-uke-51/2984564",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/931638920"
+      ],
+      "orgnr": "931638920",
+      "brreg_navn": "LØDØEN BYGG AS",
+      "kommentar": "Antall er 16 sist registrerte ansatte i Brønnøysundregistrene, ikke et bekreftet antall oppsigelser. Estate Nyheter er bak betalingsmur; innholdet er hentet fra overskrift, ingress og åpen begynnelse. Dato er satt til publiseringsdatoen 18.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=L%C3%B8d%C3%B8en%20Bygg%20AS"
     },
     {
       "id": "varme-flis-kongsberg-2026-12",
@@ -503,6 +566,26 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tr%C3%B8ndelag%20politidistrikt"
     },
     {
+      "id": "oem-akva-2026-12",
+      "selskap": "OEM Akva AS (Oksvoll, Ørland)",
+      "sok": "OEM AKVA AS",
+      "antall": 10,
+      "enhet": "ansatte",
+      "omfang": "Oksvoll i Ørland: konkurs i selskap som leverer servicebåter og bemanning til havbruk; iLaks oppgir at minst 16 ansatte mister jobben",
+      "status": "vedtatt",
+      "dato": "2026-12-14",
+      "sektor": "Havbruk / leverandørindustri",
+      "oppsummering": "Det er åpnet konkurs i OEM Akva AS etter at selskapet meldte oppbud, melder iLaks 14. desember 2026. Ifølge bostyreren var åtte ansatte allerede sagt opp da oppbudet ble meldt, og ytterligere åtte skal sies opp. Flere ansatte er i tillegg permittert. Selskapet begrunner oppbudet med endringer i markedet og tapet av en større kunde. Gjelden er rundt 15 millioner kroner.",
+      "kilder": [
+        "https://ilaks.no/oem-akva-har-meldt-oppbud/",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/911674823"
+      ],
+      "orgnr": "911674823",
+      "brreg_navn": "OEM AKVA AS",
+      "kommentar": "Uenighet i kildene: Brreg viser 10 registrerte ansatte, mens iLaks oppgir minst 16 ansatte som mister jobben (8 tidligere oppsagt og 8 som skal sies opp). Brreg-tallet er brukt i antall-feltet. Årsaken til avviket er ikke oppgitt; en mulig forklaring er at nyhetstallet også omfatter ansatte som allerede var sagt opp, eller at registertallene ikke fanget opp alle i et bemanningsselskap, men dette er ikke bekreftet. Dato er satt til publiseringsdatoen 14.12.26; konkurs registrert i Brreg 11.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=OEM%20Akva%20AS"
+    },
+    {
       "id": "tbm-anlegg-utne-2026-12",
       "selskap": "TBM & Anlegg AS (Utne, Ullensvang)",
       "sok": "TBM & ANLEGG AS",
@@ -522,6 +605,26 @@
       "brreg_navn": "TBM & ANLEGG AS",
       "kommentar": "Antall 13 ansatte da styret meldte oppbud, ifølge AT.no 14.12.26 og E24 17.12.26. E24s overskrift sier at 23 personer rammes; bostyrer oppgir overfor E24 oversikt over 14 ansatte samt 9 tidligere ansatte med mulige krav mot lønnsgarantien. Brreg oppgir 14 ansatte i TBM & ANLEGG AS. Konkurs registrert i Brreg 14.12.26. Selskapet står også i konkurslisten fra Brreg.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=TBM%20%26%20Anlegg%20AS"
+    },
+    {
+      "id": "jans-byggeservice-2026-12",
+      "selskap": "Jans Byggeservice & Sønn AS (Moss)",
+      "sok": "JANS BYGGESERVICE & SØNN AS",
+      "antall": 12,
+      "enhet": "ansatte",
+      "omfang": "Moss: byggeselskapet er konkurs; E24 oppgir at alle de ti ansatte på konkurstidspunktet er sagt opp",
+      "status": "vedtatt",
+      "dato": "2026-12-11",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Jans Byggeservice & Sønn AS i Moss er konkurs etter å ha meldt oppbud, melder E24 11. desember 2026. Bostyreren opplyser at selskapet hadde ti ansatte da konkursen ble åpnet, og at alle er sagt opp. Bakgrunnen var tap på kontrakter og dårlige utsikter til nye oppdrag. Selskapet etterlater seg 8 millioner kroner i gjeld.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/6PzLq3/entreprenoer-konkurs-10-ansatte-rammes",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/914724759"
+      ],
+      "orgnr": "914724759",
+      "brreg_navn": "JANS BYGGESERVICE & SØNN AS",
+      "kommentar": "Uenighet i kildene: Brreg viser 12 registrerte ansatte, mens bostyreren ifølge E24 oppgir 10 ansatte på konkurstidspunktet. Brreg-tallet er brukt i antall-feltet. Avviket kan skyldes at ansatte sluttet før konkursen uten at registeret ble oppdatert, men dette er ikke bekreftet. Dato er E24s publiseringsdato, omregnet til 11.12.26 norsk tid; konkurs registrert i Brreg 10.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Jans%20Byggeservice%20%26%20S%C3%B8nn%20AS"
     },
     {
       "id": "wood-group-norway-2026-12",
@@ -579,6 +682,47 @@
       "brreg_navn": "ALUDYNE NORWAY AS",
       "kommentar": "Antall «inntil 45» ansatte fra overskriften i Lister24 11.12.26 (betalingsmur); ingressen sier «rundt 45 personer». Brreg oppgir 243 ansatte i selskapet totalt, ikke antall berørte.",
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Aludyne%20Norway%20AS"
+    },
+    {
+      "id": "handverksteknikk-2026-12",
+      "selskap": "Håndverksteknikk AS (Oslo)",
+      "sok": "HÅNDVERKSTEKNIKK AS",
+      "antall": 21,
+      "enhet": "ansatte",
+      "omfang": "Alna i Oslo: totalentreprenøren er konkurs og alle ansatte er sagt opp",
+      "status": "vedtatt",
+      "dato": "2026-12-10",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Totalentreprenøren Håndverksteknikk AS på Alna i Oslo er konkurs etter å ha meldt oppbud, melder E24 10. desember 2026. Bostyreren opplyser at alle de 21 ansatte er sagt opp. Selskapet oppgir lavere priser og færre oppdrag som årsak. Omsetningen falt fra 189 millioner kroner i 2023 til 51 millioner kroner i 2024. Gjelden er rundt 17 millioner kroner.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/9BO6zW/oslo-entreprenoer-konkurs-etter-32-aar",
+        "https://www.estatenyheter.no/hch-eiendom-konkurs-oslo/hadde-eiendomsbransjens-profilerte-aktorer-pa-kundelisten-na-er-selskapet-konkurs/526440",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/971227877"
+      ],
+      "orgnr": "971227877",
+      "brreg_navn": "HÅNDVERKSTEKNIKK AS",
+      "kommentar": "E24 og Brreg oppgir begge 21 ansatte. Dato er satt til publiseringsdatoen 10.12.26; konkurs registrert i Brreg 03.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=H%C3%A5ndverksteknikk%20AS"
+    },
+    {
+      "id": "haugaland-caravan-2026-12",
+      "selskap": "Haugaland Caravan AS (Kroken Haugaland)",
+      "sok": "HAUGALAND CARAVAN AS",
+      "antall": 17,
+      "enhet": "ansatte",
+      "omfang": "Rogaland: forhandleren av bobiler og campingvogner er konkurs; E24 oppgir at alle 14 ansatte er sagt opp",
+      "status": "vedtatt",
+      "dato": "2026-12-10",
+      "sektor": "Varehandel / bobil og caravan",
+      "oppsummering": "Haugaland Caravan AS, kjent som Kroken Haugaland, er konkurs etter å ha meldt oppbud, melder E24 10. desember 2026. Bostyreren opplyser at selskapet hadde 14 ansatte, og at alle er sagt opp. Selskapet ble rammet av svakere salg av bobiler og campingvogner, og daglig leder peker på høye renter, dyrere drivstoff og et høyere prisnivå. Gjelden er 7,9 millioner kroner.",
+      "kilder": [
+        "https://e24.no/naeringsliv/i/z0gpPq/bobilkonkurs-etter-31-aar-dyrere-for-folk",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/974273888"
+      ],
+      "orgnr": "974273888",
+      "brreg_navn": "HAUGALAND CARAVAN AS",
+      "kommentar": "Uenighet i kildene: Brreg viser 17 registrerte ansatte, mens bostyreren ifølge E24 oppgir 14 ansatte, alle oppsagt. Brreg-tallet er brukt i antall-feltet. Avviket kan skyldes forskjell mellom sist registrerte bemanning og bemanningen på konkurstidspunktet, men årsaken er ikke bekreftet. Dato er E24s publiseringsdato, omregnet til 10.12.26 norsk tid; konkurs registrert i Brreg 03.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Haugaland%20Caravan%20AS"
     },
     {
       "id": "oslo-universitetssykehus-2026-12",
@@ -703,6 +847,26 @@
       "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Apotek%201"
     },
     {
+      "id": "norsk-solkraft-2026-12",
+      "selskap": "Norsk Solkraft AS (Tonstad, Sirdal)",
+      "sok": "NORSK SOLKRAFT AS",
+      "antall": 8,
+      "enhet": "ansatte",
+      "omfang": "Tonstad i Sirdal: leverandøren og utbyggeren av solcelleanlegg er konkurs",
+      "status": "vedtatt",
+      "dato": "2026-12-08",
+      "sektor": "Energi / solkraft",
+      "oppsummering": "Sør-Rogaland tingrett åpnet konkurs i Norsk Solkraft AS på Tonstad etter at selskapet begjærte oppbud, melder Nettavisen 8. desember 2026. Selskapet ble etablert i 2023 og leverte og bygget solcelleanlegg. Nettavisen skriver under overskriften «Rammer ni ansatte» at ni ansatte var registrert for selskapet i Brønnøysundregistrene.",
+      "kilder": [
+        "https://www.nettavisen.no/okonomi/norsk-solkraft-as-er-konkurs/s/80-95-319937",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/932041529"
+      ],
+      "orgnr": "932041529",
+      "brreg_navn": "NORSK SOLKRAFT AS",
+      "kommentar": "Uenighet i kildene: Brreg viser nå 8 registrerte ansatte, mens Nettavisen 8.12.26 viste til 9 ansatte registrert i Brreg. Det nåværende Brreg-tallet er brukt i antall-feltet. Avviket kan skyldes at registeret er endret etter publiseringen, men dette er ikke bekreftet. Brreg har registrert konkurs 07.12.26. Dato er satt til publiseringsdatoen 08.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Norsk%20Solkraft%20AS"
+    },
+    {
       "id": "viknes-2026-12",
       "selskap": "Viknes Båt og Service AS (Askøy)",
       "sok": "VIKNES BÅT OG SERVICE AS",
@@ -786,6 +950,26 @@
       "kommentar": "Antall «rundt 20» permitterte fra Avisen Agder 07.12.26; Lister24 skriver 20. Tidligere (02.11.26) var permitteringer bare varslet som mulige. Beslutningen ble gitt på allmøte mandag 7. desember. Brreg oppgir 248 ansatte ved underenheten Eramet Norway AS avd. Kvinesdal, ikke antall berørte.",
       "orgnr": "980518647",
       "brreg_navn": "ERAMET NORWAY AS"
+    },
+    {
+      "id": "taran-2026-12",
+      "selskap": "Taran AS (Oslo)",
+      "sok": "TARAN AS",
+      "antall": null,
+      "enhet": "ansatte",
+      "omfang": "Oslo: teater- og musikalprodusenten har begjært oppbud og avsluttet musikalproduksjonen",
+      "status": "gjennomført",
+      "dato": "2026-12-04",
+      "sektor": "Kultur / scenekunst",
+      "oppsummering": "Underholdningsselskapet Taran AS har bedt tingretten om å åpne konkurs, melder Fremover 4. desember 2026 med henvisning til Dagbladet. Minst én ansatt mistet jobben, og selskapet sendte en melding til de ansatte. Alle gjenværende forestillinger av musikalen «Chicago The Musical» ble avlyst.",
+      "kilder": [
+        "https://www.fremover.no/mister-jobben-etter-konkurs/s/80-17-37836",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/988791369"
+      ],
+      "orgnr": "988791369",
+      "brreg_navn": "TARAN AS",
+      "kommentar": "Kilden oppgir ikke hvor mange ansatte som mistet jobben, og Brreg har ikke registrert noe antall ansatte. Antall er derfor ikke oppgitt. Fremover publiserte saken 04.12.26; Brreg har registrert konkurs 07.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Taran%20AS"
     },
     {
       "id": "andersen-mek-verksted-2026-12",
