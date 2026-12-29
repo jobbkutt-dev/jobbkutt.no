@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-26T11:55",
- "filter": "antallAnsatte >= 10, dato >= 2026-06-29",
+ "oppdatert": "2026-12-29T08:56",
+ "filter": "antallAnsatte >= 10, dato >= 2026-07-02",
  "enheter": [
+  {
+   "orgnr": "823126492",
+   "navn": "SARAY GRØNLAND AS",
+   "type": "konkurs",
+   "dato": "2026-12-28",
+   "antallAnsatte": 33,
+   "bransje": "Drift av restauranter",
+   "naeringskode": "56.110",
+   "kommune": "OSLO",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/823126492"
+  },
   {
    "orgnr": "933175456",
    "navn": "RJ BYGG AS",
