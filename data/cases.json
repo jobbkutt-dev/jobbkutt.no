@@ -1,6 +1,89 @@
 {
-  "oppdatert": "2026-12-29T14:55:23+01:00",
+  "oppdatert": "2026-12-30T14:55:10+01:00",
   "saker": [
+    {
+      "id": "litnor-bygg-alesund-2026-12",
+      "selskap": "Litnor Bygg AS (2By Bygg AS, Ålesund)",
+      "sok": "2BY BYGG AS",
+      "antall": 10,
+      "enhet": "ansatte",
+      "omfang": "Ålesund: byggefirmaet Litnor Bygg AS, nå 2By Bygg AS, er konkurs med ti ansatte",
+      "status": "vedtatt",
+      "dato": "2026-12-30",
+      "sektor": "Bygg og anlegg",
+      "oppsummering": "Byggefirmaet Litnor Bygg AS i Ålesund er konkurs etter at selskapet meldte oppbud, melder Sunnmørsposten 30. desember. Avisen oppgir at firmaet hadde ti ansatte.",
+      "kilder": [
+        "https://www.smp.no/naeringsliv/n/8PBgjd/byggfirma-med-ti-tilsette-er-konkurs",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/923700617",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/939183167"
+      ],
+      "orgnr": "923700617",
+      "brreg_navn": "2BY BYGG AS",
+      "kommentar": "Både Sunnmørsposten og Brønnøysundregistrene oppgir 10 ansatte. Ifølge Brreg endret selskapet navn fra LITNOR BYGG AS til 2BY BYGG AS 30.12.26. Konkursboet 2BY BYGG AS KONKURSBO (orgnr 939183167) ble registrert samme dag; hovedenheten var ved kontroll ikke markert med konkursflagg i Brreg. Avisen skriver ikke at de enkelte ansatte allerede er sagt opp. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 30.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Litnor%20Bygg%20AS"
+    },
+    {
+      "id": "amtedal-hansen-kristiansand-2026-12",
+      "selskap": "Amtedal & Hansen Arkitektkontor AS (Kristiansand)",
+      "sok": "AMTEDAL & HANSEN ARKITEKTKONTOR AS",
+      "antall": null,
+      "enhet": "ansatte",
+      "omfang": "Kristiansand: arkitektkontoret er konkurs etter 26 år; antall berørte ansatte er ikke oppgitt",
+      "status": "vedtatt",
+      "dato": "2026-12-30",
+      "sektor": "Rådgivning / arkitektur",
+      "oppsummering": "Amtedal & Hansen Arkitektkontor AS i Kristiansand er konkurs etter 26 års virksomhet, melder Avisen Kristiansand (KRS) 30. desember. Selskapet begjærte oppbud samme dag etter et kraftig fall i omsetningen.",
+      "kilder": [
+        "https://www.krs.no/lokalt-arkitektkontor-konkurs-etter-26-ar/s/80-157-92482",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/982193664",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/939182977"
+      ],
+      "orgnr": "982193664",
+      "brreg_navn": "AMTEDAL & HANSEN ARKITEKTKONTOR AS",
+      "kommentar": "Den tilgjengelige delen av nyhetssaken oppgir ikke antall berørte ansatte, og Brreg har ikke offentliggjort noe antall ansatte for selskapet. Antall er derfor ikke oppgitt. Konkursboet AMTEDAL & HANSEN ARKITEKTKONTOR AS KONKURSBO (orgnr 939182977) ble registrert 30.12.26; hovedenheten var ved kontroll ikke markert med konkursflagg i Brreg. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 30.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Amtedal%20%26%20Hansen%20Arkitektkontor%20AS"
+    },
+    {
+      "id": "tunnellboring-utne-2026-12",
+      "selskap": "Tunnellboring AS (Utne, Ullensvang)",
+      "sok": "TUNNELLBORING AS",
+      "antall": 7,
+      "enhet": "ansatte",
+      "omfang": "Utne i Hardanger: bemanningsselskap knyttet til TBM & Anlegg er slått konkurs",
+      "status": "vedtatt",
+      "dato": "2026-12-30",
+      "sektor": "Bygg og anlegg / bemanning",
+      "oppsummering": "Bemanningsselskapet Tunnellboring i Hardanger er konkurs etter at det mistet hele driftsgrunnlaget da det tilknyttede entreprenørselskapet TBM & Anlegg gikk konkurs tidligere i desember, melder Byggeindustrien 30. desember. Brønnøysundregistrene har registrert konkurs i Tunnellboring AS 29. desember.",
+      "kilder": [
+        "https://www.bygg.no/konkurs-tunnel-vestland/konkursen-i-tbm-anlegg-felte-nok-et-selskap/2986321",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/934792416"
+      ],
+      "orgnr": "934792416",
+      "brreg_navn": "TUNNELLBORING AS",
+      "kommentar": "Antall er 7 sist registrerte ansatte i Brreg; den åpne delen av nyhetssaken oppgir ikke antall berørte. Byggeindustrien skriver «Tunnelboring AS» med én l; Brregs registrerte navn er TUNNELLBORING AS i Utne i Ullensvang. Eget selskap, ikke samme juridiske enhet som TBM & Anlegg AS. Under terskelen på 10 ansatte for konkurslisten fra Brreg. Saken er bak betalingsmur; innholdet er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 30.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tunnellboring%20AS"
+    },
+    {
+      "id": "coop-prix-sverresborg-2026-12",
+      "selskap": "Coop Midt-Norge SA (Coop Prix Sverresborg, Trondheim)",
+      "sok": "COOP MIDT-NORGE SA",
+      "antall": 8,
+      "enhet": "ansatte",
+      "omfang": "Trondheim: Coop Prix i Gamle Oslovei på Sverresborg stenger 31. desember; alle åtte ansatte har fått tilbud om nye oppgaver i andre butikker",
+      "status": "vedtatt",
+      "dato": "2026-12-28",
+      "sektor": "Varehandel / dagligvare",
+      "oppsummering": "Coop Midt-Norge legger ned Coop Prix på Sverresborg i Trondheim, og siste åpningsdag er 31. desember, meldte MN24 28. desember, gjengitt av Nidaros samme dag. Butikken har hatt fallende omsetning over tid. Alle de åtte ansatte er tilbudt nye oppgaver i andre butikker.",
+      "kilder": [
+        "https://www.mn24.no/nyheter/n/dJmWRO/legger-ned-dagligvarebutikk-i-trondheim",
+        "https://www.nidaros.no/legger-ned-dagligvarebutikken-i-bydelen/s/80-113-70972",
+        "https://virksomhet.brreg.no/nb/oppslag/enheter/938786054"
+      ],
+      "orgnr": "938786054",
+      "brreg_navn": "COOP MIDT-NORGE SA",
+      "kommentar": "Gjelder bare butikken Coop Prix Sverresborg (underenhet orgnr 973176692). Både Coop Midt-Norge og Brreg oppgir 8 ansatte ved butikken. Brreg er ikke brukt for hovedenhetens samlede antall ansatte. Alle åtte har fått tilbud om nye oppgaver ved andre butikker, så tallet er ikke åtte bekreftede oppsigelser. MN24-saken er bak betalingsmur; detaljene er hentet fra Nidaros, som gjengir MN24. Egen juridisk enhet, atskilt fra eksisterende saker om Coop Norge SA. Dato er satt til første publiseringsdato 28.12.26.",
+      "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Coop%20Midt-Norge%20SA"
+    },
     {
       "id": "new-asia-farsund-2026-12",
       "selskap": "New Asia AS (Farsund)",
