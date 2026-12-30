@@ -1,7 +1,29 @@
 {
- "oppdatert": "2026-12-29T08:56",
- "filter": "antallAnsatte >= 10, dato >= 2026-07-02",
+ "oppdatert": "2026-12-30T08:51",
+ "filter": "antallAnsatte >= 10, dato >= 2026-07-03",
  "enheter": [
+  {
+   "orgnr": "924782528",
+   "navn": "WELLSTRØM AS",
+   "type": "konkurs",
+   "dato": "2026-12-29",
+   "antallAnsatte": 11,
+   "bransje": "Forskning og eksperimentell utvikling innenfor naturvitenskap og teknikk",
+   "naeringskode": "72.100",
+   "kommune": "SOLA",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/924782528"
+  },
+  {
+   "orgnr": "931925679",
+   "navn": "KORSDALEN BARNEHAGE AVDELING HAGADALEN AS",
+   "type": "konkurs",
+   "dato": "2026-12-28",
+   "antallAnsatte": 29,
+   "bransje": "Førskoleundervisning og drift av barnehager",
+   "naeringskode": "85.100",
+   "kommune": "NES",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/931925679"
+  },
   {
    "orgnr": "823126492",
    "navn": "SARAY GRØNLAND AS",
