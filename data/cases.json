@@ -1,6 +1,45 @@
 {
- "oppdatert": "2026-12-31T08:56:24+01:00",
+ "oppdatert": "2026-12-31T11:54:02+01:00",
  "saker": [
+  {
+   "id": "buksekroken-porsgrunn-2026-12",
+   "selskap": "Buksekroken (Porsgrunn)",
+   "sok": null,
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Porsgrunn sentrum: klesbutikken Buksekroken stenger for godt; siste dag i opphørssalget er 31. desember",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Varehandel / klær",
+   "oppsummering": "Klesbutikken Buksekroken i Porsgrunn sentrum stenger for godt etter et opphørssalg med siste dag 31. desember, melder Telemarksavisa samme dag.",
+   "kilder": [
+    "https://www.ta.no/buksekroken-legger-ned-i-porsgrunn-men-rolf-nilsen-gir-seg-ikke-jeg-er-bare-87-ar/s/80-50-122119"
+   ],
+   "kommentar": "Den tilgjengelige delen av nyhetssaken oppgir ikke antall berørte ansatte eller hvilken juridisk enhet som driver butikken. Organisasjonsnummer er derfor ikke satt. Betalingsmur; detaljene er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 31.12.26.",
+   "orgnr": null,
+   "brreg_navn": null,
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Buksekroken"
+  },
+  {
+   "id": "international-barents-secretariat-kirkenes-2026-12",
+   "selskap": "International Barents Secretariat (Kirkenes)",
+   "sok": "INTERNATIONAL BARENTS SECRETARIAT",
+   "antall": 3,
+   "enhet": "ansatte",
+   "omfang": "Kirkenes: Det internasjonale Barentssekretariatet, med tre ansatte, avslutter ordinær drift 31. desember 2026",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Offentlig forvaltning / internasjonalt samarbeid",
+   "oppsummering": "Det internasjonale Barentssekretariatet i Kirkenes avslutter den ordinære driften 31. desember 2026, etter at Barentsrådet 9. desember vedtok å legge det ned, melder NRK 31. desember. Sekretariatet har tre ansatte. Enkelte administrative oppgaver skal fortsette i noen måneder, mens flere prosjekter i nord videreføres.",
+   "kilder": [
+    "https://www.nrk.no/artikkel/etter-19-ar-avvikles-knutepunkt-det-er-utrolig-trist-1537277",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/992910801"
+   ],
+   "kommentar": "Antall er de tre ansatte NRK oppgir at sekretariatet har; Brreg offentliggjør ikke noe antall ansatte. NRK oppgir ikke hvor mange som er sagt opp. Må ikke forveksles med det norske interkommunale selskapet Barentssekretariatet IKS. Dato er satt til publiseringsdatoen 31.12.26.",
+   "orgnr": "992910801",
+   "brreg_navn": "INTERNATIONAL BARENTS SECRETARIAT",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=International%20Barents%20Secretariat"
+  },
   {
    "id": "oyster-thermal-raufoss-2026-12",
    "selskap": "Oyster Thermal AS (fabrikken på Raufoss)",
@@ -40,6 +79,26 @@
    "brreg_navn": "BESTSELLER STORES NORWAY AS",
    "kommentar": "Gjelder bare butikken JACK & JONES PORSGRUNN - DOWN TOWN 89588 (underenhet orgnr 983884245), som hører under Bestseller Stores Norway AS. Brreg oppgir 654 ansatte i hovedenheten totalt; verken det tallet eller noe annet tall sier hvor mange ansatte ved denne butikken som berøres. Betalingsmur; detaljene er hentet fra overskrift og ingress.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bestseller%20Stores%20Norway%20AS"
+  },
+  {
+   "id": "dekkgarasjen-hustadvika-2026-12",
+   "selskap": "Dekkgarasjen AS (Hustadvika)",
+   "sok": "DEKKGARASJEN AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Hustadvika: selskapet er konkurs etter selv å ha begjært oppbud; antall berørte ansatte er ikke oppgitt",
+   "status": "vedtatt",
+   "dato": "2026-12-30",
+   "sektor": "Bil / verksted",
+   "oppsummering": "Dekkgarasjen AS i Hustadvika er konkurs etter at styret selv begjærte selskapet konkurs, melder Romsdals Budstikke 30. desember. Konkursen er registrert i Brønnøysundregistrene samme dag.",
+   "kilder": [
+    "https://www.rbnett.no/naeringsliv/n/pMpzwo/hustadvika-selskap-konkurs",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/918843078"
+   ],
+   "kommentar": "Verken den tilgjengelige delen av nyhetssaken eller Brreg oppgir antall ansatte. Antall er derfor ikke oppgitt. Betalingsmur; detaljene er hentet fra overskrift, ingress og et offentlig sammendrag. Dato er konkursdatoen i Brreg.",
+   "orgnr": "918843078",
+   "brreg_navn": "DEKKGARASJEN AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Dekkgarasjen%20AS"
   },
   {
    "id": "litnor-bygg-alesund-2026-12",
@@ -163,6 +222,26 @@
    "brreg_navn": null,
    "kommentar": "De tilgjengelige nyhetstekstene navngir ikke den juridiske enheten og oppgir ikke antall ansatte. Organisasjonsnummer er derfor ikke satt. Betalingsmur; detaljene er hentet fra overskrifter og ingresser. Dato er satt til 30.12.26, da avisene meldte om konkursen.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Jafs"
+  },
+  {
+   "id": "optimal-bygg-vestnes-2026-12",
+   "selskap": "Optimal Bygg AS (Vestnes)",
+   "sok": "OPTIMAL BYGG AS",
+   "antall": 1,
+   "enhet": "ansatte",
+   "omfang": "Vestnes: byggefirmaet er konkurs; avisen oppgir at selskapet hadde én ansatt",
+   "status": "vedtatt",
+   "dato": "2026-12-29",
+   "sektor": "Bygg og anlegg",
+   "oppsummering": "Byggefirmaet Optimal Bygg AS i Vestnes er konkurs, melder Romsdals Budstikke 30. desember. Ifølge avisen hadde selskapet én ansatt. Konkursen ble åpnet 29. desember.",
+   "kilder": [
+    "https://www.rbnett.no/naeringsliv/n/oM65rg/byggfirma-i-vestnes-konkurs",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/930157082"
+   ],
+   "kommentar": "Antall er den ene ansatte Romsdals Budstikke oppgir. Brreg offentliggjør ikke noe antall ansatte for selskapet. Avisen oppgir ikke særskilt om den ansatte er sagt opp. Betalingsmur; detaljene er hentet fra overskrift, ingress og et offentlig sammendrag. Dato er konkursdatoen i Brreg.",
+   "orgnr": "930157082",
+   "brreg_navn": "OPTIMAL BYGG AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Optimal%20Bygg%20AS"
   },
   {
    "id": "wellstrom-sola-2026-12",
@@ -365,6 +444,27 @@
    "brreg_navn": "DSV ROAD AS",
    "kommentar": "Antall 4 ansatte fra ingressen i Sandefjords Blad 23.12.26 (betalingsmur; overskrift, ingress og bildetekst). Permitteringene er varslet. Brreg oppgir 1134 ansatte i DSV ROAD AS totalt, ikke antall berørte; underenheten DSV ROAD AS AVD SANDEFJORD SPEDISJON har 36 ansatte. Orgnr er hovedenheten DSV ROAD AS.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=DSV%20Road%20AS"
+  },
+  {
+   "id": "waez-broderi-tynset-2026-12",
+   "selskap": "Waez Broderi AS (Tynset)",
+   "sok": "WAEZ BRODERI AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Tynset: broderiselskapet er konkurs; antall berørte ansatte er ikke oppgitt",
+   "status": "vedtatt",
+   "dato": "2026-12-22",
+   "sektor": "Industri / tekstil",
+   "oppsummering": "Waez Broderi AS på Tynset er konkurs kort tid etter at Waez Tekstil AS gikk konkurs, meldte Arbeidets Rett 23. desember. Konkursen er registrert i Brønnøysundregistrene 22. desember. Tynsetingen omtalte også konkursen 31. desember.",
+   "kilder": [
+    "https://www.retten.no/det-ble-omtalt-som-et-lite-industrieventyr-pa-tynset-na-har-to-selskaper-lidd-samme-skjebne/s/80-44-47551",
+    "https://www.tynsetingen.no/2026/nyheter/naeringsliv/kaster-kortene-ogsa-for-broderivirksomheten/",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/831073772"
+   ],
+   "kommentar": "Verken de tilgjengelige delene av nyhetssakene eller Brreg oppgir antall ansatte for Waez Broderi AS. De 30 registrerte ansatte i det separate selskapet Waez Tekstil AS er ikke tatt med. Betalingsmur; detaljene er hentet fra overskrifter, ingress, emneknagger og Brreg. Dato er konkursdatoen i Brreg.",
+   "orgnr": "831073772",
+   "brreg_navn": "WAEZ BRODERI AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Waez%20Broderi%20AS"
   },
   {
    "id": "trondergranitt-storen-2026-12",
@@ -790,6 +890,48 @@
    "orgnr": "952335863",
    "kommentar": "Antall berørte er ikke oppgitt; kildene skriver at beslutningen «får konsekvenser for mange dyktige medarbeidere» (Bilbransje24 16.12.26). Brreg oppgir 337 ansatte i Birger N Haug AS totalt. Hovedkontoret ligger på samme adresse (Johan Follestads vei 15), og underenhetene der (avd. salg Røyken 31 ansatte, avd. verksted Røyken 39 ansatte) omfatter trolig mer enn klargjøringsanlegget og outleten; Brreg-tallene er derfor ikke brukt som antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Birger%20N.%20Haug%20AS"
+  },
+  {
+   "id": "hell-catering-stjordal-2026-12",
+   "selskap": "Hell Catering AS (Stjørdal)",
+   "sok": "HELL CATERING AS",
+   "antall": 12,
+   "enhet": "ansatte",
+   "omfang": "Stjørdal: cateringselskapet er konkurs og har stengt; 12 ansatte registrert i Brreg",
+   "status": "gjennomført",
+   "dato": "2026-12-15",
+   "sektor": "Servering / catering",
+   "oppsummering": "Hell Catering i Stjørdal stengte dørene tidligere i desember etter konkursen, melder Bladet og MN24 30. desember. Konkursen er registrert i Brønnøysundregistrene 15. desember.",
+   "kilder": [
+    "https://www.mn24.no/bladet/n/yz7Pgg/turid-aapner-opp-etter-konkursen-jeg-har-mistet-babyen-min",
+    "https://www.bladet.no/naeringsliv/mn24/n/53nXo1/turid-aapner-opp-etter-konkursen-jeg-har-mistet-babyen-min",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/915198503"
+   ],
+   "kommentar": "Antall er 12 ansatte registrert i Brreg. Den tilgjengelige delen av nyhetssaken oppgir ikke eget antall, og tallet er ikke bekreftet som antall oppsigelser. Betalingsmur; detaljene er hentet fra overskrifter og ingresser. Dato er konkursdatoen i Brreg.",
+   "orgnr": "915198503",
+   "brreg_navn": "HELL CATERING AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Hell%20Catering%20AS"
+  },
+  {
+   "id": "opp-klinikken-skoyen-2026-12",
+   "selskap": "Opp Klinikken AS (Skøyen, Oslo)",
+   "sok": "OPP KLINIKKEN AS",
+   "antall": 7,
+   "enhet": "ansatte",
+   "omfang": "Skøyen i Oslo: klinikken er lagt ned etter konkurs; 7 ansatte registrert i Opp Klinikken AS",
+   "status": "gjennomført",
+   "dato": "2026-12-15",
+   "sektor": "Helse",
+   "oppsummering": "Oppklinikken er slått konkurs, og klinikken på Skøyen i Oslo er lagt ned, meldte DN 23. desember. På Finnskogen tilbys det fortsatt oksygenbehandling gjennom et nytt selskap. Akersposten skrev 28. desember at konkursen gjelder gjeld på over 7 millioner kroner.",
+   "kilder": [
+    "https://www.dn.no/marked/konkurs/oppklinikken-slatt-konkurs/2-1-2092101",
+    "https://www.akersposten.no/folk-strommet-til-klinikken-na-er-de-slatt-konkurs-med-over-7-millioner-i-gjeld/s/80-142-54450",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/918663290"
+   ],
+   "kommentar": "Antall er 7 ansatte registrert i Brreg for Opp Klinikken AS, som har forretningsadresse i Engebrets vei 5 på Skøyen. Tallet er ikke bekreftet som antall oppsigelser og omfatter ikke tilknyttede selskaper som også er konkurs. Betalingsmur; detaljene er hentet fra overskrifter og ingresser. Dato er konkursdatoen i Brreg for Opp Klinikken AS.",
+   "orgnr": "918663290",
+   "brreg_navn": "OPP KLINIKKEN AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Opp%20Klinikken%20AS"
   },
   {
    "id": "trondelag-politidistrikt-2026-12",
