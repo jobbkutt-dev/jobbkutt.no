@@ -1,7 +1,18 @@
 {
- "oppdatert": "2026-12-30T14:48",
- "filter": "antallAnsatte >= 10, dato >= 2026-07-03",
+ "oppdatert": "2026-12-31T08:49",
+ "filter": "antallAnsatte >= 10, dato >= 2026-07-04",
  "enheter": [
+  {
+   "orgnr": "923700617",
+   "navn": "2BY BYGG AS",
+   "type": "konkurs",
+   "dato": "2026-12-30",
+   "antallAnsatte": 10,
+   "bransje": "Oppføring av bygninger",
+   "naeringskode": "41.000",
+   "kommune": "ÅLESUND",
+   "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/923700617"
+  },
   {
    "orgnr": "924782528",
    "navn": "WELLSTRØM AS",
@@ -26,7 +37,7 @@
   },
   {
    "orgnr": "823126492",
-   "navn": "SARAY GRØNLAND AS",
+   "navn": "SK GRILL AS",
    "type": "konkurs",
    "dato": "2026-12-28",
    "antallAnsatte": 33,
