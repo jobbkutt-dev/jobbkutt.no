@@ -1,6 +1,27 @@
 {
- "oppdatert": "2026-12-31T11:54:02+01:00",
+ "oppdatert": "2026-12-31T14:54:17+01:00",
  "saker": [
+  {
+   "id": "briskeby-restaurantdrift-michaels-oslo-2026-12",
+   "selskap": "Briskeby Restaurantdrift AS (Michaels, Oslo)",
+   "sok": "BRISKEBY RESTAURANTDRIFT AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Oslo: restauranten og utestedet Michaels på Briskeby stenger for godt etter sju år; siste åpningsdag er 31. desember 2026",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Restauranten og utestedet Michaels på Briskeby i Oslo stenger for godt etter nyttårsaften 2026, melder Avisa Oslo 31. desember. Styret i Briskeby Restaurantdrift AS besluttet å avslutte driften, noe Sol skrev om i september. Selskapet begrunnet beslutningen med at strengere åpningstider i bydel Frogner gjorde videre drift økonomisk lite bærekraftig.",
+   "kilder": [
+    "https://www.ao.no/det-har-stormet-rundt-utestedet-i-dag-stenger-de-dorene-for-godt/f/80-128-126776",
+    "https://sol.no/nyheter/stenger-dorene-etter-sju-ar/85185463",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/822890792"
+   ],
+   "kommentar": "Nedleggelsen ble først meldt i september 2026. Dato er satt til 31.12.26, da Avisa Oslo omtalte den siste åpningsdagen. De tilgjengelige nyhetstekstene oppgir ikke hvor mange ansatte som mister jobben, og antall er derfor ikke satt. Brreg registrerer 59 ansatte i selskapet; dette er selskapets registrerte ansatte, ikke et bekreftet antall oppsigelser. Bare ingressen i Avisa Oslo var tilgjengelig.",
+   "orgnr": "822890792",
+   "brreg_navn": "BRISKEBY RESTAURANTDRIFT AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Briskeby%20Restaurantdrift%20AS"
+  },
   {
    "id": "buksekroken-porsgrunn-2026-12",
    "selskap": "Buksekroken (Porsgrunn)",
@@ -79,6 +100,27 @@
    "brreg_navn": "BESTSELLER STORES NORWAY AS",
    "kommentar": "Gjelder bare butikken JACK & JONES PORSGRUNN - DOWN TOWN 89588 (underenhet orgnr 983884245), som hører under Bestseller Stores Norway AS. Brreg oppgir 654 ansatte i hovedenheten totalt; verken det tallet eller noe annet tall sier hvor mange ansatte ved denne butikken som berøres. Betalingsmur; detaljene er hentet fra overskrift og ingress.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bestseller%20Stores%20Norway%20AS"
+  },
+  {
+   "id": "blender-kok-down-town-porsgrunn-2026-12",
+   "selskap": "Blender AS (KOK Kjøkken og kaffe, Down Town, Porsgrunn)",
+   "sok": "BLENDER AS",
+   "antall": 12,
+   "enhet": "ansatte",
+   "omfang": "Porsgrunn: kaféen KOK – Kjøkken og kaffe på Down Town stenger for godt 31. desember 2026 og berører tolv ansatte",
+   "status": "vedtatt",
+   "dato": "2026-12-30",
+   "sektor": "Servering / kafé",
+   "oppsummering": "Kaféen KOK – Kjøkken og kaffe på kjøpesenteret Down Town i Porsgrunn stenger for godt på nyttårsaften 2026, og stengingen berører tolv ansatte, melder Telemarksavisa 30. desember. Leiekontrakten blir ikke fornyet fordi senterledelsen og konsernet ikke ble enige om en ny avtale. Porsgrunns Dagblad skrev 31. desember at en ny aktør skal overta lokalene.",
+   "kilder": [
+    "https://www.ta.no/kok-pa-down-town-i-porsgrunn-stenger-for-godt-pa-nyttarsaften/s/80-50-121933",
+    "https://www.pd.no/flere-legger-ned-i-sentrum/s/80-40-43332",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/884388732"
+   ],
+   "kommentar": "Gjelder bare kaféen KJØKKEN & KAFFE AVD 1376 DOWN TOWN (underenhet orgnr 994981471), som hører under Blender AS. Telemarksavisa oppgir tolv ansatte, og Brreg registrerer også tolv ved denne underenheten. Ifølge Telemarksavisa hadde daglig leder på publiseringstidspunktet kjennskap til fire av de tolv som allerede hadde fått ny jobb. Dato er satt til publiseringsdatoen for Telemarksavisa, 30.12.26.",
+   "orgnr": "884388732",
+   "brreg_navn": "BLENDER AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Blender%20AS"
   },
   {
    "id": "dekkgarasjen-hustadvika-2026-12",
