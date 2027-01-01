@@ -1,6 +1,68 @@
 {
- "oppdatert": "2026-12-31T14:54:17+01:00",
+ "oppdatert": "2027-01-01T08:58:25+01:00",
  "saker": [
+  {
+   "id": "fifty-50-libra-orland-2026-12",
+   "selskap": "FIFTY/50 AS (Fifty/50, Libra, Brekstad)",
+   "sok": "FIFTY/50 AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Ørland: Fifty/50-butikken på Libra-senteret legges ned på nyåret 2027",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Varehandel / klær",
+   "oppsummering": "Fifty/50 legger ned butikken på Libra-senteret i Brekstad på nyåret, melder Fosna-Folket 31. desember. Familien har drevet to butikker på senteret, og det er én av disse som stenger.",
+   "kilder": [
+    "https://www.fosna-folket.no/naeringsliv/mn24/n/EbwO5a/legger-ned-en-av-butikkene-utrolig-takknemlige",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/983366023"
+   ],
+   "kommentar": "Gjelder bare Fifty/50-butikken på Libra. Den tilgjengelige delen av nyhetssaken oppgir ikke hvor mange ansatte som berøres. Brreg registrerer 8 ansatte i FIFTY/50 AS totalt; dette tallet er ikke brukt som antall berørte. Betalingsmur; detaljene er hentet fra overskrift, ingress og åpen omtale. Dato er satt til publiseringsdatoen 31.12.26.",
+   "orgnr": "983366023",
+   "brreg_navn": "FIFTY/50 AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=FIFTY%2F50%20AS"
+  },
+  {
+   "id": "taco-madre-vagsbygd-2026-12",
+   "selskap": "Taco Madre AS (Vågsbygd, Kristiansand)",
+   "sok": "TACO MADRE AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Vågsbygd i Kristiansand: matvognen Taco Madre stenger for godt etter et halvt år",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Den meksikanske matvognen Taco Madre i Vågsbygd i Kristiansand legger ned etter et halvt års drift, melder Fædrelandsvennen og KRS – Avisen Kristiansand 31. desember. Ifølge KRS ble omsetningen halvert etter at vognen flyttet.",
+   "kilder": [
+    "https://www.fvn.no/kultur/s/7P5bnV/legger-ned-etter-et-halvt-aar",
+    "https://www.krs.no/taco-madre-i-vagsbygd-stenger-salget-ble-halvert/s/80-157-92731",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/937715765"
+   ],
+   "kommentar": "De tilgjengelige nyhetstekstene oppgir ikke hvor mange ansatte som mister jobben, og antall er derfor ikke satt. Brreg registrerer 6 ansatte i TACO MADRE AS; dette er ikke et bekreftet antall oppsigelser. Fædrelandsvennen skriver at to personer driver matvognen sammen. Betalingsmur; detaljene er hentet fra overskrifter, ingresser og åpne utdrag. Dato er satt til publiseringsdatoen 31.12.26.",
+   "orgnr": "937715765",
+   "brreg_navn": "TACO MADRE AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Taco%20Madre%20AS"
+  },
+  {
+   "id": "sk-grill-saray-gronland-2026-12",
+   "selskap": "SK GRILL AS (Saray Grønland, Oslo)",
+   "sok": "SK GRILL AS",
+   "antall": 33,
+   "enhet": "ansatte",
+   "omfang": "Oslo: restauranten Saray på Grønland er konkurs; 33 ansatte registrert i Brreg",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Restauranten Saray på Grønland i Oslo er konkurs, melder Avisa Oslo 31. desember. Brønnøysundregistrene har registrert konkurs 28. desember i selskapet, som tidligere het Saray Grønland AS og nå heter SK GRILL AS.",
+   "kilder": [
+    "https://www.ao.no/gronland-restauranten-saray-i-oslo-er-konkurs/s/80-128-127103",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/823126492",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/939173609"
+   ],
+   "kommentar": "Antall er 33 sist registrerte ansatte i Brreg, ikke et bekreftet antall oppsigelser. Den tilgjengelige delen av nyhetssaken oppgir ikke eget antall. Selskapet SK GRILL AS het SARAY GRØNLAND AS fram til 30.12.26 ifølge Brreg. Konkursboet har orgnr 939173609. Konkursen står også i konkurslisten fra Brreg. Betalingsmur; detaljene fra avisen er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 31.12.26.",
+   "orgnr": "823126492",
+   "brreg_navn": "SK GRILL AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=SK%20GRILL%20AS"
+  },
   {
    "id": "briskeby-restaurantdrift-michaels-oslo-2026-12",
    "selskap": "Briskeby Restaurantdrift AS (Michaels, Oslo)",
@@ -100,6 +162,27 @@
    "brreg_navn": "BESTSELLER STORES NORWAY AS",
    "kommentar": "Gjelder bare butikken JACK & JONES PORSGRUNN - DOWN TOWN 89588 (underenhet orgnr 983884245), som hører under Bestseller Stores Norway AS. Brreg oppgir 654 ansatte i hovedenheten totalt; verken det tallet eller noe annet tall sier hvor mange ansatte ved denne butikken som berøres. Betalingsmur; detaljene er hentet fra overskrift og ingress.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bestseller%20Stores%20Norway%20AS"
+  },
+  {
+   "id": "raffelkakuhjornet-oppdal-2026-12",
+   "selskap": "Vekst Oppdal AS (Raffelkakuhjørnet, Oppdal)",
+   "sok": "VEKST OPPDAL AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Oppdal: kafeen Raffelkakuhjørnet, med arbeidstrening, stenger etter nær fire år",
+   "status": "vedtatt",
+   "dato": "2026-12-30",
+   "sektor": "Servering / arbeidstrening",
+   "oppsummering": "Kafeen Raffelkakuhjørnet i Oppdal stenger etter nesten fire år med kafédrift og arbeidstrening, melder Opp 30. desember. Fra februar skal de samme lokalene brukes til et tilbud med pizza og vin.",
+   "kilder": [
+    "https://www.opp.no/nyheter/i/Br3Q5Q/her-faar-henrik-en-siste-vaffel-foer-doerene-stenger-trist-aa-miste-et-saant-tilbud",
+    "https://oppdal.com/opplevelser/raffelkakuhjornet/",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/976320263"
+   ],
+   "kommentar": "Gjelder bare kafeen. Den tilgjengelige delen av nyhetssaken oppgir ikke antall berørte ansatte eller deltakere i arbeidstrening. Brreg registrerer 39 ansatte i Vekst Oppdal AS totalt; dette tallet er ikke brukt. Opplysningen om at Vekst Oppdal driver kafeen, er fra en eldre omtale hos Visit Oppdal. Betalingsmur hos Opp; detaljene er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 30.12.26.",
+   "orgnr": "976320263",
+   "brreg_navn": "VEKST OPPDAL AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Vekst%20Oppdal%20AS"
   },
   {
    "id": "blender-kok-down-town-porsgrunn-2026-12",
@@ -264,6 +347,26 @@
    "brreg_navn": null,
    "kommentar": "De tilgjengelige nyhetstekstene navngir ikke den juridiske enheten og oppgir ikke antall ansatte. Organisasjonsnummer er derfor ikke satt. Betalingsmur; detaljene er hentet fra overskrifter og ingresser. Dato er satt til 30.12.26, da avisene meldte om konkursen.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Jafs"
+  },
+  {
+   "id": "musti-bogstadveien-oslo-2026-12",
+   "selskap": "Musti Norge AS (Musti Bogstadveien, Oslo)",
+   "sok": "MUSTI NORGE AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Oslo: Musti-butikken i Bogstadveien avvikles etter ti år",
+   "status": "vedtatt",
+   "dato": "2026-12-29",
+   "sektor": "Varehandel / dyreutstyr",
+   "oppsummering": "Musti avslutter etter ti år i Bogstadveien i Oslo, og lokalene skal tas i bruk av andre, melder Avisa Oslo. Saken ble publisert 29. desember og oppdatert 30. desember.",
+   "kilder": [
+    "https://www.ao.no/slutt-etter-ti-ar-for-musti-i-bogstadveien/s/80-128-124983",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/915886949"
+   ],
+   "kommentar": "Gjelder bare butikken i Bogstadveien (underenhet MUSTI BOGSTADVEIEN, orgnr 922220182). Den tilgjengelige delen av nyhetssaken oppgir ikke hvor mange ansatte som berøres, eller om de får annet arbeid i kjeden. Brreg registrerer 6 ansatte i underenheten og 759 i Musti Norge AS totalt; ingen av tallene er brukt som antall berørte. Betalingsmur; detaljene er hentet fra overskrift og ingress. Dato er satt til første publiseringsdato 29.12.26.",
+   "orgnr": "915886949",
+   "brreg_navn": "MUSTI NORGE AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Musti%20Norge%20AS"
   },
   {
    "id": "optimal-bygg-vestnes-2026-12",
