@@ -1,5 +1,5 @@
 {
- "oppdatert": "2027-01-01T11:55:28+01:00",
+ "oppdatert": "2027-01-01T14:59:52+01:00",
  "saker": [
   {
    "id": "giving-dining-langhus-2027-01",
@@ -919,6 +919,27 @@
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Glomsr%C3%B8d%20Mekanisk%20Verksted%20AS"
   },
   {
+   "id": "fauske-idrettslag-alpint-2027-01",
+   "selskap": "Fauske Idrettslag Alpint (Fauske)",
+   "sok": "FAUSKE IDRETTSLAG ALPINT",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Fauske: idrettslaget som driver snøparkanlegg er konkurs",
+   "status": "vedtatt",
+   "dato": "2026-12-17",
+   "sektor": "Idrett",
+   "oppsummering": "Fauske Idrettslag Alpint er konkurs etter at styret selv begjærte oppbud, melder Saltenposten 1. januar 2027. Salten og Lofoten tingrett avsa kjennelsen 17. desember 2026, samme dag som konkursen ble registrert i Brønnøysundregistrene.",
+   "kilder": [
+    "https://www.saltenposten.no/nyheter/fauske-idrettslag-alpint-er-konkurs/551540",
+    "https://www.an.no/fryktet-kroken-pa-dora-na-er-de-konkurs-selvfolgelig-trist/s/80-4-90211",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/988936871"
+   ],
+   "kommentar": "Verken de tilgjengelige nyhetstekstene eller Brreg oppgir antall ansatte. Konkursen er under grensen for den automatiske konkurslisten fra Brreg. Avisa Nordland omtalte oppbudet første gang 18.12.26. Dato er konkursdatoen i Brreg, 17.12.26.",
+   "orgnr": "988936871",
+   "brreg_navn": "FAUSKE IDRETTSLAG ALPINT",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Fauske%20Idrettslag%20Alpint"
+  },
+  {
    "id": "immerbygg-heggedal-2026-12",
    "selskap": "Immerbygg AS (Heggedal, Asker)",
    "sok": "IMMERBYGG AS",
@@ -959,6 +980,26 @@
    "brreg_navn": "ARENA MIDT-NORGE AS",
    "kommentar": "Antall 38 ansatte fra NTB-saken (VG/ABC Nyheter 17.12.26): samtlige 38 ansatte ved Varig Orkla Arena har fått permitteringsvarsel fra nyttår. Nidaros 17.12.26 (betalingsmur; overskrift og ingress) skriver at styret har besluttet å permittere samtlige ansatte fra 1. januar 2027. Brreg oppgir 67 ansatte i ARENA MIDT-NORGE AS totalt, ikke antall berørte. Permittering, ikke oppsigelser; utfallet avhenger av tilskuddsforhandlingene med DNT.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Arena%20Midt-Norge%20AS"
+  },
+  {
+   "id": "ecoroad-aurskog-holand-2027-01",
+   "selskap": "Ecoroad AS (Aurskog-Høland)",
+   "sok": "ECOROAD AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Aurskog-Høland: selskap som utbedrer og bygger grusveier er konkurs etter sju års drift",
+   "status": "vedtatt",
+   "dato": "2026-12-16",
+   "sektor": "Bygg og anlegg",
+   "oppsummering": "Ecoroad AS i Aurskog-Høland har meldt oppbud etter sju års drift, melder Indre Akershus Blad 1. januar 2027. Selskapet bygget, vedlikeholdt og forbedret grusveier. Brønnøysundregistrene har registrert konkurs 16. desember 2026.",
+   "kilder": [
+    "https://www.indre.no/det-er-kjedelig-a-matte-kaste-inn-handkleet-men-det-var-uunngaelig/s/80-25-80507",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/922746109"
+   ],
+   "kommentar": "Verken den tilgjengelige nyhetsteksten eller Brreg oppgir antall ansatte. Konkursen er under grensen for den automatiske konkurslisten fra Brreg. Betalingsmur; detaljene er hentet fra overskrift, ingress og åpen bildetekst. Dato er konkursdatoen i Brreg, 16.12.26.",
+   "orgnr": "922746109",
+   "brreg_navn": "ECOROAD AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Ecoroad%20AS"
   },
   {
    "id": "stor-oslo-eiendom-2026-12",
