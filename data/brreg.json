@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-31T14:51",
- "filter": "antallAnsatte >= 10, dato >= 2026-07-04",
+ "oppdatert": "2027-01-01T11:50",
+ "filter": "antallAnsatte >= 10, dato >= 2026-07-05",
  "enheter": [
   {
    "orgnr": "923700617",
@@ -1102,7 +1102,10 @@
    "naeringskode": "41.000",
    "kommune": "TRONDHEIM",
    "kilde": "https://virksomhet.brreg.no/nb/oppslag/enheter/983830196",
-   "kommentar": "Nettavisen, som viser til Nidaros, skriver at om lag 130 mister jobben: https://www.nettavisen.no/okonomi/entreprenor-konkurs-130-mister-jobben/s/80-95-212465"
+   "kommentar": "Nettavisen, som viser til Nidaros, skriver at om lag 130 mister jobben.",
+   "kilder": [
+    "https://www.nettavisen.no/okonomi/entreprenor-konkurs-130-mister-jobben/s/80-95-212465"
+   ]
   },
   {
    "orgnr": "917555818",

@@ -1,6 +1,47 @@
 {
- "oppdatert": "2027-01-01T08:58:25+01:00",
+ "oppdatert": "2027-01-01T11:55:28+01:00",
  "saker": [
+  {
+   "id": "giving-dining-langhus-2027-01",
+   "selskap": "Giving & Dining AS (Langhus, Nordre Follo)",
+   "sok": "GIVING & DINING AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Langhus (Nordre Follo): butikken Giving & Dining har stengt for godt",
+   "status": "gjennomført",
+   "dato": "2027-01-01",
+   "sektor": "Varehandel / husholdningsartikler",
+   "oppsummering": "Butikken Giving & Dining på Langhus har stengt for godt, og mange kunder besøkte butikken på den siste åpningsdagen, melder Østlandets Blad 1. januar 2027.",
+   "kilder": [
+    "https://www.oblad.no/siste-apningsdag-for-den-populare-butikken-kommer-til-a-savne-den/s/80-68-55896",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/988611387"
+   ],
+   "kommentar": "Den tilgjengelige delen av nyhetssaken oppgir ikke hvor mange ansatte som berøres, og Brreg har ikke oppgitt antall ansatte. Antall er derfor ikke satt. Betalingsmur; detaljene er hentet fra overskrift, ingress og avisens forsidetekst. Dato er satt til publiseringsdatoen 01.01.27.",
+   "orgnr": "988611387",
+   "brreg_navn": "GIVING & DINING AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Giving%20%26%20Dining%20AS"
+  },
+  {
+   "id": "steinsholt-marked-larvik-2026-12",
+   "selskap": "Steinsholt Marked (Lardal, Larvik)",
+   "sok": null,
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Steinsholt i Lardal (Larvik): lokalbutikken Steinsholt Marked legges ned etter 20 år; butikk og eiendom skal selges",
+   "status": "vedtatt",
+   "dato": "2026-12-31",
+   "sektor": "Varehandel / dagligvare",
+   "oppsummering": "Driverne av Steinsholt Marked i Lardal legger ned butikken etter 20 år og skal selge butikken og eiendommen. Østlands-Posten omtalte først nedleggelsen 10. november 2026 og fulgte opp 31. desember med en sak om avskjeden med driverne.",
+   "kilder": [
+    "https://www.op.no/steinsholt-marked-legges-ned-butikk-og-eiendom-selges-i-lardal/s/80-36-45184",
+    "https://www.op.no/tok-helt-av-for-a-hylle-wenche-og-kenneth-en-vegg-blir-borte/s/80-36-71003",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/989721739"
+   ],
+   "kommentar": "Nedleggelsen ble først omtalt 10.11.26. Dato er satt til 31.12.26, da Østlands-Posten fulgte opp saken. De tilgjengelige tekstene oppgir ikke antall berørte ansatte eller nøyaktig siste åpningsdag. Butikken er registrert i Brreg som et enkeltpersonforetak. Betalingsmur; detaljene er hentet fra overskrifter, ingress, søkeforhåndsvisning og bildetekst.",
+   "orgnr": "989721739",
+   "brreg_navn": "JOACHIM KENNETH KNUDSEN",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Steinsholt%20Marked"
+  },
   {
    "id": "fifty-50-libra-orland-2026-12",
    "selskap": "FIFTY/50 AS (Fifty/50, Libra, Brekstad)",
@@ -347,6 +388,26 @@
    "brreg_navn": null,
    "kommentar": "De tilgjengelige nyhetstekstene navngir ikke den juridiske enheten og oppgir ikke antall ansatte. Organisasjonsnummer er derfor ikke satt. Betalingsmur; detaljene er hentet fra overskrifter og ingresser. Dato er satt til 30.12.26, da avisene meldte om konkursen.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Jafs"
+  },
+  {
+   "id": "rastkurd-pizza-kebab-huset-bergen-2026-12",
+   "selskap": "Rastkurd AS (Pizza Kebab Huset, Bergen)",
+   "sok": "RASTKURD AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Bergen: gatekjøkkenet Pizza Kebab Huset i Christies gate stengte 23. desember 2026; selskapet bak er konkurs",
+   "status": "gjennomført",
+   "dato": "2026-12-29",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Gatekjøkkenet Pizza Kebab Huset i Christies gate i Bergen stengte 23. desember, melder Bergens Tidende 29. desember. Daglig leder viser til færre kunder over lengre tid og til gravearbeid utenfor lokalet. Brønnøysundregistrene har registrert konkurs i Rastkurd AS 29. desember 2026.",
+   "kilder": [
+    "https://www.bt.no/kultur/i/Gx3d8Q/bergen-aapner?pinnedEntry=343802",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/923974776"
+   ],
+   "kommentar": "Dato er satt til 29.12.26, da både Brreg registrerte konkursen og Bergens Tidende omtalte stengingen. Verken den tilgjengelige nyhetsteksten eller Brreg oppgir antall ansatte. Selskapet er knyttet til stedet gjennom samme adresse og virksomhet i Brreg. Detaljene fra avisen er hentet fra søkeforhåndsvisningen.",
+   "orgnr": "923974776",
+   "brreg_navn": "RASTKURD AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Rastkurd%20AS"
   },
   {
    "id": "musti-bogstadveien-oslo-2026-12",
@@ -1097,6 +1158,26 @@
    "orgnr": "983998631",
    "kommentar": "Antall «rundt 30 stillinger» fra Trønder-Avisa 15.12.26 (betalingsmur; overskrift «Politiet må kutte 30 stillinger neste år»), gjengitt av Bladet 16.12.26. Reduksjonen skal tas gjennom naturlig avgang, og ingen skal sies opp; budsjettet er ikke endelig. Adresseavisen 16.12.26 skriver «titalls stillinger». Brreg oppgir 1 303 ansatte i Trøndelag politidistrikt totalt, ikke antall berørte.",
    "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Tr%C3%B8ndelag%20politidistrikt"
+  },
+  {
+   "id": "bjornfeld-bygg-skien-2026-12",
+   "selskap": "Bjørnfeld Bygg AS (Skien)",
+   "sok": "BJØRNFELD BYGG AS",
+   "antall": null,
+   "enhet": "ansatte",
+   "omfang": "Skien: byggefirmaet Bjørnfeld Bygg AS er konkurs",
+   "status": "vedtatt",
+   "dato": "2026-12-14",
+   "sektor": "Bygg og anlegg",
+   "oppsummering": "Bjørnfeld Bygg AS i Skien ble slått konkurs etter at Skatteetaten begjærte selskapet konkurs, melder Varden 25. desember. Brønnøysundregistrene har registrert konkurs 14. desember 2026.",
+   "kilder": [
+    "https://www.varden.no/nyheter/naeringsliv/n/z0rjO9/byggfirma-i-skien-konkurs",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/926055054"
+   ],
+   "kommentar": "Dato er konkursdatoen i Brreg, 14.12.26. Verken den tilgjengelige nyhetsteksten eller Brreg oppgir antall ansatte. Detaljene fra avisen er hentet fra søkeforhåndsvisningen.",
+   "orgnr": "926055054",
+   "brreg_navn": "BJØRNFELD BYGG AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Bj%C3%B8rnfeld%20Bygg%20AS"
   },
   {
    "id": "oem-akva-2026-12",
