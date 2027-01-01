@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vil KI ta jobben min? Utkast – Jobbkutt.no</title>
+<meta name="description" content="Utkast: Søk opp et norsk yrke og se hvor stor del av oppgavene som allerede dukker opp i faktisk KI-bruk, norsk medianlønn og registrerte nedbemanninger i tilknyttede næringer.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jobbkutt.no/vil-ki-ta-jobben-min.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=20261226a">
+<link rel="stylesheet" href="ki.css?v=20270101a">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1><a href="/" class="brand"><img src="logo-dark.png" srcset="logo-dark@2x.png 2x" alt="Jobbkutt.no"></a></h1>
+    <p>Utkast: Hva viser åpne data om KI-bruk i norske yrker?</p>
+    <nav>
+      <a href="./">← Tilbake til forsiden</a>
+      <a href="vil-ki-ta-jobben-min.html" class="on">Vil KI ta jobben min?</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="ki-banner"><b>Utkast.</b> Denne siden er ikke en del av den løpende oversikten på forsiden. Tallene er hentet fra åpne kilder og skal leses som anslag.</p>
+
+  <section class="ki-hero">
+    <h2>Vil KI ta jobben min?</h2>
+    <p>Skriv inn et norsk yrke eller en vanlig yrkestittel. Du får se hvor stor del av yrkets oppgaver som allerede dukker opp i registrert KI-bruk, hva SSB oppgir som median månedslønn, og hvilke nedbemanninger, permitteringer og konkurser Jobbkutt har registrert i næringer som ofte henger sammen med yrket.</p>
+    <div class="ki-forbehold">Eksponeringstallet er et anslag på oppgavebruk. Det er ikke en spådom om at jobben forsvinner.</div>
+    <form class="ki-sok" id="kisok" role="search">
+      <label class="note" for="q" style="position:absolute;left:-9999px">Yrke eller yrkestittel</label>
+      <input id="q" name="q" autocomplete="off" placeholder="For eksempel kundebehandler, regnskapsfører eller sykepleier">
+      <button type="submit">Vis yrket</button>
+    </form>
+    <div class="ki-chips" id="chips" aria-label="Vanlige yrker"></div>
+    <ul class="ki-treff" id="treff" hidden></ul>
+  </section>
+
+  <section id="resultat" hidden></section>
+
+  <section class="panel ki-kilder" id="kilder">
+    <h2>Kilder og metode</h2>
+    <p>Siden bruker bare offentlige data. Jobbkutt har koblet kildene sammen. Koblingene er våre egne, og de er ikke godkjent av kildene under.</p>
+    <h3>KI-bruk i arbeidsoppgaver</h3>
+    <p>Tallene kommer fra <a href="https://huggingface.co/datasets/Anthropic/EconomicIndex">Anthropic Economic Index</a>, mappen <i>labor market impacts</i>, oppdatert 15. desember 2026. Filene <code>job_exposure.csv</code> og <code>task_penetration.csv</code> bygger på Claude-bruk kartlagt mot O*NET-oppgaver. Dataene er utgitt under CC BY. Anthropic har bearbeidet O*NET-materiale. Det amerikanske arbeidsdepartementet har ikke godkjent bearbeidingen.</p>
+    <p><b>Andel oppgaver med observert bruk</b> er andelen av O*NET-oppgavene i den nærmeste amerikanske yrkeskoden der oppgaveskåren er større enn null. Topp-oppgavene hentes fra samme kode. <b>Observert eksponering</b> er Anthropics eget yrkesmål. Det målet vekter oppgaver etter tid, teoretisk KI-egnethet og om bruken ligner automatisering. Når et norsk yrke er koblet til flere amerikanske yrkeskoder, er eksponeringen gjennomsnittet.</p>
+    <h3>Oppgaver og yrkeskoder</h3>
+    <p>Oppgavetekstene kommer fra <a href="https://www.onetcenter.org/database.html">O*NET 27.2 Database</a> fra det amerikanske arbeidsdepartementet, Employment and Training Administration, brukt under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. O*NET® er et varemerke for USDOL/ETA. Jobbkutt har koblet og filtrert materialet. USDOL/ETA har ikke godkjent, støttet eller testet disse endringene. Selve oppgaveteksten står på engelsk, fordi det er originalteksten i O*NET. Resten av siden er på bokmål.</p>
+    <p>Krysstabellen fra O*NET-SOC 2010 til O*NET-SOC 2019 og fra O*NET-SOC 2019 til 2018 SOC er hentet fra O*NET Resource Center.</p>
+    <h3>Norske yrkestitler og lønn</h3>
+    <p>Yrkesnavnene følger <a href="https://www.ssb.no/klass">SSBs STYRK-08</a>, som bygger på ISCO-08. Vanlige norske titler kommer fra SSBs yrkeskatalog og er koblet til STYRK-08 med SSBs korrespondansetabell. Median månedslønn er hentet fra <a href="https://www.ssb.no/statbank/table/11418">SSB tabell 11418</a>, begge kjønn, alle sektorer, alle arbeidstider. Lønnstall merket som skjult hos SSB vises ikke. SSB-data er brukt under <a href="https://www.ssb.no/diverse/lisens">CC BY 4.0</a>.</p>
+    <p>ISCO-08 er koblet til amerikanske SOC-koder med Bureau of Labor Statistics sin krysstabell fra ISCO-08 til 2010 SOC. Noen norske koder, blant annet sykepleiere, er delt finere enn ISCO-08. Da er den nærmeste ISCO-gruppen brukt, og siden sier fra.</p>
+    <h3>Nedbemanninger, permitteringer og konkurser</h3>
+    <p>Sakene kommer fra Jobbkutts egne filer <a href="data/cases.json">cases.json</a> og <a href="data/brreg.json">brreg.json</a>. Sakene er knyttet til næring eller sektor, ikke til yrke. Konkursene har næringskode fra Brønnøysundregistrene. Koblingen fra yrke til næring er derfor omtrentlig. Hver sak lenker til den offentlige kilden Jobbkutt allerede har registrert.</p>
+    <p>Siden sier ikke at KI har forårsaket en nedbemanning. Hvis kildeteksten selv nevner KI, kunstig intelligens eller automatisering, vises det som et sitat eller et utdrag fra saken. Ellers står eksponeringstallet ved siden av kutt-tallene, og leseren får vurdere selv.</p>
+    <h3>Forbehold</h3>
+    <div class="ki-forbehold">Eksponeringstallet er et anslag på oppgavebruk. Det er ikke en spådom om at yrket blir borte, og det måler ikke hvor mange stillinger som blir påvirket i Norge. Claude-bruk er ikke det samme som all KI-bruk i norsk arbeidsliv. Amerikanske oppgavebeskrivelser passer ikke alltid med hvordan yrket utøves her.</div>
+    <p class="note">Datasettet kan bygges på nytt med <code>python3 scripts/bygg_ki_yrkesdata.py</code>. Skriptet henter de åpne kildene og skriver <code>data/ki-yrker.json</code>.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <p class="note"><a href="./">Forsiden</a> · <a href="personvern.html">Personvernerklæring</a> · <a href="mailto:kontakt@jobbkutt.no">kontakt@jobbkutt.no</a></p>
+</footer>
+<script src="ki.js?v=20270101a"></script>
+<script data-goatcounter="https://jobbkutt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
