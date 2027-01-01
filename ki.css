@@ -1,0 +1,27 @@
+.ki-hero{padding:24px 0 8px}
+.ki-hero h2{font-size:28px;margin:0 0 8px}
+.ki-sok{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
+.ki-sok input{flex:1;min-width:220px;font-size:16px;padding:12px 14px}
+.ki-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.ki-chips button{background:#fff;color:var(--fg);border:1px solid var(--bd);padding:6px 12px}
+.ki-chips button:hover{border-color:var(--acc)}
+.ki-treff{list-style:none;padding:0;margin:0 0 16px;background:#fff;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.ki-treff button{display:block;width:100%;text-align:left;background:#fff;color:var(--fg);border:0;border-bottom:1px solid var(--bd);border-radius:0;padding:10px 14px}
+.ki-treff li:last-child button{border-bottom:0}
+.ki-treff small{color:var(--mut)}
+.ki-banner{background:#fff4d6;color:#8a5a00;border:1px solid #f0d48a;border-radius:12px;padding:12px 14px;margin:16px 0}
+.ki-forbehold{background:#fff;border-left:4px solid var(--acc);padding:12px 14px;margin:14px 0}
+.meter{height:12px;background:#eef0f3;border-radius:99px;overflow:hidden;margin-top:8px}
+.meter i{display:block;height:100%;background:var(--acc)}
+.oppgaver{list-style:none;padding:0;margin:0}
+.oppgaver li{padding:10px 0;border-bottom:1px solid var(--bd)}
+.oppgaver .nb{display:block}
+.oppgaver .en{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.kuttliste{list-style:none;padding:0;margin:0}
+.kuttliste li{padding:10px 0;border-bottom:1px solid var(--bd)}
+.kuttliste small{color:var(--mut)}
+.ki-kilder h3{font-size:15px;margin:16px 0 6px}
+.ki-valg{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.ki-valg button{background:#fff;color:var(--fg);border:1px solid var(--bd)}
+.ki-valg button.on{border-color:var(--acc);font-weight:600}
+@media(max-width:700px){.ki-hero h2{font-size:22px}.ki-sok input{min-width:0;flex:1 1 100%}}
