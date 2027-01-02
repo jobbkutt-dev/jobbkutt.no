@@ -1,6 +1,47 @@
 {
- "oppdatert": "2027-01-01T14:59:52+01:00",
+ "oppdatert": "2027-01-02T11:50:14+01:00",
  "saker": [
+  {
+   "id": "khan-butikk-joker-melsomvik-2027-01",
+   "selskap": "Khan Butikk AS (Joker Melsomvik, Sandefjord)",
+   "sok": "KHAN BUTIKK AS",
+   "antall": 7,
+   "enhet": "ansatte",
+   "omfang": "Melsomvik (Sandefjord): dagligvarebutikken Joker Melsomvik legges ned etter konkurs i driftsselskapet",
+   "status": "vedtatt",
+   "dato": "2027-01-02",
+   "sektor": "Varehandel / dagligvare",
+   "oppsummering": "Khan Butikk AS, som drev Joker Melsomvik i Sandefjord, er konkurs, og dagligvarebutikken legges ned, melder Sandefjords Blad 2. januar 2027. Butikken annonserte allerede i desember 2026 at den skulle avvikle driften. Den var blitt gjenåpnet i juni 2024, etter at den forrige butikken stengte i 2022.",
+   "kilder": [
+    "https://www.sb.no/gjenapnet-i-2024-na-er-dagligvarebutikken-konkurs/s/80-73-62597",
+    "https://www.tb.no/legger-ned-dagligvarebutikk-med-tungt-hjerte/s/80-76-102699",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/933269310"
+   ],
+   "kommentar": "Antallet er 7 ansatte registrert i Brreg for Khan Butikk AS og underenheten Joker Melsomvik. Forsiden til Sandefjords Blad opplyser at samtlige arbeidsforhold skal ha blitt avsluttet før konkursen ble åpnet; registertallet er derfor ikke nødvendigvis antall ansatte som mistet jobben ved selve konkursåpningen. Brreg viser konkursdato 28.12.26. Butikken meldte 08.12.26 at driften skulle avvikles. Sandefjords Blad er bak betalingsmur; detaljene er hentet fra overskrift, ingress og forsidetekst. Dato er satt til publiseringsdatoen 02.01.27.",
+   "orgnr": "933269310",
+   "brreg_navn": "KHAN BUTIKK AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Khan%20Butikk%20AS"
+  },
+  {
+   "id": "kotmilo-gyros-lorenskog-2027-01",
+   "selskap": "Kotmilo Gyros AS (Lørenskog)",
+   "sok": "KOTMILO GYROS AS",
+   "antall": 5,
+   "enhet": "ansatte",
+   "omfang": "Lørenskog: gyros- og kebabstedet drevet av Kotmilo Gyros AS er konkurs",
+   "status": "vedtatt",
+   "dato": "2027-01-01",
+   "sektor": "Servering / restaurant",
+   "oppsummering": "Et spisested i Lørenskog som serverte blant annet gyros og kebab, er konkurs og har gjeld på over en halv million kroner, melder Romerikes Blad 1. januar 2027. Opplysningene samsvarer med Kotmilo Gyros AS, som ble slått konkurs i desember 2026.",
+   "kilder": [
+    "https://www.rb.no/spisested-konkurs-hadde-ikke-noe-annet-valg/s/80-43-163895",
+    "https://virksomhet.brreg.no/nb/oppslag/enheter/935480191"
+   ],
+   "kommentar": "Den gratis delen av nyhetssaken navngir ikke selskapet. Selskapet er identifisert gjennom Brreg, der Kotmilo Gyros AS i Lørenskog er registrert med konkursdato 16.12.26, og gjennom søketreff i Google Nyheter for selskapsnavnet, som viser denne artikkelen. Antallet er 5 ansatte registrert i Brreg; avisen oppgir ikke antall berørte ansatte i den tilgjengelige teksten. Betalingsmur; detaljene er hentet fra overskrift og ingress. Dato er satt til publiseringsdatoen 01.01.27 kl. 23:58 (norsk tid).",
+   "orgnr": "935480191",
+   "brreg_navn": "KOTMILO GYROS AS",
+   "nav_stillinger": "https://arbeidsplassen.nav.no/stillinger?q=Kotmilo%20Gyros%20AS"
+  },
   {
    "id": "giving-dining-langhus-2027-01",
    "selskap": "Giving & Dining AS (Langhus, Nordre Follo)",
